@@ -1,0 +1,228 @@
+{
+ "questions": [
+  {
+   "id": "sp001",
+   "q": "In Speaking Part 1, the ideal answer length for a personal question is:",
+   "choices": [
+    "a memorized paragraph",
+    "one word",
+    "a five-minute story",
+    "two to three sentences"
+   ],
+   "answer": 3,
+   "explanation": "Part 1 answers are short but developed: answer plus a reason or detail. Arabic: جملتان أو ثلاث",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp002",
+   "q": "Question: 'Do you enjoy cooking?' Which is the strongest Part 1 answer?",
+   "choices": [
+    "Yes, I do enjoy cooking, especially trying recipes from different countries; it relaxes me after work.",
+    "No, because I cannot.",
+    "Yes.",
+    "Cooking is an activity in which humans prepare food."
+   ],
+   "answer": 0,
+   "explanation": "Direct answer + detail + personal reason. Arabic: جواب مباشر مع تفصيل",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp003",
+   "q": "In Speaking Part 2 (the cue card), you should:",
+   "choices": [
+    "stop after 30 seconds",
+    "read the card aloud",
+    "speak for up to two minutes, covering all bullet points",
+    "ask the examiner questions"
+   ],
+   "answer": 2,
+   "explanation": "Part 2 is a long turn of 1-2 minutes using the bullet points as a map. Arabic: دقيقتان",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp004",
+   "q": "The one minute of preparation before Part 2 is best used to:",
+   "choices": [
+    "jot key words for each bullet point",
+    "memorize an opening phrase",
+    "write full sentences",
+    "stay silent and think"
+   ],
+   "answer": 0,
+   "explanation": "Notes of key words keep the talk natural and on track. Arabic: كلمات مفتاحية",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp005",
+   "q": "Part 3 questions differ from Part 1 because they:",
+   "choices": [
+    "are easier",
+    "are about your daily routine only",
+    "ask for abstract discussion and justification",
+    "have yes/no answers"
+   ],
+   "answer": 2,
+   "explanation": "Part 3 moves to abstract ideas: compare, evaluate, speculate. Arabic: أسئلة مجردة",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp006",
+   "q": "Question: 'How has technology changed the way people work?' Which opening is strongest for Part 3?",
+   "choices": [
+    "It has transformed work fundamentally - for instance, remote collaboration is now routine.",
+    "Well, in my country...",
+    "Technology is important.",
+    "I don't know."
+   ],
+   "answer": 0,
+   "explanation": "A clear position plus an example beats vague fillers. Arabic: موقف واضح مع مثال",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp007",
+   "q": "If you do not understand the examiner's question, you should:",
+   "choices": [
+    "ask politely: 'Could you rephrase the question, please?'",
+    "stay silent",
+    "say 'next question'",
+    "guess and answer anyway"
+   ],
+   "answer": 0,
+   "explanation": "Asking for clarification is natural and costs nothing. Arabic: اطلب التوضيح",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp008",
+   "q": "Which is a good hesitation filler that sounds natural?",
+   "choices": [
+    "(silence for 10 seconds)",
+    "Ummm... ummm...",
+    "That's an interesting question; let me think for a second.",
+    "I don't know what to say."
+   ],
+   "answer": 2,
+   "explanation": "Buying time with a natural phrase keeps fluency marks safe. Arabic: عبارة كسب وقت طبيعية",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp009",
+   "q": "In Part 2, a talk about 'a person you admire' should mostly use:",
+   "choices": [
+    "future tense",
+    "the passive voice",
+    "past tenses with specific anecdotes",
+    "only adjectives"
+   ],
+   "answer": 2,
+   "explanation": "Stories in past tenses with concrete moments show range and keep listeners engaged. Arabic: أزمنة ماضية وقصص",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp010",
+   "q": "Which answer best develops the Part 3 question 'Do young people read less than before?'",
+   "choices": [
+    "No, I like reading.",
+    "Probably - phones compete for attention, though many young people read on screens instead of paper.",
+    "Reading is good for the brain.",
+    "Yes, they do."
+   ],
+   "answer": 1,
+   "explanation": "A developed Part 3 answer has a position, a reason and nuance. Arabic: موقف مع سبب ودقة",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp011",
+   "q": "Memorized, rehearsed answers in the speaking test usually result in:",
+   "choices": [
+    "higher fluency marks",
+    "a band 9",
+    "the examiner interrupting and changing topic, with lower marks",
+    "nothing at all"
+   ],
+   "answer": 2,
+   "explanation": "Examiners are trained to detect memorized speech and penalize it. Arabic: الحفظ يُكشف",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp012",
+   "q": "Which phrase is best for giving an opinion in Part 3?",
+   "choices": [
+    "I am thinking that...",
+    "Me think...",
+    "Opinion: yes.",
+    "As far as I'm concerned, ..."
+   ],
+   "answer": 3,
+   "explanation": "'As far as I'm concerned' is a natural opinion marker. Arabic: عبارة رأي",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp013",
+   "q": "To compare two ideas in Part 3, the best structure is:",
+   "choices": [
+    "Both are the same.",
+    "Whereas cities offer more jobs, small towns tend to be safer.",
+    "Cities, towns, yes.",
+    "I prefer pizza."
+   ],
+   "answer": 1,
+   "explanation": "'Whereas' contrasts two ideas in one sentence - exactly what Part 3 rewards. Arabic: مقارنة بـ Whereas",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp014",
+   "q": "Your grammar in the speaking test is assessed on:",
+   "choices": [
+    "accent",
+    "speed",
+    "perfection only",
+    "range and accuracy together"
+   ],
+   "answer": 3,
+   "explanation": "Fluency, vocabulary, grammar range+accuracy and pronunciation are the four criteria. Arabic: اتساع ودقة",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp015",
+   "q": "Which is a strong Part 2 opening for 'Describe a skill you learned recently'?",
+   "choices": [
+    "A skill I picked up recently is touch-typing, which I taught myself over the summer.",
+    "Skills are things people learn.",
+    "I don't have skills.",
+    "Let me describe the weather first."
+   ],
+   "answer": 0,
+   "explanation": "Name the skill immediately, add when and how. Arabic: بداية مباشرة",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp016",
+   "q": "If you realize mid-sentence that you made a grammar mistake, the best move is:",
+   "choices": [
+    "stop the test",
+    "repeat the sentence three times",
+    "ignore it and panic",
+    "self-correct naturally and continue"
+   ],
+   "answer": 3,
+   "explanation": "Natural self-correction is a sign of control, not weakness. Arabic: صحح نفسك بهدوء",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  }
+ ]
+}

@@ -21,6 +21,8 @@ class HomePage extends ConsumerWidget {
     'menu_book': Icons.menu_book,
     'edit_note': Icons.edit_note,
     'hearing': Icons.hearing,
+    'rate_review': Icons.rate_review,
+    'record_voice_over': Icons.record_voice_over,
   };
 
   @override

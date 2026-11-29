@@ -1,0 +1,228 @@
+{
+ "questions": [
+  {
+   "id": "wr001",
+   "q": "In Writing Task 1 (Academic), the overview paragraph should:",
+   "choices": [
+    "summarize the main trends without data",
+    "give your personal opinion",
+    "describe the axes in detail",
+    "list every number in the chart"
+   ],
+   "answer": 0,
+   "explanation": "The overview states the big picture without figures. Arabic: نظرة عامة بدون أرقام",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr002",
+   "q": "Which sentence is the best Task 1 overview for a chart showing rising car ownership and falling bus use from 2000 to 2020?",
+   "choices": [
+    "Car ownership was 45% in 2000.",
+    "Overall, car ownership grew steadily while bus use declined over the period.",
+    "I think cars are more comfortable than buses.",
+    "The chart has two lines and one axis."
+   ],
+   "answer": 1,
+   "explanation": "A good overview captures both trends in one sentence, no data, no opinion. Arabic: نظرة عامة تجمع الاتجاهين",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr003",
+   "q": "In Writing Task 2, a 'discuss both views and give your opinion' essay requires:",
+   "choices": [
+    "a list of advantages only",
+    "only your own opinion",
+    "both views plus your clear opinion",
+    "a balanced summary with no opinion"
+   ],
+   "answer": 2,
+   "explanation": "The prompt asks for both views AND your opinion; missing either loses Task Response marks. Arabic: الرأي مطلوب",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr004",
+   "q": "Which is a thesis statement for the question 'Some say university should be free. To what extent do you agree?'",
+   "choices": [
+    "Universities are expensive in many countries.",
+    "I completely agree that higher education should be state-funded because it widens opportunity.",
+    "This essay will discuss education.",
+    "Many people have different opinions about this."
+   ],
+   "answer": 1,
+   "explanation": "A thesis answers the question directly and previews the reasoning. Arabic: أطروحة واضحة",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr005",
+   "q": "The minimum word count for Writing Task 2 is:",
+   "choices": [
+    "300",
+    "250",
+    "180",
+    "150"
+   ],
+   "answer": 1,
+   "explanation": "Task 2 requires at least 250 words; Task 1 requires 150. Arabic: 250 كلمة",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr006",
+   "q": "Which linking phrase best introduces a contrasting idea in a Task 2 body paragraph?",
+   "choices": [
+    "For example",
+    "In conclusion",
+    "In addition",
+    "On the other hand"
+   ],
+   "answer": 3,
+   "explanation": "'On the other hand' signals contrast; the others add, illustrate or close. Arabic: رابط تباين",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr007",
+   "q": "In Task 1, writing 'The graph is very interesting and shows many things' is a mistake because:",
+   "choices": [
+    "it is vague and adds no information",
+    "graphs cannot be interesting",
+    "it contains an opinion about data",
+    "it is too short"
+   ],
+   "answer": 0,
+   "explanation": "IELTS penalizes empty, memorized filler that reports nothing specific. Arabic: حشو عام",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr008",
+   "q": "A body paragraph in Task 2 should ideally contain:",
+   "choices": [
+    "three unrelated opinions",
+    "as many ideas as possible",
+    "one central idea developed with explanation and example",
+    "only statistics"
+   ],
+   "answer": 2,
+   "explanation": "One idea per paragraph, developed: point, explanation, example. Arabic: فكرة واحدة مطورة",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr009",
+   "q": "Which is the best paraphrase of 'The number of visitors increased sharply'?",
+   "choices": [
+    "The graph increased sharply.",
+    "The number of visitors increased sharply.",
+    "Visitors increased sharply in number.",
+    "There was a sharp rise in visitor numbers."
+   ],
+   "answer": 3,
+   "explanation": "Paraphrasing changes grammar, not just words: verb 'increased' becomes noun 'rise'. Arabic: إعادة صياغة",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr010",
+   "q": "In the General Training Task 1 letter, the correct register for a letter to your manager is:",
+   "choices": [
+    "poetic",
+    "informal and friendly",
+    "very casual with slang",
+    "semi-formal"
+   ],
+   "answer": 3,
+   "explanation": "A manager you know calls for semi-formal tone: polite, no slang. Arabic: أسلوب شبه رسمي",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr011",
+   "q": "Which sentence uses a band-7+ grammatical structure?",
+   "choices": [
+    "If renewable energy were cheaper, far more households would adopt it.",
+    "Pollution is bad and it is everywhere now.",
+    "I like solar power very much.",
+    "The chart shows things going up."
+   ],
+   "answer": 0,
+   "explanation": "The second conditional (If ... were, ... would) shows range. Arabic: الشرطية الثانية",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr012",
+   "q": "The conclusion of a Task 2 essay should:",
+   "choices": [
+    "copy the introduction word for word",
+    "ask the examiner a question",
+    "introduce a new argument",
+    "restate your position and summarize the main points"
+   ],
+   "answer": 3,
+   "explanation": "Conclusions close the argument; new ideas belong in body paragraphs. Arabic: خاتمة تلخص",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr013",
+   "q": "Which collocation is correct academic English?",
+   "choices": [
+    "do a crime",
+    "say an opinion",
+    "conduct research",
+    "make a research"
+   ],
+   "answer": 2,
+   "explanation": "'Conduct research' is the standard collocation. Arabic: مصاحبة لفظية",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr014",
+   "q": "A Task 1 report on a process diagram should mainly use:",
+   "choices": [
+    "the first person and opinions",
+    "dialogue",
+    "the passive voice and sequencers",
+    "future predictions"
+   ],
+   "answer": 2,
+   "explanation": "Processes are described impersonally: 'the beans are roasted, then ground'. Arabic: مبني للمجهول",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr015",
+   "q": "Memorizing a whole model essay and reproducing it in the exam will most likely:",
+   "choices": [
+    "be penalized as memorized content when off-topic",
+    "save time with no risk",
+    "improve Task Response",
+    "guarantee band 8"
+   ],
+   "answer": 0,
+   "explanation": "Examiners spot memorized essays; off-topic content scores very low. Arabic: حفظ النماذج خطر",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr016",
+   "q": "Which is the best topic sentence for a paragraph about the disadvantages of remote work?",
+   "choices": [
+    "However, remote work can isolate employees from their teams.",
+    "Remote work has become common.",
+    "Many companies use video calls.",
+    "In conclusion, remote work is popular."
+   ],
+   "answer": 0,
+   "explanation": "A topic sentence states the paragraph's controlling idea clearly. Arabic: جملة افتتاحية للفقرة",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  }
+ ]
+}

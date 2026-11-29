@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import content_vocabulary, content_reading, content_grammar, content_listening
+import content_vocabulary, content_reading, content_grammar, content_listening, content_writing, content_speaking
 CATS = [
  ("vocabulary","Vocabulary","Band-focused words with Arabic meanings","translate",content_vocabulary.QUESTIONS),
  ("reading","Reading","Timed academic passages","menu_book",content_reading.QUESTIONS),
  ("grammar","Grammar & Use","Structures IELTS rewards","edit_note",content_grammar.QUESTIONS),
  ("listening","Listening (Transcript)","Read-the-audio tasks, no audio files","hearing",content_listening.QUESTIONS),
+ ("writing","Writing","Task 1/2 conventions, structures and model analysis","rate_review",content_writing.QUESTIONS),
+ ("speaking","Speaking","Parts 1-3 strategy with sample-answer evaluation","record_voice_over",content_speaking.QUESTIONS),
 ]
 os.makedirs('assets/questions', exist_ok=True)
 import hashlib as _hl

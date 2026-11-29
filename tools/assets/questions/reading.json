@@ -1,0 +1,340 @@
+{
+ "questions": [
+  {
+   "id": "rd001",
+   "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nAccording to the passage, tree shade affects cities by:",
+   "choices": [
+    "blocking drains",
+    "increasing rainfall",
+    "lowering pavement temperatures",
+    "raising property taxes"
+   ],
+   "answer": 2,
+   "explanation": "The passage says shade can lower pavement temperatures by several degrees. Arabic: الظل يخفض حرارة الأرصفة",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd002",
+   "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nA mature canopy helps during storms because it:",
+   "choices": [
+    "intercepts rainfall and eases pressure on drains",
+    "roots drink the floodwater",
+    "leaves repel water",
+    "absorbs all rainwater"
+   ],
+   "answer": 0,
+   "explanation": "The canopy intercepts rainfall, easing pressure on drainage systems. Arabic: تعترض مياه المطر",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd003",
+   "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nThe passage states that street trees live shorter lives mainly because of:",
+   "choices": [
+    "vandalism",
+    "lack of sunlight",
+    "compacted soil, road salt and restricted roots",
+    "disease"
+   ],
+   "answer": 2,
+   "explanation": "Three urban stresses are listed: compacted soil, salt and restricted root space. Arabic: ضغط التربة والملح وضيق الجذور",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd004",
+   "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nArborists recommend investing in:",
+   "choices": [
+    "imported species",
+    "more frequent replacement",
+    "soil volume at planting time",
+    "stronger fences"
+   ],
+   "answer": 2,
+   "explanation": "Spending on soil volume at planting pays for itself in reduced replacements. Arabic: حجم التربة عند الزراعة",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd005",
+   "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\n'a fraction of' in the passage means:",
+   "choices": [
+    "a small part of",
+    "exactly half of",
+    "twice",
+    "a multiple of"
+   ],
+   "answer": 0,
+   "explanation": "A fraction is a small part. Arabic: جزء صغير من",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd006",
+   "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nWhich is NOT mentioned as a benefit of urban trees?",
+   "choices": [
+    "cleaner drinking water",
+    "higher property values",
+    "storm relief",
+    "cooler pavements"
+   ],
+   "answer": 0,
+   "explanation": "Rainfall interception, cooling and property values appear; drinking water does not. Arabic: مياه الشرب غير مذكورة",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd007",
+   "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nThe author's tone toward investing in urban trees is:",
+   "choices": [
+    "dismissive",
+    "neutral throughout",
+    "hostile",
+    "supportive with practical caveats"
+   ],
+   "answer": 3,
+   "explanation": "Benefits are listed, then the practical problem (short lifespan) and a solution. Arabic: مؤيد مع تنبيهات عملية",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd008",
+   "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nTRUE / FALSE / NOT GIVEN: Trees in forests always live longer than street trees of a different species.",
+   "choices": [
+    "FALSE",
+    "TRUE and FALSE",
+    "NOT GIVEN",
+    "TRUE"
+   ],
+   "answer": 2,
+   "explanation": "The comparison is only made for the same species. Arabic: المقارنة لنفس النوع فقط",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd009",
+   "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nThe passage suggests midweek office occupancy has:",
+   "choices": [
+    "stayed at pandemic lows",
+    "doubled",
+    "collapsed",
+    "recovered strongly"
+   ],
+   "answer": 3,
+   "explanation": "'Midweek occupancy has recovered strongly.' Arabic: تعافت بقوة",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd010",
+   "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nAccording to employees, the office's value now lies in:",
+   "choices": [
+    "free parking",
+    "shorter hours",
+    "solo desk work",
+    "collaboration, mentoring and client contact"
+   ],
+   "answer": 3,
+   "explanation": "The value is in collaborative activities, not solo work. Arabic: التعاون والإرشاد وخدمة العملاء",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd011",
+   "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nCompanies with higher satisfaction were those that:",
+   "choices": [
+    "paid commute costs",
+    "mandated full attendance",
+    "redesigned floors for group work",
+    "closed their offices"
+   ],
+   "answer": 2,
+   "explanation": "Redesigning for group work beat simply mandating attendance. Arabic: إعادة التصميم للعمل الجماعي",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd012",
+   "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\n'a subtler story' implies the reality is:",
+   "choices": [
+    "unknowable",
+    "more nuanced than expected",
+    "simpler than expected",
+    "exactly as predicted"
+   ],
+   "answer": 1,
+   "explanation": "Subtle means not obvious; the emptying prediction was too simple. Arabic: أكثر تعقيدا من المتوقع",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd013",
+   "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nOffices are quietest on:",
+   "choices": [
+    "Mondays and Fridays",
+    "midweek",
+    "Tuesdays and Wednesdays",
+    "weekends"
+   ],
+   "answer": 0,
+   "explanation": "'Quieter on Mondays and Fridays.' Arabic: الاثنين والجمعة",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd014",
+   "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nThe final sentence implies employees will commute when:",
+   "choices": [
+    "traffic improves",
+    "the trip serves a purpose they can feel",
+    "they are forced to",
+    "salaries rise"
+   ],
+   "answer": 1,
+   "explanation": "'The commute needs a purpose people can feel.' Arabic: هدف ملموس",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd015",
+   "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nTRUE / FALSE / NOT GIVEN: Most companies now require five days in the office.",
+   "choices": [
+    "TRUE",
+    "FALSE",
+    "FALSE and NOT GIVEN",
+    "NOT GIVEN"
+   ],
+   "answer": 3,
+   "explanation": "The passage never states how common mandates are. Arabic: غير مذكور",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd016",
+   "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nThe best title for the passage is:",
+   "choices": [
+    "The End of the Office",
+    "Why Offices Emptied Forever",
+    "Working From Home Forever",
+    "The Office Finds a New Purpose"
+   ],
+   "answer": 3,
+   "explanation": "The passage argues the office persists but with a changed purpose. Arabic: غرض جديد للمكتب",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd017",
+   "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nReverse osmosis desalinates water by:",
+   "choices": [
+    "pushing it through salt-blocking membranes",
+    "boiling seawater",
+    "freezing it",
+    "adding chemicals"
+   ],
+   "answer": 0,
+   "explanation": "Membranes hold back the salt as seawater is pushed through. Arabic: أغشية تحجب الملح",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd018",
+   "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nThe passage's main environmental concern is:",
+   "choices": [
+    "concentrated brine raising local salinity",
+    "oil spills",
+    "air pollution",
+    "plastic waste"
+   ],
+   "answer": 0,
+   "explanation": "Brine discharge can stress seagrass beds near plant clusters. Arabic: المياه المالحة المركزة",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd019",
+   "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nNewer plants reduce impact by:",
+   "choices": [
+    "discharging at night",
+    "moving offshore",
+    "using more chemicals",
+    "recovering energy and diluting discharge"
+   ],
+   "answer": 3,
+   "explanation": "They recover energy from brine and dilute what they discharge. Arabic: استرجاع الطاقة وتخفيف التصريف",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd020",
+   "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\n'It is thirsty in its own way' is a metaphor meaning desalination:",
+   "choices": [
+    "consumes people",
+    "wastes drinking water",
+    "consumes a great deal of energy",
+    "needs seawater"
+   ],
+   "answer": 2,
+   "explanation": "Thirst here means energy hunger. Arabic: استهلاك كبير للطاقة",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd021",
+   "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nEngineers caution that efficiency gains do NOT:",
+   "choices": [
+    "help seagrass",
+    "lower energy use",
+    "reduce brine",
+    "make desalinated water cheap enough to replace conservation"
+   ],
+   "answer": 3,
+   "explanation": "Even efficient desalination cannot substitute for conserving water. Arabic: لا تغني عن ترشيد الاستهلاك",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd022",
+   "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nTRUE / FALSE / NOT GIVEN: Reverse osmosis is the only desalination method used worldwide.",
+   "choices": [
+    "FALSE",
+    "TRUE and FALSE",
+    "NOT GIVEN",
+    "TRUE"
+   ],
+   "answer": 2,
+   "explanation": "The passage says 'mostly' reverse osmosis but does not compare all methods worldwide. Arabic: كلمة mostly لا تعني الحصر",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd023",
+   "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nSeagrass beds are stressed when:",
+   "choices": [
+    "energy is recovered",
+    "membranes improve",
+    "salinity rises near dense plant clusters",
+    "water is conserved"
+   ],
+   "answer": 2,
+   "explanation": "Local salinity rises from brine stress the beds. Arabic: ارتفاع الملوحة قرب المحطات المتكاثفة",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd024",
+   "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nThe author's overall message is that desalination is:",
+   "choices": [
+    "useful but no substitute for conservation",
+    "a perfect solution",
+    "too dangerous to use",
+    "cheaper than conservation"
+   ],
+   "answer": 0,
+   "explanation": "Useful technology, real costs, conservation still needed. Arabic: مفيدة لكنها لا تغني عن الترشيد",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  }
+ ]
+}
