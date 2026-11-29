@@ -4,12 +4,12 @@
    "id": "v001",
    "q": "Choose the word closest in meaning to UBIQUITOUS:",
    "choices": [
-    "rare",
     "present everywhere",
-    "expensive",
-    "ancient"
+    "ancient",
+    "rare",
+    "expensive"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Ubiquitous means found everywhere. Arabic: موجود في كل مكان",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -18,12 +18,12 @@
    "id": "v002",
    "q": "Choose the word closest in meaning to METICULOUS:",
    "choices": [
-    "careless",
-    "very careful and precise",
     "fast",
-    "lazy"
+    "lazy",
+    "very careful and precise",
+    "careless"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Meticulous means showing great attention to detail. Arabic: دقيق جدا",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -32,12 +32,12 @@
    "id": "v003",
    "q": "Choose the word closest in meaning to AMBIGUOUS:",
    "choices": [
-    "clear",
     "having more than one meaning",
     "loud",
-    "final"
+    "final",
+    "clear"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Ambiguous means open to more than one interpretation. Arabic: غامض / يحتمل أكثر من معنى",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -46,12 +46,12 @@
    "id": "v004",
    "q": "Choose the word closest in meaning to PRAGMATIC:",
    "choices": [
+    "emotional",
     "idealistic",
-    "practical",
     "stubborn",
-    "emotional"
+    "practical"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Pragmatic means dealing with problems in a practical way. Arabic: عملي / واقعي",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -60,12 +60,12 @@
    "id": "v005",
    "q": "Choose the OPPOSITE of SCARCE:",
    "choices": [
+    "limited",
     "rare",
     "abundant",
-    "little",
-    "limited"
+    "little"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Scarce means in short supply; its opposite is abundant. Arabic: نادر - وفير",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -74,12 +74,12 @@
    "id": "v006",
    "q": "Choose the OPPOSITE of RELUCTANT:",
    "choices": [
+    "afraid",
     "unwilling",
-    "eager",
     "slow",
-    "afraid"
+    "eager"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Reluctant means unwilling; the opposite is eager. Arabic: متردد - متحمس",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -89,11 +89,11 @@
    "q": "Choose the word closest in meaning to INEVITABLE:",
    "choices": [
     "avoidable",
-    "certain to happen",
     "unlikely",
-    "temporary"
+    "temporary",
+    "certain to happen"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Inevitable means certain to happen. Arabic: حتمي / لا مفر منه",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -102,12 +102,12 @@
    "id": "v008",
    "q": "Choose the word closest in meaning to CONTROVERSIAL:",
    "choices": [
+    "secret",
     "agreed by all",
-    "causing disagreement",
     "boring",
-    "secret"
+    "causing disagreement"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Controversial means causing public disagreement. Arabic: مثير للجدل",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -116,12 +116,12 @@
    "id": "v009",
    "q": "Choose the word closest in meaning to DETERIORATE:",
    "choices": [
-    "improve",
     "get worse",
+    "improve",
     "stay stable",
     "disappear"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Deteriorate means to become progressively worse. Arabic: يتدهور",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -130,10 +130,10 @@
    "id": "v010",
    "q": "Choose the word closest in meaning to FEASIBLE:",
    "choices": [
-    "impossible",
-    "possible to do easily",
     "expensive",
-    "theoretical"
+    "possible to do easily",
+    "theoretical",
+    "impossible"
    ],
    "answer": 1,
    "explanation": "Feasible means possible and practical to do. Arabic: ممكن التنفيذ",
@@ -144,10 +144,10 @@
    "id": "v011",
    "q": "Choose the OPPOSITE of TRANSPARENT (of a process):",
    "choices": [
-    "open",
-    "opaque and hidden",
     "honest",
-    "quick"
+    "opaque and hidden",
+    "quick",
+    "open"
    ],
    "answer": 1,
    "explanation": "A transparent process is open; the opposite is opaque/hidden. Arabic: شفاف - مبهم",
@@ -158,12 +158,12 @@
    "id": "v012",
    "q": "Choose the word closest in meaning to RESILIENT:",
    "choices": [
+    "weak",
     "fragile",
-    "able to recover quickly",
     "rigid",
-    "weak"
+    "able to recover quickly"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Resilient means able to withstand or recover from difficulty. Arabic: مرن / قادر على التعافي",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -172,12 +172,12 @@
    "id": "v013",
    "q": "Choose the word closest in meaning to ADEQUATE:",
    "choices": [
-    "insufficient",
     "enough for the purpose",
+    "insufficient",
     "excellent",
     "excessive"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Adequate means enough in quantity or good enough in quality. Arabic: كاف",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -186,12 +186,12 @@
    "id": "v014",
    "q": "Choose the word closest in meaning to COMPREHENSIVE:",
    "choices": [
+    "short",
     "partial",
-    "complete and thorough",
     "confusing",
-    "short"
+    "complete and thorough"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Comprehensive means covering everything thoroughly. Arabic: شامل",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -200,12 +200,12 @@
    "id": "v015",
    "q": "Choose the word closest in meaning to IMPOSE:",
    "choices": [
+    "suggest",
     "remove a rule",
     "force something on people",
-    "ask politely",
-    "suggest"
+    "ask politely"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "To impose is to force something to be accepted. Arabic: يفرض",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -214,12 +214,12 @@
    "id": "v016",
    "q": "Choose the word closest in meaning to SUBSEQUENT:",
    "choices": [
+    "unrelated",
     "previous",
-    "coming after",
     "simultaneous",
-    "unrelated"
+    "coming after"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Subsequent means coming after something in time. Arabic: لاحق / تال",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -228,12 +228,12 @@
    "id": "v017",
    "q": "Choose the OPPOSITE of PROMOTE (sales/growth):",
    "choices": [
-    "encourage",
-    "hinder",
     "advertise",
-    "raise"
+    "raise",
+    "encourage",
+    "hinder"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "To promote is to encourage; the opposite is to hinder. Arabic: يعزز - يعيق",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -242,12 +242,12 @@
    "id": "v018",
    "q": "Choose the word closest in meaning to PHENOMENON:",
    "choices": [
-    "an observable fact or event",
     "a theory",
     "a mistake",
+    "an observable fact or event",
     "a machine"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A phenomenon is a fact or event that can be observed. Arabic: ظاهرة",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -256,12 +256,12 @@
    "id": "v019",
    "q": "Choose the word closest in meaning to CONSTRAINT:",
    "choices": [
-    "freedom",
     "a limitation or restriction",
-    "an invitation",
-    "a reward"
+    "a reward",
+    "freedom",
+    "an invitation"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "A constraint is something that limits. Arabic: قيد",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -284,12 +284,12 @@
    "id": "v021",
    "q": "Choose the word closest in meaning to SUSTAINABLE:",
    "choices": [
+    "artificial",
     "short-lived",
     "able to continue long-term",
-    "costly",
-    "artificial"
+    "costly"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Sustainable means able to be maintained over time. Arabic: مستدام",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -298,12 +298,12 @@
    "id": "v022",
    "q": "Choose the word closest in meaning to CRUCIAL:",
    "choices": [
-    "unimportant",
     "extremely important",
     "optional",
-    "minor"
+    "minor",
+    "unimportant"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Crucial means decisive or very important. Arabic: حاسم / بالغ الأهمية",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -326,12 +326,12 @@
    "id": "v024",
    "q": "Choose the word closest in meaning to IMPLICIT:",
    "choices": [
+    "illegal",
     "stated directly",
     "understood without being stated",
-    "written",
-    "illegal"
+    "written"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Implicit means implied though not plainly expressed. Arabic: ضمني",
    "source": "Original, IELTS band 8 vocabulary",
    "sample": false
@@ -341,11 +341,11 @@
    "q": "Choose the word closest in meaning to NOTION:",
    "choices": [
     "proof",
-    "an idea or belief",
     "a tool",
+    "an idea or belief",
     "a law"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "A notion is an idea, belief or opinion. Arabic: فكرة / تصور",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -354,12 +354,12 @@
    "id": "v026",
    "q": "Choose the word closest in meaning to ADVERSE:",
    "choices": [
+    "quick",
     "favorable",
     "harmful or unfavorable",
-    "neutral",
-    "quick"
+    "neutral"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Adverse means harmful or unfavorable, as in adverse effects. Arabic: ضار / معاكس",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -368,10 +368,10 @@
    "id": "v027",
    "q": "Choose the word closest in meaning to ALLEVIATE:",
    "choices": [
-    "worsen",
-    "make less severe",
     "ignore",
-    "cause"
+    "make less severe",
+    "cause",
+    "worsen"
    ],
    "answer": 1,
    "explanation": "To alleviate is to make pain or a problem less severe. Arabic: يخفف",
@@ -382,12 +382,12 @@
    "id": "v028",
    "q": "Choose the word closest in meaning to COHERENT:",
    "choices": [
-    "confused",
     "logical and consistent",
-    "loud",
-    "brief"
+    "brief",
+    "confused",
+    "loud"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Coherent means logical and clearly organized. Arabic: متماسك",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -396,12 +396,12 @@
    "id": "v029",
    "q": "Choose the OPPOSITE of SCARCE resources:",
    "choices": [
+    "shared",
     "depleted",
     "plentiful",
-    "hidden",
-    "shared"
+    "hidden"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Scarce means few; plentiful means many. Arabic: نادر - وافر",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -410,12 +410,12 @@
    "id": "v030",
    "q": "Choose the word closest in meaning to CONTEMPORARY (adj.):",
    "choices": [
-    "ancient",
-    "belonging to the present time",
     "future",
-    "forgotten"
+    "forgotten",
+    "belonging to the present time",
+    "ancient"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Contemporary means current or modern. Arabic: معاصر",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -438,10 +438,10 @@
    "id": "v032",
    "q": "Choose the word closest in meaning to FLOURISH:",
    "choices": [
-    "decline",
-    "grow or develop successfully",
     "hide",
-    "pause"
+    "grow or develop successfully",
+    "pause",
+    "decline"
    ],
    "answer": 1,
    "explanation": "To flourish is to thrive. Arabic: يزدهر",
@@ -452,12 +452,12 @@
    "id": "v033",
    "q": "Choose the word closest in meaning to SCRUTINIZE:",
    "choices": [
-    "ignore",
     "examine very carefully",
-    "praise",
-    "copy"
+    "copy",
+    "ignore",
+    "praise"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "To scrutinize is to inspect closely. Arabic: يدقق / يفحص بعناية",
    "source": "Original, IELTS band 7 vocabulary",
    "sample": false
@@ -466,12 +466,12 @@
    "id": "v034",
    "q": "Choose the word closest in meaning to PROSPERITY:",
    "choices": [
-    "poverty",
-    "wealth and success",
     "speed",
-    "health only"
+    "health only",
+    "wealth and success",
+    "poverty"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Prosperity is the state of being successful, especially financially. Arabic: ازدهار / رخاء",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -480,12 +480,12 @@
    "id": "v035",
    "q": "Choose the OPPOSITE of GENUINE:",
    "choices": [
+    "old",
     "real",
-    "fake",
     "rare",
-    "old"
+    "fake"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Genuine means authentic; the opposite is fake. Arabic: أصلي - مزيف",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
@@ -494,12 +494,12 @@
    "id": "v036",
    "q": "Choose the word closest in meaning to EMPHASIZE:",
    "choices": [
-    "hide",
-    "stress or highlight",
     "question",
-    "repeat"
+    "repeat",
+    "hide",
+    "stress or highlight"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "To emphasize is to give special importance. Arabic: يؤكد / يشدد",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false

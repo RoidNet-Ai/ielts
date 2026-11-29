@@ -18,12 +18,12 @@
    "id": "gr002",
    "q": "Despite _____ hard, she could not finish on time.",
    "choices": [
+    "to work",
     "she worked",
-    "working",
     "worked",
-    "to work"
+    "working"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "'Despite' is followed by a noun or -ing form. Arabic: despite يتبعها اسم أو فعل بصيغة ing",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -32,12 +32,12 @@
    "id": "gr003",
    "q": "The data _____ collected over a ten-year period.",
    "choices": [
-    "was",
-    "were been",
     "have being",
-    "is"
+    "was",
+    "is",
+    "were been"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Past passive: 'was collected'. Arabic: مبني للمجهول في الماضي",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -47,11 +47,11 @@
    "q": "If the government _____ more in education, literacy rates would improve.",
    "choices": [
     "invests",
-    "invested",
     "will invest",
-    "investing"
+    "investing",
+    "invested"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Second conditional: if + past simple, would + base verb. Arabic: الجملة الشرطية الثانية",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -60,12 +60,12 @@
    "id": "gr005",
    "q": "Not only _____ the exam, but he also scored the highest mark.",
    "choices": [
+    "he did pass",
     "he passed",
-    "did he pass",
     "passed he",
-    "he did pass"
+    "did he pass"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "After 'Not only' at the start, the subject and auxiliary invert. Arabic: قلب الفاعل والفعل المساعد",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -74,12 +74,12 @@
    "id": "gr006",
    "q": "The report, _____ by an independent panel, was published yesterday.",
    "choices": [
-    "wrote",
-    "writing",
     "written",
-    "which wrote"
+    "writing",
+    "which wrote",
+    "wrote"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Reduced relative clause needs the past participle: 'which was written'. Arabic: صيغة اختزال المبني للمجهول",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -103,11 +103,11 @@
    "q": "The committee suggested that the policy _____ reviewed annually.",
    "choices": [
     "is",
-    "be",
     "was",
-    "being"
+    "being",
+    "be"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "After 'suggested that', use the subjunctive base form. Arabic: صيغة subjunctive بعد suggest",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -116,12 +116,12 @@
    "id": "gr009",
    "q": "_____ the high cost, the project delivered clear benefits.",
    "choices": [
-    "Despite of",
     "In spite",
     "Despite",
-    "Although"
+    "Although",
+    "Despite of"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "'Despite' takes a noun phrase with no 'of'; 'although' needs a clause. Arabic: despite لا تأخذ of",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -130,12 +130,12 @@
    "id": "gr010",
    "q": "The more you practice, _____ you become.",
    "choices": [
-    "the more confident",
-    "more confident",
     "the most confident",
-    "confident"
+    "the more confident",
+    "confident",
+    "more confident"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Double comparative structure: the more... the more. Arabic: تركيب المقارنة المزدوجة",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -144,12 +144,12 @@
    "id": "gr011",
    "q": "Rarely _____ such rapid progress in a single year.",
    "choices": [
-    "we have seen",
-    "have we seen",
     "we saw",
-    "we see"
+    "we see",
+    "have we seen",
+    "we have seen"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Negative adverbs like 'rarely' at the start cause inversion. Arabic: القلب بعد rarely",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -158,12 +158,12 @@
    "id": "gr012",
    "q": "He is used _____ early in the morning.",
    "choices": [
-    "to wake",
     "to waking",
+    "to wake",
     "wake",
     "waking"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "'Be used to' + -ing means accustomed to. Arabic: be used to يتبعها ing",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -173,9 +173,9 @@
    "q": "The proposal is worth _____.",
    "choices": [
     "considering",
+    "considered",
     "to consider",
-    "consider",
-    "considered"
+    "consider"
    ],
    "answer": 0,
    "explanation": "'Worth' is followed by an -ing form. Arabic: worth يتبعها ing",
@@ -186,12 +186,12 @@
    "id": "gr014",
    "q": "_____ from the top of the hill, the city looks small.",
    "choices": [
-    "Seen",
+    "To see",
     "Seeing",
     "Having seen",
-    "To see"
+    "Seen"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The city is seen (passive participle phrase). Arabic: عبارة التصريف الثالث للمبني للمجهول",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -200,12 +200,12 @@
    "id": "gr015",
    "q": "Neither the teacher nor the students _____ aware of the change.",
    "choices": [
-    "was",
-    "were",
     "is",
-    "has been"
+    "has been",
+    "were",
+    "was"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "With neither...nor, the verb agrees with the nearer subject. Arabic: الفعل يوافق الأقرب",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -214,12 +214,12 @@
    "id": "gr016",
    "q": "I would rather you _____ the truth yesterday.",
    "choices": [
-    "told",
-    "tell",
     "had told",
-    "would tell"
+    "would tell",
+    "told",
+    "tell"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "'Would rather' + past perfect refers to regret about the past. Arabic: would rather مع الماضي التام",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -228,12 +228,12 @@
    "id": "gr017",
    "q": "The manager demanded an explanation _____ the delay.",
    "choices": [
+    "on",
     "of",
     "for",
-    "about",
-    "on"
+    "about"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "'An explanation for' something is the standard collocation. Arabic: explanation for",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -242,12 +242,12 @@
    "id": "gr018",
    "q": "_____ spoken more slowly, the lecture would have been easier to follow.",
    "choices": [
-    "Had it been",
+    "It had been",
     "If it",
     "Should it be",
-    "It had been"
+    "Had it been"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Inverted third conditional: Had it been spoken = If it had been spoken. Arabic: الشرطية الثالثة المقلوبة",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -256,12 +256,12 @@
    "id": "gr019",
    "q": "The increase in prices was _____ than expected.",
    "choices": [
-    "more sharp",
     "sharper",
     "sharpest",
-    "sharp"
+    "sharp",
+    "more sharp"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Comparative of 'sharp' is 'sharper'. Arabic: صيغة المقارنة",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -270,12 +270,12 @@
    "id": "gr020",
    "q": "It is high time we _____ this problem seriously.",
    "choices": [
-    "take",
     "took",
-    "will take",
-    "taking"
+    "taking",
+    "take",
+    "will take"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "'It's high time' is followed by the past simple with present meaning. Arabic: it's high time يتبعها ماض بسيط",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -284,12 +284,12 @@
    "id": "gr021",
    "q": "The book, together with its appendix, _____ over 400 pages.",
    "choices": [
-    "contain",
     "contains",
+    "contain",
     "containing",
     "are containing"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "'Together with' does not change the singular subject. Arabic: الفاعل مفرد",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -298,12 +298,12 @@
    "id": "gr022",
    "q": "_____ the rain, the ceremony was held outdoors.",
    "choices": [
-    "Because",
     "Due to",
-    "In spite of",
-    "Because of"
+    "Because of",
+    "Because",
+    "In spite of"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "'In spite of' + noun shows contrast; 'due to' and 'because of' show cause. Arabic: in spite of للتعارض",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -312,12 +312,12 @@
    "id": "gr023",
    "q": "She denied _____ the documents.",
    "choices": [
-    "to delete",
     "deleting",
-    "delete",
-    "deleted"
+    "deleted",
+    "to delete",
+    "delete"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "'Deny' is followed by an -ing form. Arabic: deny يتبعها ing",
    "source": "Original, IELTS grammar",
    "sample": false
@@ -326,12 +326,12 @@
    "id": "gr024",
    "q": "Hardly _____ the station when the train left.",
    "choices": [
+    "did I reach",
     "I had reached",
     "had I reached",
-    "I reached",
-    "did I reach"
+    "I reached"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "'Hardly... when' with inversion and past perfect. Arabic: hardly...when مع القلب والماضي التام",
    "source": "Original, IELTS grammar",
    "sample": false
