@@ -10,6 +10,7 @@ import 'features/about/disclaimer_page.dart';
 import 'features/exam/exam_page.dart';
 import 'features/home/home_page.dart';
 import 'features/onboarding/onboarding_page.dart';
+import 'features/band/band_page.dart';
 import 'features/paywall/paywall_page.dart';
 import 'core/billing/billing.dart';
 import 'features/practice/practice_page.dart';
@@ -64,6 +65,10 @@ final _router = GoRouter(
     GoRoute(
       path: '/disclaimer',
       builder: (_, _) => const DisclaimerPage(),
+    ),
+    GoRoute(
+      path: '/band',
+      builder: (_, _) => const BandPage(),
     ),
     GoRoute(
       path: '/search',

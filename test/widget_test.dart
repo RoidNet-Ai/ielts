@@ -4,6 +4,7 @@ import 'package:ielts/core/data/question_repository.dart';
 import 'package:ielts/core/models/question.dart';
 import 'package:ielts/core/state/app_state.dart';
 import 'package:flutter/services.dart';
+import 'package:ielts/features/band/band_page.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -46,6 +47,15 @@ void main() {
     }
     expect(total, greaterThanOrEqualTo(100),
         reason: 'bank should be rich, got $total');
+  });
+
+  test('overall band follows the ielts.org rounding rule', () {
+    expect(overallBand(6.5, 6.5, 5.0, 7.0), 6.5); // 6.25 -> 6.5
+    expect(overallBand(4.0, 3.5, 4.0, 4.0), 4.0); // 3.875 -> 4.0
+    expect(overallBand(6.5, 6.5, 5.5, 6.0), 6.0); // 6.125 -> 6.0
+    expect(overallBand(6.5, 6.5, 6.5, 6.0), 6.5); // 6.375 -> 6.5
+    expect(overallBand(6.0, 6.0, 6.0, 6.5), 6.0); // 6.125 -> 6.0
+    expect(overallBand(6.5, 7.0, 7.0, 6.5), 7.0); // 6.75 -> 7.0
   });
 
   test('repository search finds known questions', () async {

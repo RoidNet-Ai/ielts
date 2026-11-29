@@ -8,6 +8,7 @@ import 'dart:io';
 
 import 'package:ielts/features/exam/exam_page.dart';
 import 'package:ielts/features/home/home_page.dart';
+import 'package:ielts/features/band/band_page.dart';
 import 'package:ielts/features/quiz/quiz_page.dart';
 import 'package:ielts/features/quiz/session.dart';
 import 'package:ielts/features/stats/stats_page.dart';
@@ -163,6 +164,8 @@ void main() {
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
       await answered(qs, 'vocabulary', false);
       await shot('02_quiz');
+      await _pumpScreen(tester, const BandPage(), prefs);
+      await shot('03_band');
       await _pumpScreen(tester, const ExamPage(), prefs);
       await shot('04_exam');
       await _pumpScreen(tester, const StatsPage(), prefs);

@@ -99,6 +99,15 @@ class HomePage extends ConsumerWidget {
               ),
             ),
           ),
+          Card(
+            child: ListTile(
+              leading: const Icon(Icons.calculate_outlined),
+              title: Text(context.tr('bandEntryTitle')),
+              subtitle: Text(context.tr('bandEntrySub')),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => context.push('/band'),
+            ),
+          ),
           const SizedBox(height: 12),
           Row(
             children: [
