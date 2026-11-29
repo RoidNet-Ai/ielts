@@ -4,9 +4,9 @@
    "id": "sp001",
    "q": "In Speaking Part 1, the ideal answer length for a personal question is:",
    "choices": [
-    "a memorized paragraph",
-    "one word",
-    "a five-minute story",
+    "a five-minute story with every detail from the day you describe",
+    "a memorized paragraph that you repeat from the practice book",
+    "one word, since the examiner only needs a short and clear answer",
     "two to three sentences"
    ],
    "answer": 3,
@@ -19,9 +19,9 @@
    "q": "Question: 'Do you enjoy cooking?' Which is the strongest Part 1 answer?",
    "choices": [
     "Yes, I do enjoy cooking, especially trying recipes from different countries; it relaxes me after work.",
-    "No, because I cannot.",
-    "Yes.",
-    "Cooking is an activity in which humans prepare food."
+    "Cooking is an activity in which humans prepare food using heat and ingredients.",
+    "No, I do not, because I cannot cook and I have never really tried it.",
+    "Yes, I do, and I cook at home every day for my family and for friends."
    ],
    "answer": 0,
    "explanation": "Direct answer + detail + personal reason. Arabic: جواب مباشر مع تفصيل",
@@ -32,10 +32,10 @@
    "id": "sp003",
    "q": "In Speaking Part 2 (the cue card), you should:",
    "choices": [
-    "stop after 30 seconds",
-    "read the card aloud",
+    "stop after 30 seconds, since the examiner will then ask the next question",
+    "read the card aloud and then wait for the examiner to ask a question",
     "speak for up to two minutes, covering all bullet points",
-    "ask the examiner questions"
+    "ask the examiner questions about each bullet point on the card"
    ],
    "answer": 2,
    "explanation": "Part 2 is a long turn of 1-2 minutes using the bullet points as a map. Arabic: دقيقتان",
@@ -75,9 +75,9 @@
    "q": "Question: 'How has technology changed the way people work?' Which opening is strongest for Part 3?",
    "choices": [
     "It has transformed work fundamentally - for instance, remote collaboration is now routine.",
-    "Well, in my country...",
-    "Technology is important.",
-    "I don't know."
+    "Technology is important for people in every part of modern life.",
+    "I don't know much about this topic, so I cannot say very much.",
+    "Well, in my country, we have many companies and many kinds of work."
    ],
    "answer": 0,
    "explanation": "A clear position plus an example beats vague fillers. Arabic: موقف واضح مع مثال",
@@ -89,9 +89,9 @@
    "q": "If you do not understand the examiner's question, you should:",
    "choices": [
     "ask politely: 'Could you rephrase the question, please?'",
-    "stay silent",
-    "say 'next question'",
-    "guess and answer anyway"
+    "say 'next question' and wait for the examiner to move on",
+    "guess and answer anyway, without letting the examiner know you were unsure",
+    "stay silent until the examiner repeats the question in the same words"
    ],
    "answer": 0,
    "explanation": "Asking for clarification is natural and costs nothing. Arabic: اطلب التوضيح",
@@ -102,10 +102,10 @@
    "id": "sp008",
    "q": "Which is a good hesitation filler that sounds natural?",
    "choices": [
-    "(silence for 10 seconds)",
-    "Ummm... ummm...",
+    "I don't know what to say, I have never thought about this before.",
+    "(silence for 10 seconds while thinking about what to say next)",
     "That's an interesting question; let me think for a second.",
-    "I don't know what to say."
+    "Ummm... ummm... ummm... let me think about it for a long time."
    ],
    "answer": 2,
    "explanation": "Buying time with a natural phrase keeps fluency marks safe. Arabic: عبارة كسب وقت طبيعية",
@@ -130,10 +130,10 @@
    "id": "sp010",
    "q": "Which answer best develops the Part 3 question 'Do young people read less than before?'",
    "choices": [
-    "No, I like reading.",
+    "Reading is good for the brain and it helps people to learn new words.",
     "Probably - phones compete for attention, though many young people read on screens instead of paper.",
-    "Reading is good for the brain.",
-    "Yes, they do."
+    "Yes, they do, because young people have many other things to do now.",
+    "No, I like reading, and I read a book every week before I go to bed."
    ],
    "answer": 1,
    "explanation": "A developed Part 3 answer has a position, a reason and nuance. Arabic: موقف مع سبب ودقة",
@@ -144,10 +144,10 @@
    "id": "sp011",
    "q": "Memorized, rehearsed answers in the speaking test usually result in:",
    "choices": [
-    "higher fluency marks",
-    "a band 9",
+    "higher fluency marks, since the examiner hears a smooth and polished answer",
+    "a band 9, because the answer is free of any grammar mistakes",
     "the examiner interrupting and changing topic, with lower marks",
-    "nothing at all"
+    "nothing at all, since the examiner does not notice rehearsed answers"
    ],
    "answer": 2,
    "explanation": "Examiners are trained to detect memorized speech and penalize it. Arabic: الحفظ يُكشف",
@@ -158,9 +158,9 @@
    "id": "sp012",
    "q": "Which phrase is best for giving an opinion in Part 3?",
    "choices": [
-    "I am thinking that...",
-    "Me think...",
-    "Opinion: yes.",
+    "I am thinking that this is a topic which many people like to talk about...",
+    "Me think this is a good thing for the people in my country...",
+    "Opinion: yes, and this is the main reason that I want to give today...",
     "As far as I'm concerned, ..."
    ],
    "answer": 3,
@@ -172,10 +172,10 @@
    "id": "sp013",
    "q": "To compare two ideas in Part 3, the best structure is:",
    "choices": [
-    "Both are the same.",
+    "Both are the same, and I think that they have the same good points.",
     "Whereas cities offer more jobs, small towns tend to be safer.",
-    "Cities, towns, yes.",
-    "I prefer pizza."
+    "Cities, towns, yes, they are different places and they have people.",
+    "I prefer pizza to pasta, and I eat it with my friends at weekends."
    ],
    "answer": 1,
    "explanation": "'Whereas' contrasts two ideas in one sentence - exactly what Part 3 rewards. Arabic: مقارنة بـ Whereas",
@@ -201,9 +201,9 @@
    "q": "Which is a strong Part 2 opening for 'Describe a skill you learned recently'?",
    "choices": [
     "A skill I picked up recently is touch-typing, which I taught myself over the summer.",
-    "Skills are things people learn.",
-    "I don't have skills.",
-    "Let me describe the weather first."
+    "Skills are things that people learn at school or at work during their lives.",
+    "I don't have any skills that I have learned recently, so I cannot talk about it.",
+    "Let me describe the weather first, and then I will talk about the skill."
    ],
    "answer": 0,
    "explanation": "Name the skill immediately, add when and how. Arabic: بداية مباشرة",
@@ -214,9 +214,9 @@
    "id": "sp016",
    "q": "If you realize mid-sentence that you made a grammar mistake, the best move is:",
    "choices": [
-    "stop the test",
-    "repeat the sentence three times",
-    "ignore it and panic",
+    "stop the test and ask the examiner to start the question again",
+    "repeat the whole sentence three times until it sounds correct",
+    "ignore it and panic, since the mistake has already been made",
     "self-correct naturally and continue"
    ],
    "answer": 3,

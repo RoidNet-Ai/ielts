@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from choice_patches import PATCHES
 import content_vocabulary, content_reading, content_grammar, content_listening, content_writing, content_speaking
 CATS = [
  ("vocabulary","Vocabulary","Band-focused words with Arabic meanings","translate",content_vocabulary.QUESTIONS),
@@ -33,7 +34,10 @@ for cid,title,sub,icon,qs in CATS:
         if 'ar' in q:
             ar_map[q['id']]=q.pop('ar')
         q['sample']=False
-    for q in qs: permute(q)
+    for q in qs:
+        if q['id'] in PATCHES:
+            q['choices'],q['answer']=list(PATCHES[q['id']][0]),PATCHES[q['id']][1]
+        permute(q)
     json.dump({"questions":qs}, open(f'assets/questions/{cid}.json','w'), ensure_ascii=False, indent=1)
     man.append({"id":cid,"title":title,"subtitle":sub,"icon":icon,"endorsement":False})
     total+=len(qs); print(cid, len(qs))

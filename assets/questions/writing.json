@@ -18,10 +18,10 @@
    "id": "wr002",
    "q": "Which sentence is the best Task 1 overview for a chart showing rising car ownership and falling bus use from 2000 to 2020?",
    "choices": [
-    "Car ownership was 45% in 2000.",
+    "Car ownership was 45% in 2000 and rose steadily in the years that followed.",
     "Overall, car ownership grew steadily while bus use declined over the period.",
-    "I think cars are more comfortable than buses.",
-    "The chart has two lines and one axis."
+    "I think that cars are more comfortable than buses, so people prefer to drive.",
+    "The chart has two lines and one axis, which show the years from 2000 to 2020."
    ],
    "answer": 1,
    "explanation": "A good overview captures both trends in one sentence, no data, no opinion. Arabic: نظرة عامة تجمع الاتجاهين",
@@ -46,10 +46,10 @@
    "id": "wr004",
    "q": "Which is a thesis statement for the question 'Some say university should be free. To what extent do you agree?'",
    "choices": [
-    "Universities are expensive in many countries.",
+    "Universities are very expensive in many countries and the fees keep on rising.",
     "I completely agree that higher education should be state-funded because it widens opportunity.",
-    "This essay will discuss education.",
-    "Many people have different opinions about this."
+    "This essay will discuss education and the different views about its cost.",
+    "Many people have different opinions about this topic and it is often debated."
    ],
    "answer": 1,
    "explanation": "A thesis answers the question directly and previews the reasoning. Arabic: أطروحة واضحة",
@@ -102,10 +102,10 @@
    "id": "wr008",
    "q": "A body paragraph in Task 2 should ideally contain:",
    "choices": [
-    "three unrelated opinions",
-    "as many ideas as possible",
+    "only statistics and numbers, with no explanation of what they show",
+    "three unrelated opinions, each given a single short sentence of support",
     "one central idea developed with explanation and example",
-    "only statistics"
+    "as many ideas as possible, each one mentioned briefly and then dropped"
    ],
    "answer": 2,
    "explanation": "One idea per paragraph, developed: point, explanation, example. Arabic: فكرة واحدة مطورة",
@@ -145,9 +145,9 @@
    "q": "Which sentence uses a band-7+ grammatical structure?",
    "choices": [
     "If renewable energy were cheaper, far more households would adopt it.",
-    "Pollution is bad and it is everywhere now.",
-    "I like solar power very much.",
-    "The chart shows things going up."
+    "Pollution is bad and it is everywhere now, so people should be careful about it.",
+    "I like solar power very much because it is good and it is useful for people.",
+    "The chart shows things going up and then things going down in the next years."
    ],
    "answer": 0,
    "explanation": "The second conditional (If ... were, ... would) shows range. Arabic: الشرطية الثانية",
@@ -158,9 +158,9 @@
    "id": "wr012",
    "q": "The conclusion of a Task 2 essay should:",
    "choices": [
-    "copy the introduction word for word",
-    "ask the examiner a question",
-    "introduce a new argument",
+    "ask the examiner a question so that the reader keeps thinking about the topic",
+    "introduce a new argument so that the essay ends with a strong point",
+    "copy the introduction word for word so that the essay reads as one piece",
     "restate your position and summarize the main points"
    ],
    "answer": 3,
@@ -186,10 +186,10 @@
    "id": "wr014",
    "q": "A Task 1 report on a process diagram should mainly use:",
    "choices": [
-    "the first person and opinions",
-    "dialogue",
+    "the first person and personal opinions about how the process works",
+    "dialogue between two speakers who describe each step of the process",
     "the passive voice and sequencers",
-    "future predictions"
+    "future predictions about how the process may change in later years"
    ],
    "answer": 2,
    "explanation": "Processes are described impersonally: 'the beans are roasted, then ground'. Arabic: مبني للمجهول",
@@ -201,9 +201,9 @@
    "q": "Memorizing a whole model essay and reproducing it in the exam will most likely:",
    "choices": [
     "be penalized as memorized content when off-topic",
-    "save time with no risk",
-    "improve Task Response",
-    "guarantee band 8"
+    "improve Task Response, since the ideas have been checked by a teacher",
+    "guarantee band 8, because the examiner recognises a well-written essay",
+    "save time with no risk, since the essay is already of a high standard"
    ],
    "answer": 0,
    "explanation": "Examiners spot memorized essays; off-topic content scores very low. Arabic: حفظ النماذج خطر",
@@ -215,9 +215,9 @@
    "q": "Which is the best topic sentence for a paragraph about the disadvantages of remote work?",
    "choices": [
     "However, remote work can isolate employees from their teams.",
-    "Remote work has become common.",
-    "Many companies use video calls.",
-    "In conclusion, remote work is popular."
+    "Remote work has become common in many companies in recent years.",
+    "Many companies now use video calls to hold their meetings each week.",
+    "In conclusion, remote work is popular and will continue to grow."
    ],
    "answer": 0,
    "explanation": "A topic sentence states the paragraph's controlling idea clearly. Arabic: جملة افتتاحية للفقرة",

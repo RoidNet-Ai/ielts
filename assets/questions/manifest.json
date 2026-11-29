@@ -27,6 +27,20 @@
    "subtitle": "Read-the-audio tasks, no audio files",
    "icon": "hearing",
    "endorsement": false
+  },
+  {
+   "id": "writing",
+   "title": "Writing",
+   "subtitle": "Task 1/2 conventions, structures and model analysis",
+   "icon": "rate_review",
+   "endorsement": false
+  },
+  {
+   "id": "speaking",
+   "title": "Speaking",
+   "subtitle": "Parts 1-3 strategy with sample-answer evaluation",
+   "icon": "record_voice_over",
+   "endorsement": false
   }
  ]
 }

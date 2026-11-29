@@ -18,10 +18,10 @@
    "id": "v002",
    "q": "Choose the word closest in meaning to METICULOUS:",
    "choices": [
-    "fast",
-    "lazy",
+    "lazy and unwilling to put effort into a task",
+    "careless and likely to make errors in a task",
     "very careful and precise",
-    "careless"
+    "fast and able to finish a task in very little time"
    ],
    "answer": 2,
    "explanation": "Meticulous means showing great attention to detail. Arabic: دقيق جدا",
@@ -33,9 +33,9 @@
    "q": "Choose the word closest in meaning to AMBIGUOUS:",
    "choices": [
     "having more than one meaning",
-    "loud",
-    "final",
-    "clear"
+    "final and not open to any further change",
+    "clear and easy for every reader to follow",
+    "loud and likely to draw attention from others"
    ],
    "answer": 0,
    "explanation": "Ambiguous means open to more than one interpretation. Arabic: غامض / يحتمل أكثر من معنى",
@@ -144,10 +144,10 @@
    "id": "v011",
    "q": "Choose the OPPOSITE of TRANSPARENT (of a process):",
    "choices": [
-    "honest",
+    "quick and finished within a very short time",
     "opaque and hidden",
-    "quick",
-    "open"
+    "open to anyone who wants to look at the details",
+    "honest and open in what is said to other people"
    ],
    "answer": 1,
    "explanation": "A transparent process is open; the opposite is opaque/hidden. Arabic: شفاف - مبهم",
@@ -158,9 +158,9 @@
    "id": "v012",
    "q": "Choose the word closest in meaning to RESILIENT:",
    "choices": [
-    "weak",
-    "fragile",
-    "rigid",
+    "rigid and unable to bend or change its shape",
+    "weak and easily damaged by a small amount of force",
+    "fragile and likely to break if it is dropped",
     "able to recover quickly"
    ],
    "answer": 3,
@@ -186,9 +186,9 @@
    "id": "v014",
    "q": "Choose the word closest in meaning to COMPREHENSIVE:",
    "choices": [
-    "short",
-    "partial",
-    "confusing",
+    "confusing and difficult for a reader to follow",
+    "short and covering only a small part of a subject",
+    "partial and lacking several important details",
     "complete and thorough"
    ],
    "answer": 3,
@@ -200,10 +200,10 @@
    "id": "v015",
    "q": "Choose the word closest in meaning to IMPOSE:",
    "choices": [
-    "suggest",
-    "remove a rule",
+    "ask politely for a favour from a person you do not know",
+    "suggest an idea to someone without any pressure",
     "force something on people",
-    "ask politely"
+    "remove a rule that had been in force for a long time"
    ],
    "answer": 2,
    "explanation": "To impose is to force something to be accepted. Arabic: يفرض",
@@ -242,10 +242,10 @@
    "id": "v018",
    "q": "Choose the word closest in meaning to PHENOMENON:",
    "choices": [
-    "a theory",
-    "a mistake",
+    "a theory put forward to explain a rule of nature",
+    "a mistake made while carrying out a task",
     "an observable fact or event",
-    "a machine"
+    "a machine built to measure a physical quantity"
    ],
    "answer": 2,
    "explanation": "A phenomenon is a fact or event that can be observed. Arabic: ظاهرة",
@@ -257,9 +257,9 @@
    "q": "Choose the word closest in meaning to CONSTRAINT:",
    "choices": [
     "a limitation or restriction",
-    "a reward",
-    "freedom",
-    "an invitation"
+    "an invitation to join an event or a social occasion",
+    "a reward given to someone for good work",
+    "freedom to act in whatever way one chooses"
    ],
    "answer": 0,
    "explanation": "A constraint is something that limits. Arabic: قيد",
@@ -284,10 +284,10 @@
    "id": "v021",
    "q": "Choose the word closest in meaning to SUSTAINABLE:",
    "choices": [
-    "artificial",
-    "short-lived",
+    "costly and beyond the means of most ordinary people",
+    "artificial and made by people rather than by nature",
     "able to continue long-term",
-    "costly"
+    "short-lived and likely to disappear within a few years"
    ],
    "answer": 2,
    "explanation": "Sustainable means able to be maintained over time. Arabic: مستدام",
@@ -312,10 +312,10 @@
    "id": "v023",
    "q": "Choose the word closest in meaning to ELABORATE (verb):",
    "choices": [
-    "simplify",
+    "simplify something so that it is easier to understand",
     "explain in more detail",
-    "hide",
-    "finish"
+    "hide something so that nobody else can find it",
+    "finish a task and hand it over to someone else"
    ],
    "answer": 1,
    "explanation": "To elaborate is to add more detail. Arabic: يفصّل / يشرح بالتفصيل",
@@ -326,10 +326,10 @@
    "id": "v024",
    "q": "Choose the word closest in meaning to IMPLICIT:",
    "choices": [
-    "illegal",
-    "stated directly",
+    "written down in a formal document and signed by both sides",
+    "illegal under the law of the country where it happens",
     "understood without being stated",
-    "written"
+    "stated directly and in clear words by the speaker"
    ],
    "answer": 2,
    "explanation": "Implicit means implied though not plainly expressed. Arabic: ضمني",
@@ -340,10 +340,10 @@
    "id": "v025",
    "q": "Choose the word closest in meaning to NOTION:",
    "choices": [
-    "proof",
-    "a tool",
+    "proof that is accepted by a court or by a committee",
+    "a tool that is used to measure or to cut a material",
     "an idea or belief",
-    "a law"
+    "a law passed by a parliament after a long debate"
    ],
    "answer": 2,
    "explanation": "A notion is an idea, belief or opinion. Arabic: فكرة / تصور",
@@ -354,10 +354,10 @@
    "id": "v026",
    "q": "Choose the word closest in meaning to ADVERSE:",
    "choices": [
-    "quick",
-    "favorable",
+    "neutral and with no effect on anyone either way",
+    "quick and done in a short space of time",
     "harmful or unfavorable",
-    "neutral"
+    "favorable and likely to bring a good result"
    ],
    "answer": 2,
    "explanation": "Adverse means harmful or unfavorable, as in adverse effects. Arabic: ضار / معاكس",
@@ -383,9 +383,9 @@
    "q": "Choose the word closest in meaning to COHERENT:",
    "choices": [
     "logical and consistent",
-    "brief",
-    "confused",
-    "loud"
+    "loud and likely to disturb the people nearby",
+    "brief and without any extra detail or example",
+    "confused and hard for a reader to follow"
    ],
    "answer": 0,
    "explanation": "Coherent means logical and clearly organized. Arabic: متماسك",
@@ -410,10 +410,10 @@
    "id": "v030",
    "q": "Choose the word closest in meaning to CONTEMPORARY (adj.):",
    "choices": [
-    "future",
-    "forgotten",
+    "forgotten by most people after a long period of time",
+    "ancient and from a period long before our own",
     "belonging to the present time",
-    "ancient"
+    "likely to happen in the future rather than at present"
    ],
    "answer": 2,
    "explanation": "Contemporary means current or modern. Arabic: معاصر",
@@ -438,10 +438,10 @@
    "id": "v032",
    "q": "Choose the word closest in meaning to FLOURISH:",
    "choices": [
-    "hide",
+    "pause for a short time before going on again",
     "grow or develop successfully",
-    "pause",
-    "decline"
+    "decline slowly over a long period of time",
+    "hide from view in order to avoid being noticed"
    ],
    "answer": 1,
    "explanation": "To flourish is to thrive. Arabic: يزدهر",
@@ -453,9 +453,9 @@
    "q": "Choose the word closest in meaning to SCRUTINIZE:",
    "choices": [
     "examine very carefully",
-    "copy",
-    "ignore",
-    "praise"
+    "praise someone warmly in front of other people",
+    "copy something exactly as it was first written",
+    "ignore something because it seems unimportant"
    ],
    "answer": 0,
    "explanation": "To scrutinize is to inspect closely. Arabic: يدقق / يفحص بعناية",
@@ -494,9 +494,9 @@
    "id": "v036",
    "q": "Choose the word closest in meaning to EMPHASIZE:",
    "choices": [
-    "question",
-    "repeat",
-    "hide",
+    "repeat something several times so that it is remembered",
+    "hide something so that it is not seen by anyone",
+    "question the truth of something that someone has said",
     "stress or highlight"
    ],
    "answer": 3,

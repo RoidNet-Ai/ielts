@@ -19,9 +19,9 @@
    "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nA mature canopy helps during storms because it:",
    "choices": [
     "intercepts rainfall and eases pressure on drains",
-    "roots drink the floodwater",
-    "leaves repel water",
-    "absorbs all rainwater"
+    "has leaves that repel water so that it runs off quickly",
+    "absorbs all rainwater so that the drains are never used",
+    "has roots that drink the floodwater before it reaches the road"
    ],
    "answer": 0,
    "explanation": "The canopy intercepts rainfall, easing pressure on drainage systems. Arabic: تعترض مياه المطر",
@@ -32,10 +32,10 @@
    "id": "rd003",
    "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nThe passage states that street trees live shorter lives mainly because of:",
    "choices": [
-    "vandalism",
-    "lack of sunlight",
+    "a lack of sunlight caused by tall buildings along the street",
+    "disease spread by insects that feed on the leaves",
     "compacted soil, road salt and restricted roots",
-    "disease"
+    "vandalism by passers-by and damage caused by parked vehicles"
    ],
    "answer": 2,
    "explanation": "Three urban stresses are listed: compacted soil, salt and restricted root space. Arabic: ضغط التربة والملح وضيق الجذور",
@@ -88,9 +88,9 @@
    "id": "rd007",
    "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nThe author's tone toward investing in urban trees is:",
    "choices": [
-    "dismissive",
-    "neutral throughout",
-    "hostile",
+    "dismissive of the idea and unwilling to consider it",
+    "neutral throughout, with no opinion given about the topic",
+    "hostile to the plan and critical of the people behind it",
     "supportive with practical caveats"
    ],
    "answer": 3,
@@ -130,9 +130,9 @@
    "id": "rd010",
    "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nAccording to employees, the office's value now lies in:",
    "choices": [
-    "free parking",
-    "shorter hours",
-    "solo desk work",
+    "shorter hours and a quieter space than they have at home",
+    "solo desk work that is hard to do from a home office",
+    "free parking close to the office and cheaper lunches nearby",
     "collaboration, mentoring and client contact"
    ],
    "answer": 3,
@@ -186,10 +186,10 @@
    "id": "rd014",
    "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nThe final sentence implies employees will commute when:",
    "choices": [
-    "traffic improves",
+    "salaries rise on the days that they work in the office",
     "the trip serves a purpose they can feel",
-    "they are forced to",
-    "salaries rise"
+    "traffic improves and the journey becomes quicker than before",
+    "they are forced to by their employers on certain days"
    ],
    "answer": 1,
    "explanation": "'The commute needs a purpose people can feel.' Arabic: هدف ملموس",
@@ -229,9 +229,9 @@
    "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nReverse osmosis desalinates water by:",
    "choices": [
     "pushing it through salt-blocking membranes",
-    "boiling seawater",
-    "freezing it",
-    "adding chemicals"
+    "boiling seawater in large tanks until the water turns to steam",
+    "freezing it into blocks of ice and then melting the ice",
+    "adding chemicals that make the salt settle at the bottom"
    ],
    "answer": 0,
    "explanation": "Membranes hold back the salt as seawater is pushed through. Arabic: أغشية تحجب الملح",
@@ -243,9 +243,9 @@
    "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nThe passage's main environmental concern is:",
    "choices": [
     "concentrated brine raising local salinity",
-    "oil spills",
-    "air pollution",
-    "plastic waste"
+    "air pollution from the plants that burn fuel for power",
+    "plastic waste from the filters that must be replaced",
+    "oil spills from the ships that bring in the seawater"
    ],
    "answer": 0,
    "explanation": "Brine discharge can stress seagrass beds near plant clusters. Arabic: المياه المالحة المركزة",
@@ -256,9 +256,9 @@
    "id": "rd019",
    "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nNewer plants reduce impact by:",
    "choices": [
-    "discharging at night",
-    "moving offshore",
-    "using more chemicals",
+    "discharging at night, when fewer marine animals are active",
+    "moving offshore, away from the busy coastal areas",
+    "using more chemicals to clean the water before release",
     "recovering energy and diluting discharge"
    ],
    "answer": 3,
@@ -270,10 +270,10 @@
    "id": "rd020",
    "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\n'It is thirsty in its own way' is a metaphor meaning desalination:",
    "choices": [
-    "consumes people",
-    "wastes drinking water",
+    "consumes people, since workers must run the plants day and night",
+    "wastes drinking water, as much of it is lost during treatment",
     "consumes a great deal of energy",
-    "needs seawater"
+    "needs seawater that is found only in a few warm regions"
    ],
    "answer": 2,
    "explanation": "Thirst here means energy hunger. Arabic: استهلاك كبير للطاقة",
@@ -284,9 +284,9 @@
    "id": "rd021",
    "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nEngineers caution that efficiency gains do NOT:",
    "choices": [
-    "help seagrass",
-    "lower energy use",
-    "reduce brine",
+    "reduce brine so that nothing needs to be returned to the sea",
+    "help seagrass beds recover in the shallow areas near the plants",
+    "lower the energy use of the membrane filters across the plant",
     "make desalinated water cheap enough to replace conservation"
    ],
    "answer": 3,
@@ -312,10 +312,10 @@
    "id": "rd023",
    "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nSeagrass beds are stressed when:",
    "choices": [
-    "energy is recovered",
-    "membranes improve",
+    "energy is recovered from the brine and reused in the plant",
+    "membranes improve over time and need fewer repairs",
     "salinity rises near dense plant clusters",
-    "water is conserved"
+    "water is conserved by users living near the plants"
    ],
    "answer": 2,
    "explanation": "Local salinity rises from brine stress the beds. Arabic: ارتفاع الملوحة قرب المحطات المتكاثفة",
@@ -327,9 +327,9 @@
    "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nThe author's overall message is that desalination is:",
    "choices": [
     "useful but no substitute for conservation",
-    "a perfect solution",
-    "too dangerous to use",
-    "cheaper than conservation"
+    "a perfect solution to water shortages in dry regions",
+    "too dangerous to use anywhere near the coast",
+    "cheaper than conservation in almost every case"
    ],
    "answer": 0,
    "explanation": "Useful technology, real costs, conservation still needed. Arabic: مفيدة لكنها لا تغني عن الترشيد",

@@ -75,9 +75,9 @@
    "q": "TRANSCRIPT (original): Campus tour guide: 'The library opens at eight on weekdays and nine on Saturdays. Printing is on the second floor - you top up your card at the machine by the stairs. Group study rooms must be booked online; each booking is for two hours, and you can renew once if nobody is waiting. Laptops can be borrowed from the help desk for four hours at a time.'\n\nStudents top up their printing cards:",
    "choices": [
     "at the machine by the stairs",
-    "online",
-    "at the help desk",
-    "in the cafe"
+    "online, using a link that is sent by email after the tour",
+    "at the help desk, where a staff member will print for you",
+    "in the cafe, on the ground floor next to the entrance"
    ],
    "answer": 0,
    "explanation": "The top-up machine is by the stairs. Arabic: عند الجهاز قرب الدرج",
@@ -88,10 +88,10 @@
    "id": "li007",
    "q": "TRANSCRIPT (original): Campus tour guide: 'The library opens at eight on weekdays and nine on Saturdays. Printing is on the second floor - you top up your card at the machine by the stairs. Group study rooms must be booked online; each booking is for two hours, and you can renew once if nobody is waiting. Laptops can be borrowed from the help desk for four hours at a time.'\n\nA group study room booking can be renewed:",
    "choices": [
-    "twice",
+    "twice a day, in the morning and again in the afternoon",
     "once if nobody is waiting",
-    "never",
-    "for four hours"
+    "never, since the machine is kept for staff use only",
+    "for four hours at a time, with no limit on the pages"
    ],
    "answer": 1,
    "explanation": "One renewal is allowed when nobody is waiting. Arabic: مرة واحدة إذا لم ينتظر أحد",
