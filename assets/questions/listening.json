@@ -1,0 +1,228 @@
+{
+ "questions": [
+  {
+   "id": "li001",
+   "q": "TRANSCRIPT (original, read instead of audio): Student: 'Hi, I'd like to register for the Saturday workshop.' Staff: 'Certainly. The morning session is full, but there are places in the afternoon one, from two to four.' Student: 'That's fine. Is lunch included?' Staff: 'Not for the afternoon session, I'm afraid, but there is a cafe in the building. Could I take your email for the confirmation?'\n\nWhich session will the student attend?",
+   "choices": [
+    "The morning session",
+    "The afternoon session",
+    "Both sessions",
+    "Neither"
+   ],
+   "answer": 1,
+   "explanation": "The morning session is full; the student accepts the afternoon one. Arabic: الجلسة المسائية",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li002",
+   "q": "TRANSCRIPT (original, read instead of audio): Student: 'Hi, I'd like to register for the Saturday workshop.' Staff: 'Certainly. The morning session is full, but there are places in the afternoon one, from two to four.' Student: 'That's fine. Is lunch included?' Staff: 'Not for the afternoon session, I'm afraid, but there is a cafe in the building. Could I take your email for the confirmation?'\n\nThe afternoon workshop runs from:",
+   "choices": [
+    "ten to twelve",
+    "two to four",
+    "four to six",
+    "nine to eleven"
+   ],
+   "answer": 1,
+   "explanation": "'From two to four.' Arabic: من الثانية إلى الرابعة",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li003",
+   "q": "TRANSCRIPT (original, read instead of audio): Student: 'Hi, I'd like to register for the Saturday workshop.' Staff: 'Certainly. The morning session is full, but there are places in the afternoon one, from two to four.' Student: 'That's fine. Is lunch included?' Staff: 'Not for the afternoon session, I'm afraid, but there is a cafe in the building. Could I take your email for the confirmation?'\n\nAbout lunch, the staff member says:",
+   "choices": [
+    "it is included",
+    "it is not included, but there is a cafe",
+    "only morning sessions get lunch",
+    "lunch is free"
+   ],
+   "answer": 1,
+   "explanation": "No lunch for the afternoon session, but a cafe is in the building. Arabic: الغداء غير مشمول",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li004",
+   "q": "TRANSCRIPT (original, read instead of audio): Student: 'Hi, I'd like to register for the Saturday workshop.' Staff: 'Certainly. The morning session is full, but there are places in the afternoon one, from two to four.' Student: 'That's fine. Is lunch included?' Staff: 'Not for the afternoon session, I'm afraid, but there is a cafe in the building. Could I take your email for the confirmation?'\n\nThe staff member asks for the student's email to:",
+   "choices": [
+    "send a receipt",
+    "send the confirmation",
+    "add them to a mailing list",
+    "verify identity"
+   ],
+   "answer": 1,
+   "explanation": "'Could I take your email for the confirmation?' Arabic: لإرسال التأكيد",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li005",
+   "q": "TRANSCRIPT (original): Campus tour guide: 'The library opens at eight on weekdays and nine on Saturdays. Printing is on the second floor - you top up your card at the machine by the stairs. Group study rooms must be booked online; each booking is for two hours, and you can renew once if nobody is waiting. Laptops can be borrowed from the help desk for four hours at a time.'\n\nOn Saturdays, the library opens at:",
+   "choices": [
+    "eight",
+    "nine",
+    "ten",
+    "seven"
+   ],
+   "answer": 1,
+   "explanation": "Nine on Saturdays, eight on weekdays. Arabic: التاسعة أيام السبت",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li006",
+   "q": "TRANSCRIPT (original): Campus tour guide: 'The library opens at eight on weekdays and nine on Saturdays. Printing is on the second floor - you top up your card at the machine by the stairs. Group study rooms must be booked online; each booking is for two hours, and you can renew once if nobody is waiting. Laptops can be borrowed from the help desk for four hours at a time.'\n\nStudents top up their printing cards:",
+   "choices": [
+    "online",
+    "at the machine by the stairs",
+    "at the help desk",
+    "in the cafe"
+   ],
+   "answer": 1,
+   "explanation": "The top-up machine is by the stairs. Arabic: عند الجهاز قرب الدرج",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li007",
+   "q": "TRANSCRIPT (original): Campus tour guide: 'The library opens at eight on weekdays and nine on Saturdays. Printing is on the second floor - you top up your card at the machine by the stairs. Group study rooms must be booked online; each booking is for two hours, and you can renew once if nobody is waiting. Laptops can be borrowed from the help desk for four hours at a time.'\n\nA group study room booking can be renewed:",
+   "choices": [
+    "twice",
+    "once if nobody is waiting",
+    "never",
+    "for four hours"
+   ],
+   "answer": 1,
+   "explanation": "One renewal is allowed when nobody is waiting. Arabic: مرة واحدة إذا لم ينتظر أحد",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li008",
+   "q": "TRANSCRIPT (original): Campus tour guide: 'The library opens at eight on weekdays and nine on Saturdays. Printing is on the second floor - you top up your card at the machine by the stairs. Group study rooms must be booked online; each booking is for two hours, and you can renew once if nobody is waiting. Laptops can be borrowed from the help desk for four hours at a time.'\n\nLaptops are borrowed for:",
+   "choices": [
+    "two hours",
+    "four hours",
+    "one day",
+    "one week"
+   ],
+   "answer": 1,
+   "explanation": "'Four hours at a time.' Arabic: أربع ساعات",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li009",
+   "q": "TRANSCRIPT (original): Landlord: 'The flat is on the third floor, and there is a lift. Rent includes water but not electricity - that averages about forty a month in winter, less in summer. The tenancy starts on the first of next month, and I will need one month's deposit plus the first month in advance. Pets are fine as long as they are small.'\n\nThe rent includes:",
+   "choices": [
+    "electricity",
+    "water",
+    "both bills",
+    "neither bill"
+   ],
+   "answer": 1,
+   "explanation": "Water is included; electricity is not. Arabic: الماء مشمول",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li010",
+   "q": "TRANSCRIPT (original): Landlord: 'The flat is on the third floor, and there is a lift. Rent includes water but not electricity - that averages about forty a month in winter, less in summer. The tenancy starts on the first of next month, and I will need one month's deposit plus the first month in advance. Pets are fine as long as they are small.'\n\nWinter electricity averages about:",
+   "choices": [
+    "fourteen a month",
+    "forty a month",
+    "four hundred a month",
+    "free"
+   ],
+   "answer": 1,
+   "explanation": "'About forty a month in winter.' Arabic: حوالي أربعين شهريا شتاء",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li011",
+   "q": "TRANSCRIPT (original): Landlord: 'The flat is on the third floor, and there is a lift. Rent includes water but not electricity - that averages about forty a month in winter, less in summer. The tenancy starts on the first of next month, and I will need one month's deposit plus the first month in advance. Pets are fine as long as they are small.'\n\nBefore moving in, the tenant must pay:",
+   "choices": [
+    "only the deposit",
+    "deposit plus first month",
+    "two months' rent",
+    "a yearly fee"
+   ],
+   "answer": 1,
+   "explanation": "One month's deposit plus the first month in advance. Arabic: تأمين شهر وأول شهر مقدما",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li012",
+   "q": "TRANSCRIPT (original): Landlord: 'The flat is on the third floor, and there is a lift. Rent includes water but not electricity - that averages about forty a month in winter, less in summer. The tenancy starts on the first of next month, and I will need one month's deposit plus the first month in advance. Pets are fine as long as they are small.'\n\nThe landlord's pet policy is:",
+   "choices": [
+    "no pets",
+    "small pets are allowed",
+    "only cats",
+    "pets cost extra"
+   ],
+   "answer": 1,
+   "explanation": "Pets are fine if small. Arabic: الحيوانات الصغيرة مسموحة",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li013",
+   "q": "TRANSCRIPT (original): Museum announcer: 'Welcome to the City Museum. Today's exhibition on Roman coins is in the east wing, gallery four. Tickets are twelve for adults and free for under-twelves. The guided tour leaves from the main hall at eleven and again at three - places are limited, so sign up at the desk. Photography is allowed everywhere except the manuscript room on the first floor.'\n\nThe Roman coins exhibition is in:",
+   "choices": [
+    "gallery one",
+    "gallery four, east wing",
+    "the main hall",
+    "the first floor"
+   ],
+   "answer": 1,
+   "explanation": "'East wing, gallery four.' Arabic: الجناح الشرقي قاعة أربعة",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li014",
+   "q": "TRANSCRIPT (original): Museum announcer: 'Welcome to the City Museum. Today's exhibition on Roman coins is in the east wing, gallery four. Tickets are twelve for adults and free for under-twelves. The guided tour leaves from the main hall at eleven and again at three - places are limited, so sign up at the desk. Photography is allowed everywhere except the manuscript room on the first floor.'\n\nAdult tickets cost:",
+   "choices": [
+    "ten",
+    "twelve",
+    "twenty",
+    "free"
+   ],
+   "answer": 1,
+   "explanation": "Twelve for adults; under-twelves free. Arabic: اثنا عشر للبالغين",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li015",
+   "q": "TRANSCRIPT (original): Museum announcer: 'Welcome to the City Museum. Today's exhibition on Roman coins is in the east wing, gallery four. Tickets are twelve for adults and free for under-twelves. The guided tour leaves from the main hall at eleven and again at three - places are limited, so sign up at the desk. Photography is allowed everywhere except the manuscript room on the first floor.'\n\nGuided tours leave from the main hall at:",
+   "choices": [
+    "ten and two",
+    "eleven and three",
+    "twelve and four",
+    "nine and one"
+   ],
+   "answer": 1,
+   "explanation": "Tours at eleven and three. Arabic: الحادية عشرة والثالثة",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li016",
+   "q": "TRANSCRIPT (original): Museum announcer: 'Welcome to the City Museum. Today's exhibition on Roman coins is in the east wing, gallery four. Tickets are twelve for adults and free for under-twelves. The guided tour leaves from the main hall at eleven and again at three - places are limited, so sign up at the desk. Photography is allowed everywhere except the manuscript room on the first floor.'\n\nPhotography is NOT allowed in:",
+   "choices": [
+    "the east wing",
+    "the manuscript room",
+    "the main hall",
+    "gallery four"
+   ],
+   "answer": 1,
+   "explanation": "The manuscript room on the first floor is the exception. Arabic: قاعة المخطوطات",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "categories": [
+  {
+   "id": "vocabulary",
+   "title": "Vocabulary",
+   "subtitle": "Band-focused words with Arabic meanings",
+   "icon": "translate",
+   "endorsement": false
+  },
+  {
+   "id": "reading",
+   "title": "Reading",
+   "subtitle": "Timed academic passages",
+   "icon": "menu_book",
+   "endorsement": false
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar & Use",
+   "subtitle": "Structures IELTS rewards",
+   "icon": "edit_note",
+   "endorsement": false
+  },
+  {
+   "id": "listening",
+   "title": "Listening (Transcript)",
+   "subtitle": "Read-the-audio tasks, no audio files",
+   "icon": "hearing",
+   "endorsement": false
+  }
+ ]
+}
