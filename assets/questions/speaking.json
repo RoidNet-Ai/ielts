@@ -223,6 +223,90 @@
    "explanation": "Natural self-correction is a sign of control, not weakness. Arabic: صحح نفسك بهدوء",
    "source": "RoidNet original, IELTS-style",
    "sample": false
+  },
+  {
+   "id": "sp017",
+   "q": "How long is the IELTS Speaking test?",
+   "choices": [
+    "20 to 30 minutes, including a preparation period before the first part",
+    "5 to 8 minutes, as it is the shortest section of the whole test",
+    "11 to 14 minutes",
+    "About 45 minutes, split into four parts with a short break in the middle"
+   ],
+   "answer": 2,
+   "explanation": "The Speaking test lasts 11 to 14 minutes, in three parts, with one examiner.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "sp018",
+   "q": "In Speaking Part 2, how much time do you get to prepare and to speak?",
+   "choices": [
+    "2 minutes to prepare, then up to 1 minute to speak on the task card",
+    "5 minutes to prepare, then up to 4 minutes to speak without a break",
+    "No time to prepare, and you must start to speak as soon as you get the card",
+    "1 minute to prepare, then up to 2 minutes to speak"
+   ],
+   "answer": 3,
+   "explanation": "You receive a card, have one minute to prepare (you may make notes) and then speak for up to two minutes.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "sp019",
+   "q": "What is Speaking Part 3 about?",
+   "choices": [
+    "More abstract questions connected to the Part 2 topic",
+    "Short questions about your home, family, work and studies",
+    "A long talk on a card topic that you have prepared in advance",
+    "A role play with the examiner in which you order food at a cafe"
+   ],
+   "answer": 0,
+   "explanation": "Part 3 lasts 4 to 5 minutes and develops the Part 2 topic into more abstract ideas, so give reasons and examples.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "sp020",
+   "q": "Which topics are used in Speaking Part 1?",
+   "choices": [
+    "Technical subjects of the field that the test taker plans to study",
+    "Familiar topics such as home, family, work, studies and interests",
+    "Abstract ideas about society, such as the future of work and education",
+    "Current news stories that the examiner chooses from that morning's paper"
+   ],
+   "answer": 1,
+   "explanation": "Part 1 (4 to 5 minutes) has general questions about you and familiar topics. Abstract questions belong in Part 3.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "sp021",
+   "q": "Your Speaking examiner asks something you did not hear well. What is best?",
+   "choices": [
+    "Stay silent until the examiner moves to the next question on the list",
+    "Answer a different question that you prepared at home for the same topic",
+    "Politely ask the examiner to repeat the question",
+    "Guess at the meaning and speak for as long as you can on that guess"
+   ],
+   "answer": 2,
+   "explanation": "Asking for a repeat is natural and not penalised. Answering a different question misses the task.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "sp022",
+   "q": "How are IELTS results reported?",
+   "choices": [
+    "As a percentage from 0 to 100 for each of the four test sections",
+    "As pass or fail, decided by each university after the test is taken",
+    "On a 12-band scale where 12 is the level of a native speaker",
+    "On a 9-band scale from 1 to 9"
+   ],
+   "answer": 3,
+   "explanation": "The official guide says results use a 9-band scale from 1 (lowest) to 9 (highest), and all IELTS formats share it.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
   }
  ]
 }

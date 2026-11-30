@@ -223,6 +223,76 @@
    "explanation": "A topic sentence states the paragraph's controlling idea clearly. Arabic: جملة افتتاحية للفقرة",
    "source": "RoidNet original, IELTS-style",
    "sample": false
+  },
+  {
+   "id": "wr017",
+   "q": "What is the minimum word count for IELTS Writing Task 1?",
+   "choices": [
+    "250 words, which is the same count that is asked for in Task 2",
+    "150 words",
+    "100 words, as the task is a short description of the given visual",
+    "200 words, because it carries a higher mark than the second task does"
+   ],
+   "answer": 1,
+   "explanation": "Task 1 asks for at least 150 words in about 20 minutes. Task 2 asks for at least 250 words in about 40 minutes.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "wr018",
+   "q": "What do you do in IELTS Academic Writing Task 1?",
+   "choices": [
+    "Write a letter to a friend asking for information about a course of study",
+    "Give your opinion on a social issue and support it with your own examples",
+    "Describe a graph, table, chart or diagram in your own words",
+    "Summarise a reading passage that you studied in the Reading test earlier"
+   ],
+   "answer": 2,
+   "explanation": "Academic Task 1 asks you to describe visual information. A letter is the General Training Task 1.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "wr019",
+   "q": "How should you split the 60 minutes of the Writing test?",
+   "choices": [
+    "About 40 minutes on Task 1 and 20 on Task 2, since it comes first in the paper",
+    "An equal 30 minutes on each task, so that both get the same level of care",
+    "All 60 minutes on Task 2, because Task 1 is only a warm-up for the real work",
+    "About 20 minutes on Task 1 and 40 on Task 2"
+   ],
+   "answer": 3,
+   "explanation": "Task 2 is longer and weighs more, so the official guide suggests about 40 minutes for it and 20 for Task 1.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "wr020",
+   "q": "What is asked in IELTS Writing Task 2?",
+   "choices": [
+    "To discuss a point of view, argument or problem",
+    "To describe the trends in a line graph using the past tense only for them",
+    "To write a formal letter that explains a problem to the manager of a company",
+    "To copy and correct the grammar mistakes found in a short model paragraph"
+   ],
+   "answer": 0,
+   "explanation": "Task 2 gives a point of view, argument or problem to discuss, in at least 250 words, in both Academic and General Training.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "wr021",
+   "q": "What is a safe habit if you finish Task 2 with ten minutes left?",
+   "choices": [
+    "Start Task 1 again from the beginning to add more detail to the first answer",
+    "Check grammar, spelling and the word count",
+    "Add several new paragraphs of unrelated ideas to push the length far above the minimum",
+    "Rewrite the conclusion in a new language style that you have not practised"
+   ],
+   "answer": 1,
+   "explanation": "Spare time is best used to proofread. Unrelated extra text does not help, and a rewrite late in the test risks new errors.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
   }
  ]
 }

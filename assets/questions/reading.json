@@ -335,6 +335,62 @@
    "explanation": "Useful technology, real costs, conservation still needed. Arabic: مفيدة لكنها لا تغني عن الترشيد",
    "source": "Original passage, IELTS-style",
    "sample": false
+  },
+  {
+   "id": "rd025",
+   "q": "How many questions does the IELTS Reading test contain, and how long do you have?",
+   "choices": [
+    "30 questions in 45 minutes, with extra time added for copying the answers",
+    "40 questions in 60 minutes",
+    "40 questions in 90 minutes, which includes ten minutes of reading time at the start",
+    "50 questions in 60 minutes, with a separate break between the sections"
+   ],
+   "answer": 1,
+   "explanation": "The Reading test has 40 questions and lasts 60 minutes, including transfer time, per the official IELTS test format.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "rd026",
+   "q": "How many reading passages are in IELTS Academic Reading?",
+   "choices": [
+    "Five or six texts of varying length covering everyday and work topics",
+    "Two passages, each followed by twenty questions on its content",
+    "Three long passages",
+    "Four passages, each taken from a different university textbook only"
+   ],
+   "answer": 2,
+   "explanation": "Academic Reading has three sections, each with one long passage. Five or six texts is the General Training format.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "rd027",
+   "q": "Where do the texts in IELTS Academic Reading come from?",
+   "choices": [
+    "Only specialist scientific papers that need subject knowledge to understand them",
+    "Only private letters and adverts, written for everyday use at work and home",
+    "Only textbooks for one subject chosen by the test taker before the test day",
+    "Books, journals and newspapers, on topics of general interest"
+   ],
+   "answer": 3,
+   "explanation": "The topics are of general interest to students, so no specialist knowledge is needed. Texts may include diagrams, graphs or illustrations.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "rd028",
+   "q": "Which reading strategy suits a test with three long passages in 60 minutes?",
+   "choices": [
+    "Skim for the main idea, then scan for keywords",
+    "Read every word of each passage slowly before you look at any of the questions",
+    "Translate each sentence into your first language to be sure you understand it",
+    "Spend most of the time on the first passage and guess the rest in the last minutes"
+   ],
+   "answer": 0,
+   "explanation": "With about 20 minutes per passage, skim for structure and scan for keywords. Reading every word leaves too little time for the later passages.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
   }
  ]
 }

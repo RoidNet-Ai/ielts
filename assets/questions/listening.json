@@ -223,6 +223,76 @@
    "explanation": "The manuscript room on the first floor is the exception. Arabic: قاعة المخطوطات",
    "source": "Original transcript, IELTS-style",
    "sample": false
+  },
+  {
+   "id": "li017",
+   "q": "How many times do you hear each recording in the IELTS Listening test?",
+   "choices": [
+    "Once only",
+    "Twice, with a short pause between the two plays of each recording",
+    "As many times as you ask the invigilator to replay it during the test",
+    "Twice for Parts 1 and 2 and once for Parts 3 and 4 of the test"
+   ],
+   "answer": 0,
+   "explanation": "The official IELTS guide says you hear the recordings once only, so you must read the questions ahead and answer while listening.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "li018",
+   "q": "How many parts does the IELTS Listening test have, and how many questions in total?",
+   "choices": [
+    "Three parts and 30 questions, with ten questions in each part of the test",
+    "Four parts and 40 questions",
+    "Four parts and 50 questions, with the last part being the longest one",
+    "Five parts and 40 questions, with one part used only for unmarked trial items"
+   ],
+   "answer": 1,
+   "explanation": "The Listening test has four recorded parts, two conversations and two monologues, with 40 questions in total over about 30 minutes.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "li019",
+   "q": "Which kind of recording is Part 4 of the IELTS Listening test?",
+   "choices": [
+    "A conversation between a tutor and a student about a university assignment",
+    "A conversation between two people in an everyday social setting such as booking",
+    "A monologue on an academic subject",
+    "A short announcement on local facilities given to a group of new residents"
+   ],
+   "answer": 2,
+   "explanation": "Part 4 is a monologue on an academic subject, for example a university lecture. Part 3 is the educational conversation.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "li020",
+   "q": "Which accents can appear in the IELTS Listening recordings?",
+   "choices": [
+    "Only standard British English, as spoken in news broadcasts of the country",
+    "Only North American English, since most test takers study in that region",
+    "British and Indian English only, because those are the most common test accents",
+    "British, Australian, New Zealand and North American"
+   ],
+   "answer": 3,
+   "explanation": "IELTS uses a range of English accents in Listening, including British, Australian, New Zealand and North American, so practise with all of them.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "li021",
+   "q": "When should you read the questions for a Listening part?",
+   "choices": [
+    "Before the recording starts, in the time given",
+    "After the recording ends, when you have heard every detail you need to use",
+    "Only after you hear the speaker mention the first answer in that part",
+    "At the end of the test, using the transcript the invigilator hands out"
+   ],
+   "answer": 0,
+   "explanation": "You hear the audio once, so use the time before each part to read the questions and predict the kind of answer needed.",
+   "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
   }
  ]
 }
