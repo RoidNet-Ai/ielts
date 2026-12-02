@@ -91,7 +91,7 @@ class ProgressData {
   final bool disclaimerAccepted;
   final String lastCategory;
 
-  /// 'system', 'en' or 'ar'.
+  /// 'system', 'en', 'ar' or 'tr'.
   final String localeCode;
 
   /// Planned test date window: '' (not asked), 'soon' (within 2 weeks),

@@ -84,6 +84,10 @@ class SettingsPage extends ConsumerWidget {
                         value: 'ar',
                         child: Text('العربية'),
                       ),
+                      const DropdownMenuItem(
+                        value: 'tr',
+                        child: Text('Türkçe'),
+                      ),
                     ],
                     onChanged: (v) {
                       if (v != null) {

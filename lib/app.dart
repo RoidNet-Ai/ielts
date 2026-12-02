@@ -103,7 +103,7 @@ class CdlPrepApp extends ConsumerWidget {
       locale: progress.localeCode == 'system'
           ? null
           : Locale(progress.localeCode),
-      supportedLocales: const [Locale('en'), Locale('ar')],
+      supportedLocales: const [Locale('en'), Locale('ar'), Locale('tr')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       builder: (context, child) => _FirstRunGate(child: child!),
     );

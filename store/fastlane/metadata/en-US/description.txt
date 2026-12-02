@@ -1,8 +1,8 @@
-IELTS Prep: Practice Test 2027 is an offline IELTS practice app built for Arabic speakers - every question carries an Arabic explanation alongside the English one.
+IELTS Prep: Practice Test 2027 is an offline IELTS practice app built for Arabic and Turkish speakers - every question carries an explanation in Arabic and Turkish alongside the English one.
 
 What you get:
 - 100 original IELTS-style questions: Vocabulary (36, with the Arabic meaning of every word), Reading (24, three original academic passages), Grammar & Use (24) and Listening (16, transcript-based tasks - no audio files).
-- Arabic explanations for every question - the gap other IELTS apps leave open.
+- Explanations for every question in Arabic and Turkish - the gap other IELTS apps leave open.
 - Vocabulary organized by band level with Arabic meanings, so you learn the words examiners reward.
 - Timed mock tests, a missed-question queue, stats and daily goals.
 - Works fully offline. Your progress never leaves your device.
