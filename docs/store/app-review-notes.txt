@@ -1,4 +1,4 @@
-App Review Notes - IELTS Prep: Practice Test 2027 (com.roidnet.ielts)
+App Review Notes - IELTS Band Journey: Arabic (com.roidnet.ielts)
 
 Purpose and audience:
 Offline IELTS-style practice for students preparing for the IELTS test,
@@ -9,6 +9,19 @@ explanation. Timed mock exams, missed-question review, bookmarks,
 daily goal, band-score calculator and progress stats. No account,
 no login, no user-generated content, no backend; progress stays on
 the device.
+
+How this app is distinct (not a repeated exam-question template):
+This is a language-skills journey, not a generic subject question bank.
+The home screen is a skill route (Listening, Reading, Writing, Speaking
+stations, plus Vocabulary and Grammar support) with a target band,
+journey progress ring, daily goal and missed-question queue. Questions
+stay in English like the real test, while every answer is explained in
+Arabic (and Turkish), which is the core help for Arabic/Turkish speakers.
+Listening is transcript-based with device-voice read-aloud, and there is
+a band-score calculator. It has its own globe/speech-bubble route icon,
+blue/orange identity, home layout and screenshots, and its content
+(360 original language questions, 60 per section) does not overlap the
+subject-exam content of our other exam apps.
 
 Non-affiliation disclaimer (also shown in the app and listing):
 IELTS is a registered trademark of the British Council, IDP: IELTS
