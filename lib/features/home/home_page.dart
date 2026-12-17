@@ -255,10 +255,7 @@ class _CategoryTile extends ConsumerWidget {
                         'total': '${questions.length}'
                       })}  ·  ${context.tr('lockedCount', {
                         'n': '${questions.length - open}'
-                      })}' +
-                    (answered > 0
-                        ? '  ·  ${context.tr('doneN', {'n': '$answered'})}'
-                        : '')),
+                      })}${answered > 0 ? '  ·  ${context.tr('doneN', {'n': '$answered'})}' : ''}'),
         trailing: empty
             ? null
             : _AccuracyBadge(questions: questions, progress: progress),

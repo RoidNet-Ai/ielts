@@ -5,7 +5,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/config/app_config.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
-import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 
 /// Four short steps: welcome and language, target band, test date,
@@ -76,7 +75,7 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
                       }
                     },
                     child: Text(_step < _steps - 1
-                        ? context.tr('continue')
+                        ? context.tr('continueBtn')
                         : context.tr('onboardingDone')),
                   ),
                 ],

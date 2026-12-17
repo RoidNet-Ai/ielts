@@ -68,7 +68,6 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
   }
 
   Future<void> _close() async {
-    final billing = ref.read(billingProvider);
     final progress = ref.read(progressProvider);
     final notifier = ref.read(progressProvider.notifier);
     // Owner rule: closing the first paywall immediately shows the
