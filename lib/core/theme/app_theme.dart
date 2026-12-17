@@ -64,7 +64,7 @@ class AppTheme {
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
-          minimumSize: const Size.fromHeight(52),
+          minimumSize: const Size(0, 52),
           textStyle:
               const TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
           shape:

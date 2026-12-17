@@ -8,7 +8,7 @@ and Turkish speakers, with an Arabic explanation on every question.
   questions; disclaimer in app and listing (IELTS is a trademark of the
   British Council / IDP / Cambridge English, not affiliated).
 - Free tier: 35% of every section open (21 of 60), capped at 100 per
-  section; rewarded ad opens +10 in a section; Pro opens all, no ads.
+  section; rewarded ad opens +10 in a section; Pro opens all and turns ads off.
   Fail-closed gating; paywall once after onboarding, closing it shows
   the discount offer, closing that goes home.
 - Products: pro_weekly $2.99, pro_monthly $6.99, pro_yearly $29.99,
