@@ -1,14 +1,15 @@
 IELTS Band Journey: Arabic is an offline, independent IELTS-style practice app built as a language journey: Listening, Reading, Writing and Speaking stations built for Arabic and Turkish speakers. Every question carries an explanation in Arabic alongside the English one.
 
-Why this app is different: it is a language journey, not a plain question list. You follow one route through Listening, Reading, Writing and Speaking stations, with Vocabulary and Grammar support, a target band, journey progress and a missed-question queue. Arabic and Turkish explanations help you understand each answer in simple words.
+Why this app is different: it is a language journey, not a plain question list. You follow one route through Listening, Reading, Writing and Speaking stations, with Vocabulary and Grammar support, a target band, journey progress and a missed-question queue. An Arabic explanation for every question (Turkish for most questions) helps you understand each answer in simple words. Writing and Speaking practice follows the four assessment criteria for each skill, with model answers and clear reasons why weaker choices lose marks.
 
 What you get:
-- 360 original IELTS-style questions: Vocabulary, Reading, Grammar, Listening (written transcripts, device voice reads questions aloud), Writing and Speaking - 60 questions in each section.
+- 720 original IELTS-style questions: Vocabulary, Reading, Grammar, Listening (written transcripts, device voice reads questions aloud), Writing and Speaking - 120 questions in each section.
 - An Arabic explanation for every question, so you understand why the answer is right.
+- Writing and Speaking model answers judged by the real assessment criteria: task response, coherence, vocabulary, grammar, fluency and pronunciation.
 - Timed mock exams, a missed-question queue, bookmarks, daily goals, stats and a band-score calculator.
 - Works fully offline. Your progress never leaves your device.
 
-Free plan: 35% of every section is open (21 of 60 questions per section). Watch a video to open 10 more questions in a section. Pro opens everything, turns ads off, and is available weekly, monthly, yearly or as a one-time lifetime purchase.
+Free plan: 35% of every section is open (42 of 120 questions per section). Watch a video to open 10 more questions in a section. Pro opens everything, turns ads off, and is available weekly, monthly, yearly or as a one-time lifetime purchase.
 
 Note: IELTS is a registered trademark of the British Council, IDP: IELTS Australia and Cambridge English. This is an independent app: those owners do not endorse and are not affiliated with this app. All questions are original - not official test content. Verify the current test format at ielts.org. Listening tasks use written transcripts; there are no recorded audio files. Your device voice can read questions aloud.
 

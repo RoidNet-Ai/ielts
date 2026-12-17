@@ -5,6 +5,7 @@ import 'package:ielts/core/state/app_state.dart';
 void main() {
   test('free tier is 35% per section, capped at 100', () {
     expect(FreeTier.freeCount(60), 21);
+    expect(FreeTier.freeCount(120), 42); // current bank: 120 per section
     expect(FreeTier.freeCount(100), 35);
     expect(FreeTier.freeCount(1000), 100);
     expect(FreeTier.freeCount(0), 0);

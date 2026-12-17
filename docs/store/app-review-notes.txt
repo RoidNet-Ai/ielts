@@ -2,9 +2,9 @@ App Review Notes - IELTS Band Journey: Arabic (com.roidnet.ielts)
 
 Purpose and audience:
 Offline IELTS-style practice for students preparing for the IELTS test,
-especially Arabic and Turkish speakers. 360 original practice questions
+especially Arabic and Turkish speakers. 720 original practice questions
 in 6 sections (Vocabulary, Reading, Grammar, Listening transcript,
-Writing, Speaking), 60 per section, each with an English and Arabic
+Writing, Speaking), 120 per section, each with an English and Arabic
 explanation. Timed mock exams, missed-question review, bookmarks,
 daily goal, band-score calculator and progress stats. No account,
 no login, no user-generated content, no backend; progress stays on
@@ -16,11 +16,15 @@ The home screen is a skill route (Listening, Reading, Writing, Speaking
 stations, plus Vocabulary and Grammar support) with a target band,
 journey progress ring, daily goal and missed-question queue. Questions
 stay in English like the real test, while every answer is explained in
-Arabic (and Turkish), which is the core help for Arabic/Turkish speakers.
+Arabic (Turkish for 536 of 720), which is the core help for Arabic and
+Turkish speakers. Writing and Speaking practice is built around the
+four assessment criteria for each skill, with model-answer choices and
+explanations of why weaker options lose marks. No band score is
+promised.
 Listening is transcript-based with device-voice read-aloud, and there is
 a band-score calculator. It has its own globe/speech-bubble route icon,
 blue/orange identity, home layout and screenshots, and its content
-(360 original language questions, 60 per section) does not overlap the
+(720 original language questions, 120 per section) does not overlap the
 subject-exam content of our other exam apps.
 
 Non-affiliation disclaimer (also shown in the app and listing):
@@ -32,8 +36,8 @@ questions. Listening tasks are transcript-based reading practice;
 there are no recorded audio files; the device voice can read open questions aloud (free and Pro).
 
 Free tier and paid content:
-Free opens 35% of every section (21 of 60 questions per section,
-126 total), with lock counts visible. Watching a rewarded ad opens
+Free opens 35% of every section (42 of 120 questions per section,
+252 total), with lock counts visible. Watching a rewarded ad opens
 10 more questions in one section. Pro unlocks all questions, all
 mock exams and removes all ads. The paywall is shown once after
 onboarding; closing it shows a one-time discount offer with real
@@ -61,7 +65,7 @@ study reminder. No analytics account, no sign-in, no data upload.
 Regional differences: none in content. UI languages: English,
 Arabic (RTL), Turkish. Questions and choices stay in English like
 the real test; explanations are available in Arabic (all questions)
-and Turkish (original bank).
+and Turkish (536 of 720 questions).
 
 How to reach paid content for review: finish onboarding, accept the
 disclaimer, the paywall appears; or open any section in Practice -

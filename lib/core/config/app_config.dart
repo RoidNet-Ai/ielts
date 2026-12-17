@@ -6,9 +6,9 @@ class AppConfig {
   // Identity
   static const String packageName = 'com.roidnet.ielts';
   static const String packageSuffix = 'ielts';
-  static const String appName = 'IELTS Prep';
-  static const String appNameAr = 'تحضير IELTS';
-  static const String storeTitle = 'IELTS Prep: Practice Test 2027';
+  static const String appName = 'IELTS Band Journey';
+  static const String appNameAr = 'رحلة الباند IELTS';
+  static const String storeTitle = 'IELTS Band Journey: Arabic';
   static const String developerName = 'RoidNet';
 
   // Monetization (owner rules): free tier opens 35% of every section,

@@ -89,7 +89,7 @@ class Reminders {
     await _init();
     await _schedule(
       minutes(prefs),
-      prefs.getString('reminder_title') ?? 'IELTS Prep',
+      prefs.getString('reminder_title') ?? 'IELTS Band Journey',
       prefs.getString('reminder_body') ?? '',
     );
   }

@@ -15,6 +15,20 @@
    "sample": false
   },
   {
+   "id": "rd061",
+   "q": "PASSAGE (original): Night markets have become popular in several large cities. They open after sunset, when temperatures fall, and sell food, clothes and handmade goods. Supporters say the markets create jobs for small traders and give families a cheap place to spend the evening. Critics, however, point to noise, litter and traffic jams in nearby streets. Some cities now limit market hours and require traders to clean their area before leaving. Early results suggest that clear rules can keep most benefits while reducing the problems for residents.\n\nWhat is the main idea of the passage?",
+   "choices": [
+    "Night markets bring benefits but need rules to limit problems",
+    "Night markets should be banned in all cities",
+    "Families spend too much money at night",
+    "Traders refuse to clean their areas"
+   ],
+   "answer": 0,
+   "explanation": "The passage balances benefits (jobs, cheap evenings) with problems (noise, litter) and ends with rules as the solution.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd002",
    "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nA mature canopy helps during storms because it:",
    "choices": [
@@ -26,6 +40,20 @@
    "answer": 0,
    "explanation": "The canopy intercepts rainfall, easing pressure on drainage systems. Arabic: تعترض مياه المطر",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd062",
+   "q": "PASSAGE (original): Night markets have become popular in several large cities. They open after sunset, when temperatures fall, and sell food, clothes and handmade goods. Supporters say the markets create jobs for small traders and give families a cheap place to spend the evening. Critics, however, point to noise, litter and traffic jams in nearby streets. Some cities now limit market hours and require traders to clean their area before leaving. Early results suggest that clear rules can keep most benefits while reducing the problems for residents.\n\nAccording to the passage, why do night markets open after sunset?",
+   "choices": [
+    "Because traders sleep during the day",
+    "Because temperatures are lower then",
+    "Because shops are closed by law",
+    "Because families work at night"
+   ],
+   "answer": 1,
+   "explanation": "The text says they open after sunset, when temperatures fall. Other options are not stated.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -43,6 +71,20 @@
    "sample": false
   },
   {
+   "id": "rd063",
+   "q": "PASSAGE (original): Night markets have become popular in several large cities. They open after sunset, when temperatures fall, and sell food, clothes and handmade goods. Supporters say the markets create jobs for small traders and give families a cheap place to spend the evening. Critics, however, point to noise, litter and traffic jams in nearby streets. Some cities now limit market hours and require traders to clean their area before leaving. Early results suggest that clear rules can keep most benefits while reducing the problems for residents.\n\nTrue, False or Not Given: Some cities require traders to clean their area.",
+   "choices": [
+    "False",
+    "Not Given",
+    "True",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "The passage states this directly: cities require traders to clean their area before leaving.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd004",
    "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nArborists recommend investing in:",
    "choices": [
@@ -54,6 +96,20 @@
    "answer": 2,
    "explanation": "Spending on soil volume at planting pays for itself in reduced replacements. Arabic: حجم التربة عند الزراعة",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd064",
+   "q": "PASSAGE (original): Night markets have become popular in several large cities. They open after sunset, when temperatures fall, and sell food, clothes and handmade goods. Supporters say the markets create jobs for small traders and give families a cheap place to spend the evening. Critics, however, point to noise, litter and traffic jams in nearby streets. Some cities now limit market hours and require traders to clean their area before leaving. Early results suggest that clear rules can keep most benefits while reducing the problems for residents.\n\nThe word 'litter' in the passage is closest in meaning to:",
+   "choices": [
+    "bright lights",
+    "loud music",
+    "parked cars",
+    "rubbish left in a public place"
+   ],
+   "answer": 3,
+   "explanation": "Litter is rubbish dropped in public. Critics complain about noise, litter and traffic together.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -71,6 +127,20 @@
    "sample": false
   },
   {
+   "id": "rd065",
+   "q": "PASSAGE (original): A small town in the north replaced its old street lights with lights that turn brighter only when a person or car passes. At other times they stay dim. Engineers say the system saves about half the electricity of the old lights. Some residents worried that dim streets would feel unsafe, but police records in the first year showed no rise in accidents or crime. The town now plans to use the savings to repair pavements, which residents had requested for years.\n\nWhat does the new lighting system do?",
+   "choices": [
+    "It becomes brighter when someone passes",
+    "It turns off completely at midnight",
+    "It changes colour every hour",
+    "It works only in winter"
+   ],
+   "answer": 0,
+   "explanation": "The lights turn brighter only when a person or car passes and stay dim otherwise.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd006",
    "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nWhich is NOT mentioned as a benefit of urban trees?",
    "choices": [
@@ -82,6 +152,20 @@
    "answer": 0,
    "explanation": "Rainfall interception, cooling and property values appear; drinking water does not. Arabic: مياه الشرب غير مذكورة",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd066",
+   "q": "PASSAGE (original): A small town in the north replaced its old street lights with lights that turn brighter only when a person or car passes. At other times they stay dim. Engineers say the system saves about half the electricity of the old lights. Some residents worried that dim streets would feel unsafe, but police records in the first year showed no rise in accidents or crime. The town now plans to use the savings to repair pavements, which residents had requested for years.\n\nHow much electricity does the system save?",
+   "choices": [
+    "About a quarter",
+    "About half",
+    "Almost all of it",
+    "None at all"
+   ],
+   "answer": 1,
+   "explanation": "Engineers say it saves about half the electricity of the old lights.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -99,6 +183,20 @@
    "sample": false
   },
   {
+   "id": "rd067",
+   "q": "PASSAGE (original): A small town in the north replaced its old street lights with lights that turn brighter only when a person or car passes. At other times they stay dim. Engineers say the system saves about half the electricity of the old lights. Some residents worried that dim streets would feel unsafe, but police records in the first year showed no rise in accidents or crime. The town now plans to use the savings to repair pavements, which residents had requested for years.\n\nTrue, False or Not Given: Crime rose in the first year of the new lights.",
+   "choices": [
+    "True",
+    "Not Given",
+    "False",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "Police records showed no rise in accidents or crime, so the statement is false, not merely absent.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd008",
    "q": "PASSAGE (original): Urban trees do more than decorate streets. A mature canopy intercepts rainfall, easing pressure on drains during storms, and its shade can lower pavement temperatures by several degrees on hot afternoons. Cities that invest in tree cover also report measurable gains in property values along planted streets. Yet urban trees live hard lives: compacted soil, road salt and restricted root space mean that a street tree's average lifespan is a fraction of what the same species would reach in a forest. Arborists argue that spending on soil volume at planting time pays for itself many times over in reduced replacement costs.\n\nTRUE / FALSE / NOT GIVEN: Trees in forests always live longer than street trees of a different species.",
    "choices": [
@@ -110,6 +208,20 @@
    "answer": 2,
    "explanation": "The comparison is only made for the same species. Arabic: المقارنة لنفس النوع فقط",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd068",
+   "q": "PASSAGE (original): A small town in the north replaced its old street lights with lights that turn brighter only when a person or car passes. At other times they stay dim. Engineers say the system saves about half the electricity of the old lights. Some residents worried that dim streets would feel unsafe, but police records in the first year showed no rise in accidents or crime. The town now plans to use the savings to repair pavements, which residents had requested for years.\n\nWhat will the town do with the money saved?",
+   "choices": [
+    "Build a new airport outside the town for tourists",
+    "Buy more street lights",
+    "Lower all taxes",
+    "Repair pavements"
+   ],
+   "answer": 3,
+   "explanation": "The town plans to use the savings to repair pavements, as residents requested.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -127,6 +239,20 @@
    "sample": false
   },
   {
+   "id": "rd069",
+   "q": "PASSAGE (original): Learning a musical instrument as an adult is slower than learning as a child, but it is far from pointless. Adults often practise more regularly because they chose the instrument themselves. Teachers report that adult students understand patterns in music quickly, even if their fingers need more time. Short daily practice, even fifteen minutes, usually beats one long weekly session. The goal also matters: adults who play with friends tend to continue longer than those who only aim at exams.\n\nWhat is the writer's main point about adult learners?",
+   "choices": [
+    "They can learn well, in some ways better than children expect",
+    "They should never start an instrument",
+    "They learn faster than children in every way",
+    "They only learn for exams"
+   ],
+   "answer": 0,
+   "explanation": "Adults are slower in some ways but practise regularly and understand patterns quickly.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd010",
    "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nAccording to employees, the office's value now lies in:",
    "choices": [
@@ -138,6 +264,20 @@
    "answer": 3,
    "explanation": "The value is in collaborative activities, not solo work. Arabic: التعاون والإرشاد وخدمة العملاء",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd070",
+   "q": "PASSAGE (original): Learning a musical instrument as an adult is slower than learning as a child, but it is far from pointless. Adults often practise more regularly because they chose the instrument themselves. Teachers report that adult students understand patterns in music quickly, even if their fingers need more time. Short daily practice, even fifteen minutes, usually beats one long weekly session. The goal also matters: adults who play with friends tend to continue longer than those who only aim at exams.\n\nAccording to teachers, what do adult students understand quickly?",
+   "choices": [
+    "How to buy instruments",
+    "Patterns in music",
+    "The history of music",
+    "How to teach children"
+   ],
+   "answer": 1,
+   "explanation": "Teachers report adult students understand patterns in music quickly.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -155,6 +295,20 @@
    "sample": false
   },
   {
+   "id": "rd071",
+   "q": "PASSAGE (original): Learning a musical instrument as an adult is slower than learning as a child, but it is far from pointless. Adults often practise more regularly because they chose the instrument themselves. Teachers report that adult students understand patterns in music quickly, even if their fingers need more time. Short daily practice, even fifteen minutes, usually beats one long weekly session. The goal also matters: adults who play with friends tend to continue longer than those who only aim at exams.\n\nTrue, False or Not Given: Fifteen minutes of daily practice is usually better than one long weekly session.",
+   "choices": [
+    "False",
+    "Not Given",
+    "True",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "The passage says short daily practice usually beats one long weekly session.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd012",
    "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\n'a subtler story' implies the reality is:",
    "choices": [
@@ -166,6 +320,20 @@
    "answer": 1,
    "explanation": "Subtle means not obvious; the emptying prediction was too simple. Arabic: أكثر تعقيدا من المتوقع",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd072",
+   "q": "PASSAGE (original): Learning a musical instrument as an adult is slower than learning as a child, but it is far from pointless. Adults often practise more regularly because they chose the instrument themselves. Teachers report that adult students understand patterns in music quickly, even if their fingers need more time. Short daily practice, even fifteen minutes, usually beats one long weekly session. The goal also matters: adults who play with friends tend to continue longer than those who only aim at exams.\n\nWhich adults tend to continue playing longest?",
+   "choices": [
+    "Those who only aim at exams",
+    "Those who practise once a month",
+    "Those who buy expensive instruments",
+    "Those who play with friends"
+   ],
+   "answer": 3,
+   "explanation": "Adults who play with friends continue longer than exam-only learners.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -183,6 +351,20 @@
    "sample": false
   },
   {
+   "id": "rd073",
+   "q": "PASSAGE (original): City farms on rooftops are growing in popularity. On a flat roof, workers grow vegetables in shallow soil or in water without soil. The food travels only a few metres to shops below, so it stays fresh and needs little transport. Rooftop farms also cool the building under them in summer. However, roofs must be strong enough to carry wet soil, and water supply can be expensive in dry months. For these reasons, most rooftop farms remain small and sell mainly to nearby restaurants.\n\nWhy does rooftop food stay fresh?",
+   "choices": [
+    "It travels only a short distance to shops",
+    "It is frozen immediately",
+    "It grows without water",
+    "It is picked at night"
+   ],
+   "answer": 0,
+   "explanation": "The food travels only a few metres to shops below, so it stays fresh.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd014",
    "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nThe final sentence implies employees will commute when:",
    "choices": [
@@ -194,6 +376,20 @@
    "answer": 1,
    "explanation": "'The commute needs a purpose people can feel.' Arabic: هدف ملموس",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd074",
+   "q": "PASSAGE (original): City farms on rooftops are growing in popularity. On a flat roof, workers grow vegetables in shallow soil or in water without soil. The food travels only a few metres to shops below, so it stays fresh and needs little transport. Rooftop farms also cool the building under them in summer. However, roofs must be strong enough to carry wet soil, and water supply can be expensive in dry months. For these reasons, most rooftop farms remain small and sell mainly to nearby restaurants.\n\nWhat is one problem with rooftop farms?",
+   "choices": [
+    "Vegetables cannot grow on roofs",
+    "Roofs must be strong enough for wet soil",
+    "Restaurants refuse the food",
+    "Buildings become too cold in winter"
+   ],
+   "answer": 1,
+   "explanation": "Roofs must carry wet soil, and water can be expensive. The other options contradict the text.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -211,6 +407,20 @@
    "sample": false
   },
   {
+   "id": "rd075",
+   "q": "PASSAGE (original): City farms on rooftops are growing in popularity. On a flat roof, workers grow vegetables in shallow soil or in water without soil. The food travels only a few metres to shops below, so it stays fresh and needs little transport. Rooftop farms also cool the building under them in summer. However, roofs must be strong enough to carry wet soil, and water supply can be expensive in dry months. For these reasons, most rooftop farms remain small and sell mainly to nearby restaurants.\n\nTrue, False or Not Given: Rooftop farms cool the building below in summer.",
+   "choices": [
+    "False",
+    "Not Given",
+    "True",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "The passage states this benefit directly.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd016",
    "q": "PASSAGE (original): Remote work was expected to empty city centres, but the data tell a subtler story. Offices in major capitals are indeed quieter on Mondays and Fridays, yet midweek occupancy has recovered strongly. What changed is not where people work but why they come in: employees report that the office's value now lies in collaboration, mentoring and client contact rather than solo desk work. Companies that redesigned floors for group work report higher satisfaction than those that simply mandated attendance. The commute, it turns out, needs a purpose people can feel.\n\nThe best title for the passage is:",
    "choices": [
@@ -222,6 +432,20 @@
    "answer": 3,
    "explanation": "The passage argues the office persists but with a changed purpose. Arabic: غرض جديد للمكتب",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd076",
+   "q": "PASSAGE (original): City farms on rooftops are growing in popularity. On a flat roof, workers grow vegetables in shallow soil or in water without soil. The food travels only a few metres to shops below, so it stays fresh and needs little transport. Rooftop farms also cool the building under them in summer. However, roofs must be strong enough to carry wet soil, and water supply can be expensive in dry months. For these reasons, most rooftop farms remain small and sell mainly to nearby restaurants.\n\nWho buys most rooftop farm produce, according to the passage?",
+   "choices": [
+    "Supermarkets in other countries",
+    "Airlines",
+    "Schools only",
+    "Nearby restaurants"
+   ],
+   "answer": 3,
+   "explanation": "Most rooftop farms sell mainly to nearby restaurants.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -239,6 +463,20 @@
    "sample": false
   },
   {
+   "id": "rd077",
+   "q": "PASSAGE (original): For years, doctors advised patients with back pain to rest in bed. Newer research suggests the opposite for most people: gentle movement helps recovery. Walking, stretching and returning to normal activities slowly usually reduce pain faster than complete rest. Bed rest for more than a day or two can weaken muscles and make stiffness worse. Of course, serious injuries and warning signs still need urgent medical care. The general message is simple: keep moving, but increase activity step by step.\n\nWhat does newer research suggest for most back pain?",
+   "choices": [
+    "Gentle movement helps recovery",
+    "Complete bed rest is always best",
+    "Patients should run every day",
+    "Medicine is never needed"
+   ],
+   "answer": 0,
+   "explanation": "Gentle movement and slow return to normal activities usually reduce pain faster than rest.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd018",
    "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nThe passage's main environmental concern is:",
    "choices": [
@@ -250,6 +488,20 @@
    "answer": 0,
    "explanation": "Brine discharge can stress seagrass beds near plant clusters. Arabic: المياه المالحة المركزة",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd078",
+   "q": "PASSAGE (original): For years, doctors advised patients with back pain to rest in bed. Newer research suggests the opposite for most people: gentle movement helps recovery. Walking, stretching and returning to normal activities slowly usually reduce pain faster than complete rest. Bed rest for more than a day or two can weaken muscles and make stiffness worse. Of course, serious injuries and warning signs still need urgent medical care. The general message is simple: keep moving, but increase activity step by step.\n\nWhat can long bed rest do?",
+   "choices": [
+    "Strengthen muscles quickly",
+    "Weaken muscles and worsen stiffness",
+    "Cure serious injuries",
+    "Remove all pain in a day"
+   ],
+   "answer": 1,
+   "explanation": "Bed rest over a day or two can weaken muscles and make stiffness worse.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -267,6 +519,20 @@
    "sample": false
   },
   {
+   "id": "rd079",
+   "q": "PASSAGE (original): For years, doctors advised patients with back pain to rest in bed. Newer research suggests the opposite for most people: gentle movement helps recovery. Walking, stretching and returning to normal activities slowly usually reduce pain faster than complete rest. Bed rest for more than a day or two can weaken muscles and make stiffness worse. Of course, serious injuries and warning signs still need urgent medical care. The general message is simple: keep moving, but increase activity step by step.\n\nTrue, False or Not Given: Serious injuries still need urgent medical care.",
+   "choices": [
+    "False",
+    "Not Given",
+    "True",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "The passage makes this exception clearly.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd020",
    "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\n'It is thirsty in its own way' is a metaphor meaning desalination:",
    "choices": [
@@ -278,6 +544,20 @@
    "answer": 2,
    "explanation": "Thirst here means energy hunger. Arabic: استهلاك كبير للطاقة",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd080",
+   "q": "PASSAGE (original): For years, doctors advised patients with back pain to rest in bed. Newer research suggests the opposite for most people: gentle movement helps recovery. Walking, stretching and returning to normal activities slowly usually reduce pain faster than complete rest. Bed rest for more than a day or two can weaken muscles and make stiffness worse. Of course, serious injuries and warning signs still need urgent medical care. The general message is simple: keep moving, but increase activity step by step.\n\nThe word 'stiffness' is closest in meaning to:",
+   "choices": [
+    "great strength in the arms and legs after exercise",
+    "deep sleep",
+    "sharp pain only",
+    "difficulty moving joints or muscles"
+   ],
+   "answer": 3,
+   "explanation": "Stiffness means the body feels tight and hard to move.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -295,6 +575,20 @@
    "sample": false
   },
   {
+   "id": "rd081",
+   "q": "PASSAGE (original): A library in a coastal town lends more than books. Members can borrow tools, musical instruments, board games and even seeds for their gardens. The idea is simple: many objects are used only a few times a year, so sharing them saves money and space. The library checks each item when it returns and charges a small fee if something is damaged. Since the scheme began, membership has doubled, and local shops say they have not lost sales, because borrowers often buy their own tools later.\n\nWhat is the main idea of the lending scheme?",
+   "choices": [
+    "Sharing rarely used objects saves money and space",
+    "Libraries should stop lending books",
+    "Tools are too expensive to buy",
+    "Shops want the scheme to close"
+   ],
+   "answer": 0,
+   "explanation": "Objects used a few times a year are shared, saving money and space.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd022",
    "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nTRUE / FALSE / NOT GIVEN: Reverse osmosis is the only desalination method used worldwide.",
    "choices": [
@@ -306,6 +600,20 @@
    "answer": 2,
    "explanation": "The passage says 'mostly' reverse osmosis but does not compare all methods worldwide. Arabic: كلمة mostly لا تعني الحصر",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd082",
+   "q": "PASSAGE (original): A library in a coastal town lends more than books. Members can borrow tools, musical instruments, board games and even seeds for their gardens. The idea is simple: many objects are used only a few times a year, so sharing them saves money and space. The library checks each item when it returns and charges a small fee if something is damaged. Since the scheme began, membership has doubled, and local shops say they have not lost sales, because borrowers often buy their own tools later.\n\nWhat happens if a borrowed item is damaged?",
+   "choices": [
+    "The member is banned for life",
+    "The member pays a small fee",
+    "The library closes",
+    "Nothing at all"
+   ],
+   "answer": 1,
+   "explanation": "The library charges a small fee if something is damaged.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -323,6 +631,20 @@
    "sample": false
   },
   {
+   "id": "rd083",
+   "q": "PASSAGE (original): A library in a coastal town lends more than books. Members can borrow tools, musical instruments, board games and even seeds for their gardens. The idea is simple: many objects are used only a few times a year, so sharing them saves money and space. The library checks each item when it returns and charges a small fee if something is damaged. Since the scheme began, membership has doubled, and local shops say they have not lost sales, because borrowers often buy their own tools later.\n\nTrue, False or Not Given: Library membership doubled after the scheme began.",
+   "choices": [
+    "False",
+    "Not Given",
+    "True",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "The passage states membership has doubled since the scheme began.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd024",
    "q": "PASSAGE (original): Desalination supplies fresh water to millions in arid regions, mostly through reverse osmosis, which pushes seawater through membranes that hold back salt. The process works, but it is thirsty in its own way: energy-hungry, and it returns a concentrated brine to the sea. Near dense plant clusters, that brine can raise local salinity enough to stress seagrass beds. Newer plants recover energy from the outgoing brine stream and dilute what they discharge, trimming both costs and ecological impact. Engineers caution, however, that efficiency gains do not make desalinated water cheap enough to replace conservation.\n\nThe author's overall message is that desalination is:",
    "choices": [
@@ -334,6 +656,20 @@
    "answer": 0,
    "explanation": "Useful technology, real costs, conservation still needed. Arabic: مفيدة لكنها لا تغني عن الترشيد",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd084",
+   "q": "PASSAGE (original): A library in a coastal town lends more than books. Members can borrow tools, musical instruments, board games and even seeds for their gardens. The idea is simple: many objects are used only a few times a year, so sharing them saves money and space. The library checks each item when it returns and charges a small fee if something is damaged. Since the scheme began, membership has doubled, and local shops say they have not lost sales, because borrowers often buy their own tools later.\n\nWhy have local shops not lost sales, according to the passage?",
+   "choices": [
+    "Shops also lend tools free",
+    "The library sells tools cheaply",
+    "People stopped gardening",
+    "Borrowers often buy their own tools later"
+   ],
+   "answer": 3,
+   "explanation": "Borrowers often buy their own tools later, so shops keep sales.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -351,6 +687,20 @@
    "sample": false
   },
   {
+   "id": "rd085",
+   "q": "PASSAGE (original): When a river floods, wetlands act like a giant sponge. They absorb water slowly and release it later, reducing damage downstream. Wetlands also clean water by trapping soil and chemicals, and they provide homes for birds and fish. Despite these benefits, many wetlands were drained in the past to create farmland. Restoring them is now a goal in several countries, although it can take years for plants and animals to return in large numbers.\n\nHow do wetlands help during floods?",
+   "choices": [
+    "They absorb water and release it slowly",
+    "They stop rain from falling on towns near the river",
+    "They move rivers to the sea",
+    "They freeze flood water"
+   ],
+   "answer": 0,
+   "explanation": "Wetlands absorb water like a sponge and release it later, reducing downstream damage.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd026",
    "q": "How many reading passages are in IELTS Academic Reading?",
    "choices": [
@@ -362,6 +712,20 @@
    "answer": 2,
    "explanation": "Academic Reading has three sections, each with one long passage. Five or six texts is the General Training format.",
    "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "rd086",
+   "q": "PASSAGE (original): When a river floods, wetlands act like a giant sponge. They absorb water slowly and release it later, reducing damage downstream. Wetlands also clean water by trapping soil and chemicals, and they provide homes for birds and fish. Despite these benefits, many wetlands were drained in the past to create farmland. Restoring them is now a goal in several countries, although it can take years for plants and animals to return in large numbers.\n\nWhy were many wetlands drained in the past?",
+   "choices": [
+    "To build airports",
+    "To create farmland",
+    "To clean drinking water",
+    "To protect birds"
+   ],
+   "answer": 1,
+   "explanation": "They were drained to create farmland, despite their benefits.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -379,6 +743,20 @@
    "sample": false
   },
   {
+   "id": "rd087",
+   "q": "PASSAGE (original): When a river floods, wetlands act like a giant sponge. They absorb water slowly and release it later, reducing damage downstream. Wetlands also clean water by trapping soil and chemicals, and they provide homes for birds and fish. Despite these benefits, many wetlands were drained in the past to create farmland. Restoring them is now a goal in several countries, although it can take years for plants and animals to return in large numbers.\n\nTrue, False or Not Given: Restoring a wetland brings animals back immediately.",
+   "choices": [
+    "True",
+    "Not Given",
+    "False",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "It can take years for plants and animals to return in large numbers.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd028",
    "q": "Which reading strategy suits a test with three long passages in 60 minutes?",
    "choices": [
@@ -390,6 +768,20 @@
    "answer": 0,
    "explanation": "With about 20 minutes per passage, skim for structure and scan for keywords. Reading every word leaves too little time for the later passages.",
    "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "rd088",
+   "q": "PASSAGE (original): When a river floods, wetlands act like a giant sponge. They absorb water slowly and release it later, reducing damage downstream. Wetlands also clean water by trapping soil and chemicals, and they provide homes for birds and fish. Despite these benefits, many wetlands were drained in the past to create farmland. Restoring them is now a goal in several countries, although it can take years for plants and animals to return in large numbers.\n\nThe word 'downstream' means:",
+   "choices": [
+    "under the ground",
+    "at the top of a mountain",
+    "inside a lake",
+    "further along the river, towards the sea"
+   ],
+   "answer": 3,
+   "explanation": "Downstream is the direction a river flows, towards lower land and the sea.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -407,6 +799,20 @@
    "sample": false
   },
   {
+   "id": "rd089",
+   "q": "PASSAGE (original): Sleep researchers once believed adults needed exactly eight hours of sleep. Today the picture is less simple. Most adults need between seven and nine hours, and the right amount differs from person to person. Regular sleep and waking times seem to matter almost as much as total hours. People who keep a steady schedule report better concentration than those who sleep late on weekends to catch up. Light also plays a role: bright light in the morning helps set the body clock for the night.\n\nWhat do researchers believe today about sleep length?",
+   "choices": [
+    "Most adults need seven to nine hours, varying by person",
+    "Everyone needs exactly eight hours every single night",
+    "Adults need only five hours",
+    "Sleep length does not matter"
+   ],
+   "answer": 0,
+   "explanation": "The modern view is a range of seven to nine hours, differing by person.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd030",
    "q": "PASSAGE (original): Many cities now paint roofs white or cover them with plants. A white roof reflects sunlight instead of absorbing it, so rooms below stay cooler and air conditioners work less. Green roofs go further: soil and leaves slow rainwater, give insects a home, and clean the air a little. Both cost more than a normal roof at first, but owners often save the extra money through lower energy bills within a few years.\n\nWhy does a white roof keep rooms cooler?",
    "choices": [
@@ -418,6 +824,20 @@
    "answer": 1,
    "explanation": "White surfaces reflect sunlight. Arabic: السطح الأبيض يعكس ضوء الشمس.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd090",
+   "q": "PASSAGE (original): Sleep researchers once believed adults needed exactly eight hours of sleep. Today the picture is less simple. Most adults need between seven and nine hours, and the right amount differs from person to person. Regular sleep and waking times seem to matter almost as much as total hours. People who keep a steady schedule report better concentration than those who sleep late on weekends to catch up. Light also plays a role: bright light in the morning helps set the body clock for the night.\n\nWhat matters almost as much as total hours?",
+   "choices": [
+    "Sleeping late on weekends to catch up on lost sleep",
+    "Regular sleep and waking times",
+    "Drinking coffee at night",
+    "Watching television in bed"
+   ],
+   "answer": 1,
+   "explanation": "A steady schedule is linked to better concentration.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -435,6 +855,20 @@
    "sample": false
   },
   {
+   "id": "rd091",
+   "q": "PASSAGE (original): Sleep researchers once believed adults needed exactly eight hours of sleep. Today the picture is less simple. Most adults need between seven and nine hours, and the right amount differs from person to person. Regular sleep and waking times seem to matter almost as much as total hours. People who keep a steady schedule report better concentration than those who sleep late on weekends to catch up. Light also plays a role: bright light in the morning helps set the body clock for the night.\n\nTrue, False or Not Given: Bright morning light helps set the body clock.",
+   "choices": [
+    "False",
+    "Not Given",
+    "True",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "The passage states bright light in the morning helps set the body clock.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd032",
    "q": "PASSAGE (original): Many cities now paint roofs white or cover them with plants. A white roof reflects sunlight instead of absorbing it, so rooms below stay cooler and air conditioners work less. Green roofs go further: soil and leaves slow rainwater, give insects a home, and clean the air a little. Both cost more than a normal roof at first, but owners often save the extra money through lower energy bills within a few years.\n\nAccording to the passage, the extra cost is often recovered through:",
    "choices": [
@@ -446,6 +880,20 @@
    "answer": 1,
    "explanation": "Owners save through lower energy bills. Arabic: يُسترد المال من انخفاض فواتير الطاقة.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd092",
+   "q": "PASSAGE (original): Sleep researchers once believed adults needed exactly eight hours of sleep. Today the picture is less simple. Most adults need between seven and nine hours, and the right amount differs from person to person. Regular sleep and waking times seem to matter almost as much as total hours. People who keep a steady schedule report better concentration than those who sleep late on weekends to catch up. Light also plays a role: bright light in the morning helps set the body clock for the night.\n\nThe phrase 'catch up' in the passage means:",
+   "choices": [
+    "run after someone",
+    "understand a lesson",
+    "wake up early",
+    "make up for lost sleep"
+   ],
+   "answer": 3,
+   "explanation": "Sleeping late to catch up means trying to replace lost sleep.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -463,6 +911,20 @@
    "sample": false
   },
   {
+   "id": "rd093",
+   "q": "PASSAGE (original): In many offices, meetings fill half the working week. A software company tested a simple rule: no meetings on Wednesdays. After three months, staff reported finishing focused work faster and feeling less tired. Managers worried that decisions would slow down, but most decisions simply moved to short written messages. The company kept the rule, with one exception: urgent meetings with clients could still be booked. Other firms copying the idea warn that it works only if managers respect the quiet day themselves.\n\nWhat rule did the company test?",
+   "choices": [
+    "No meetings on Wednesdays",
+    "Meetings only at night",
+    "No email on Wednesdays",
+    "Longer meetings every day"
+   ],
+   "answer": 0,
+   "explanation": "The rule was a meeting-free Wednesday.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd034",
    "q": "PASSAGE (original): Sleep helps memory. In one study, students who slept after learning new words remembered more of them the next day than students who stayed awake. Scientists think the brain replays new information during deep sleep and stores it more strongly. Short naps can help too, but they do not replace a full night of sleep, especially before an exam.\n\nDuring deep sleep, the brain:",
    "choices": [
@@ -474,6 +936,20 @@
    "answer": 1,
    "explanation": "The brain replays and stores information. Arabic: الدماغ يعيد المعلومات ويخزنها أثناء النوم العميق.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd094",
+   "q": "PASSAGE (original): In many offices, meetings fill half the working week. A software company tested a simple rule: no meetings on Wednesdays. After three months, staff reported finishing focused work faster and feeling less tired. Managers worried that decisions would slow down, but most decisions simply moved to short written messages. The company kept the rule, with one exception: urgent meetings with clients could still be booked. Other firms copying the idea warn that it works only if managers respect the quiet day themselves.\n\nWhat happened to most decisions?",
+   "choices": [
+    "They stopped completely",
+    "They moved to short written messages",
+    "They took twice as long",
+    "Only clients made them"
+   ],
+   "answer": 1,
+   "explanation": "Most decisions moved to short written messages instead of meetings.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -491,6 +967,20 @@
    "sample": false
   },
   {
+   "id": "rd095",
+   "q": "PASSAGE (original): In many offices, meetings fill half the working week. A software company tested a simple rule: no meetings on Wednesdays. After three months, staff reported finishing focused work faster and feeling less tired. Managers worried that decisions would slow down, but most decisions simply moved to short written messages. The company kept the rule, with one exception: urgent meetings with clients could still be booked. Other firms copying the idea warn that it works only if managers respect the quiet day themselves.\n\nTrue, False or Not Given: Urgent client meetings could still be booked on Wednesdays.",
+   "choices": [
+    "False",
+    "Not Given",
+    "True",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "The company kept one exception for urgent client meetings.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd036",
    "q": "PASSAGE (original): Sleep helps memory. In one study, students who slept after learning new words remembered more of them the next day than students who stayed awake. Scientists think the brain replays new information during deep sleep and stores it more strongly. Short naps can help too, but they do not replace a full night of sleep, especially before an exam.\n\nThe passage is mainly about:",
    "choices": [
@@ -502,6 +992,20 @@
    "answer": 1,
    "explanation": "The topic is sleep and memory. Arabic: الموضوع: النوم والذاكرة.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd096",
+   "q": "PASSAGE (original): In many offices, meetings fill half the working week. A software company tested a simple rule: no meetings on Wednesdays. After three months, staff reported finishing focused work faster and feeling less tired. Managers worried that decisions would slow down, but most decisions simply moved to short written messages. The company kept the rule, with one exception: urgent meetings with clients could still be booked. Other firms copying the idea warn that it works only if managers respect the quiet day themselves.\n\nWhat warning do other firms give?",
+   "choices": [
+    "Staff will refuse to work",
+    "Wednesdays are too busy",
+    "Written messages are banned",
+    "Managers must respect the quiet day themselves"
+   ],
+   "answer": 3,
+   "explanation": "It works only if managers respect the quiet day themselves.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -519,6 +1023,20 @@
    "sample": false
   },
   {
+   "id": "rd097",
+   "q": "PASSAGE (original): Coral reefs cover a tiny part of the ocean floor, yet about a quarter of sea species live in or near them. Reefs protect coasts from waves and support fishing and tourism. Warming seas threaten them: when water stays too warm, corals turn white and may die. Local actions still help. Reducing pollution and protecting plant-eating fish gives reefs a better chance to recover after hot periods. Scientists stress that local care cannot replace global action on climate, but it can buy reefs valuable time.\n\nWhy are coral reefs important despite their small size?",
+   "choices": [
+    "About a quarter of sea species live in or near them",
+    "They cover most of the ocean floor in every region",
+    "They produce all the sea salt used by people worldwide",
+    "They stop all storms"
+   ],
+   "answer": 0,
+   "explanation": "Reefs are small but support about a quarter of sea species, plus coasts, fishing and tourism.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd038",
    "q": "PASSAGE (original): Bicycles are becoming common in large cities again. They are cheap, quiet, and do not pollute the air. However, riders need safe roads. Cities that build protected cycle lanes see more people cycling, including children and older adults. Without safe lanes, many people say they would like to cycle but feel afraid of traffic.\n\nWhat do riders need most, according to the passage?",
    "choices": [
@@ -530,6 +1048,20 @@
    "answer": 1,
    "explanation": "Riders need safe roads. Arabic: الراكبون يحتاجون طرقًا آمنة.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd098",
+   "q": "PASSAGE (original): Coral reefs cover a tiny part of the ocean floor, yet about a quarter of sea species live in or near them. Reefs protect coasts from waves and support fishing and tourism. Warming seas threaten them: when water stays too warm, corals turn white and may die. Local actions still help. Reducing pollution and protecting plant-eating fish gives reefs a better chance to recover after hot periods. Scientists stress that local care cannot replace global action on climate, but it can buy reefs valuable time.\n\nWhat happens when sea water stays too warm?",
+   "choices": [
+    "Corals grow faster",
+    "Corals turn white and may die",
+    "Fish leave the ocean",
+    "Waves become smaller"
+   ],
+   "answer": 1,
+   "explanation": "Warm water makes corals turn white and they may die.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -547,6 +1079,20 @@
    "sample": false
   },
   {
+   "id": "rd099",
+   "q": "PASSAGE (original): Coral reefs cover a tiny part of the ocean floor, yet about a quarter of sea species live in or near them. Reefs protect coasts from waves and support fishing and tourism. Warming seas threaten them: when water stays too warm, corals turn white and may die. Local actions still help. Reducing pollution and protecting plant-eating fish gives reefs a better chance to recover after hot periods. Scientists stress that local care cannot replace global action on climate, but it can buy reefs valuable time.\n\nTrue, False or Not Given: Local actions can replace global climate action.",
+   "choices": [
+    "True",
+    "Not Given",
+    "False",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "Scientists stress local care cannot replace global action; it only buys time.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd040",
    "q": "PASSAGE (original): Bicycles are becoming common in large cities again. They are cheap, quiet, and do not pollute the air. However, riders need safe roads. Cities that build protected cycle lanes see more people cycling, including children and older adults. Without safe lanes, many people say they would like to cycle but feel afraid of traffic.\n\nMany people do not cycle because:",
    "choices": [
@@ -558,6 +1104,20 @@
    "answer": 1,
    "explanation": "Fear of traffic stops them. Arabic: الخوف من حركة المرور يمنعهم.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd100",
+   "q": "PASSAGE (original): Coral reefs cover a tiny part of the ocean floor, yet about a quarter of sea species live in or near them. Reefs protect coasts from waves and support fishing and tourism. Warming seas threaten them: when water stays too warm, corals turn white and may die. Local actions still help. Reducing pollution and protecting plant-eating fish gives reefs a better chance to recover after hot periods. Scientists stress that local care cannot replace global action on climate, but it can buy reefs valuable time.\n\nHow can local people help reefs recover?",
+   "choices": [
+    "Warm the water slowly around every reef in summer",
+    "Remove all fish from the reef area permanently",
+    "Build walls around reefs",
+    "Reduce pollution and protect plant-eating fish"
+   ],
+   "answer": 3,
+   "explanation": "Less pollution and protected plant-eating fish improve recovery chances.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -575,6 +1135,20 @@
    "sample": false
   },
   {
+   "id": "rd101",
+   "q": "PASSAGE (original): A city bus company painted one bus in bright colours and filled it with books. The bus visits neighbourhoods without a library, parking near schools and markets. Children can read inside or borrow books for two weeks. Teachers say the visits encourage families who never enter a library building. The bus carries about 800 books, chosen with help from local parents so stories reflect the languages spoken at home. Repairs are the main cost, because the bus is old, but donations of books keep the shelves full.\n\nWho does the book bus mainly serve?",
+   "choices": [
+    "Neighbourhoods without a library",
+    "Tourists at the airport",
+    "University students only",
+    "Bus drivers"
+   ],
+   "answer": 0,
+   "explanation": "It visits neighbourhoods without a library, near schools and markets.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd042",
    "q": "PASSAGE (original): Farmers in dry regions are learning to save water. Drip irrigation sends water slowly to the roots of plants, drop by drop, instead of flooding whole fields. This can cut water use by half while crops grow just as well. The pipes cost money at first, so some governments help small farmers buy them.\n\nDrip irrigation can:",
    "choices": [
@@ -586,6 +1160,20 @@
    "answer": 1,
    "explanation": "It can halve water use. Arabic: يمكن أن يخفض استخدام الماء إلى النصف.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd102",
+   "q": "PASSAGE (original): A city bus company painted one bus in bright colours and filled it with books. The bus visits neighbourhoods without a library, parking near schools and markets. Children can read inside or borrow books for two weeks. Teachers say the visits encourage families who never enter a library building. The bus carries about 800 books, chosen with help from local parents so stories reflect the languages spoken at home. Repairs are the main cost, because the bus is old, but donations of books keep the shelves full.\n\nHow long can children borrow books?",
+   "choices": [
+    "Two days",
+    "Two weeks",
+    "Two months",
+    "One year"
+   ],
+   "answer": 1,
+   "explanation": "Children can borrow books for two weeks.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -603,6 +1191,20 @@
    "sample": false
   },
   {
+   "id": "rd103",
+   "q": "PASSAGE (original): A city bus company painted one bus in bright colours and filled it with books. The bus visits neighbourhoods without a library, parking near schools and markets. Children can read inside or borrow books for two weeks. Teachers say the visits encourage families who never enter a library building. The bus carries about 800 books, chosen with help from local parents so stories reflect the languages spoken at home. Repairs are the main cost, because the bus is old, but donations of books keep the shelves full.\n\nTrue, False or Not Given: Parents help choose the books on the bus.",
+   "choices": [
+    "False",
+    "Not Given",
+    "True",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "Books are chosen with help from local parents.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd044",
    "q": "PASSAGE (original): Farmers in dry regions are learning to save water. Drip irrigation sends water slowly to the roots of plants, drop by drop, instead of flooding whole fields. This can cut water use by half while crops grow just as well. The pipes cost money at first, so some governments help small farmers buy them.\n\nThe best title is:",
    "choices": [
@@ -614,6 +1216,20 @@
    "answer": 1,
    "explanation": "The passage is about saving water in farming. Arabic: العنوان: توفير الماء في المزارع.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd104",
+   "q": "PASSAGE (original): A city bus company painted one bus in bright colours and filled it with books. The bus visits neighbourhoods without a library, parking near schools and markets. Children can read inside or borrow books for two weeks. Teachers say the visits encourage families who never enter a library building. The bus carries about 800 books, chosen with help from local parents so stories reflect the languages spoken at home. Repairs are the main cost, because the bus is old, but donations of books keep the shelves full.\n\nWhat is the main cost of the scheme?",
+   "choices": [
+    "Buying new books",
+    "Paying authors",
+    "Fuel for long journeys",
+    "Repairs to the old bus"
+   ],
+   "answer": 3,
+   "explanation": "Repairs are the main cost because the bus is old; book donations keep shelves full.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -631,6 +1247,20 @@
    "sample": false
   },
   {
+   "id": "rd105",
+   "q": "PASSAGE (original): People often say breakfast is the most important meal, but evidence is mixed. Some studies link regular breakfast with better concentration at school. Others find that total daily food matters more than timing. What is clear is that very sugary breakfasts can leave people hungry again quickly. A breakfast with protein and fibre, such as eggs or yoghurt with fruit, keeps energy steadier. For people who dislike eating early, a smaller meal later in the morning can work just as well.\n\nWhat does the passage say about breakfast research?",
+   "choices": [
+    "Evidence is mixed",
+    "All studies agree completely",
+    "Breakfast is always harmful",
+    "Timing never matters at all"
+   ],
+   "answer": 0,
+   "explanation": "Some studies support breakfast, others say total daily food matters more.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd046",
    "q": "PASSAGE (original): Public libraries are changing. People still borrow books, but many now come for free internet, study space, language classes, and help with job applications. In some towns the library is the only warm, free indoor place where anyone can sit all day. Librarians say their job is now as much about people as about books.\n\nIn some towns, the library is:",
    "choices": [
@@ -642,6 +1272,20 @@
    "answer": 0,
    "explanation": "It is the only warm free indoor place. Arabic: المكتبة المكان الداخلي المجاني الدافئ الوحيد.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd106",
+   "q": "PASSAGE (original): People often say breakfast is the most important meal, but evidence is mixed. Some studies link regular breakfast with better concentration at school. Others find that total daily food matters more than timing. What is clear is that very sugary breakfasts can leave people hungry again quickly. A breakfast with protein and fibre, such as eggs or yoghurt with fruit, keeps energy steadier. For people who dislike eating early, a smaller meal later in the morning can work just as well.\n\nWhat problem can very sugary breakfasts cause?",
+   "choices": [
+    "People sleep all day",
+    "People feel hungry again quickly",
+    "Concentration always improves",
+    "Energy stays steady"
+   ],
+   "answer": 1,
+   "explanation": "Sugary breakfasts can leave people hungry again quickly.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -659,6 +1303,20 @@
    "sample": false
   },
   {
+   "id": "rd107",
+   "q": "PASSAGE (original): People often say breakfast is the most important meal, but evidence is mixed. Some studies link regular breakfast with better concentration at school. Others find that total daily food matters more than timing. What is clear is that very sugary breakfasts can leave people hungry again quickly. A breakfast with protein and fibre, such as eggs or yoghurt with fruit, keeps energy steadier. For people who dislike eating early, a smaller meal later in the morning can work just as well.\n\nTrue, False or Not Given: A smaller meal later in the morning can work well.",
+   "choices": [
+    "False",
+    "Not Given",
+    "True",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "For people who dislike eating early, a smaller later meal can work just as well.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd048",
    "q": "PASSAGE (original): Public libraries are changing. People still borrow books, but many now come for free internet, study space, language classes, and help with job applications. In some towns the library is the only warm, free indoor place where anyone can sit all day. Librarians say their job is now as much about people as about books.\n\nThe main idea is:",
    "choices": [
@@ -670,6 +1328,20 @@
    "answer": 1,
    "explanation": "Libraries are changing. Arabic: المكتبات تتغير أدوارها.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd108",
+   "q": "PASSAGE (original): People often say breakfast is the most important meal, but evidence is mixed. Some studies link regular breakfast with better concentration at school. Others find that total daily food matters more than timing. What is clear is that very sugary breakfasts can leave people hungry again quickly. A breakfast with protein and fibre, such as eggs or yoghurt with fruit, keeps energy steadier. For people who dislike eating early, a smaller meal later in the morning can work just as well.\n\nWhich breakfast keeps energy steadier, according to the passage?",
+   "choices": [
+    "Cake and sweet tea",
+    "Only black coffee",
+    "Chocolate and biscuits",
+    "Eggs or yoghurt with fruit"
+   ],
+   "answer": 3,
+   "explanation": "Protein and fibre, such as eggs or yoghurt with fruit, keep energy steadier.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -687,6 +1359,20 @@
    "sample": false
   },
   {
+   "id": "rd109",
+   "q": "PASSAGE (original): When a town built a new bridge for walkers and cyclists, shop owners feared losing car customers. A year later, sales on the main street had risen. More people crossed the bridge on foot and stopped at cafes, while drivers still used a nearby road bridge. Air near the river became cleaner, and the bridge itself became a meeting place at sunset. The mayor now receives visits from other towns asking how the change was planned. The answer is usually the same: involve shop owners early and count people, not only cars.\n\nWhat did shop owners fear at first?",
+   "choices": [
+    "Losing car customers",
+    "The bridge would fall down",
+    "Cafes would close at sunset",
+    "Cyclists would block shops"
+   ],
+   "answer": 0,
+   "explanation": "They feared losing car customers when the walking and cycling bridge was built.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd050",
    "q": "PASSAGE (original): Honey bees help farmers by carrying pollen between flowers. Without bees, many fruit and vegetable crops would produce much less food. In recent years bee numbers have fallen in some regions, mainly because of disease, farm chemicals, and loss of wild flowers. Planting flower strips beside fields is one simple way to help them.\n\nWithout bees, many crops would:",
    "choices": [
@@ -698,6 +1384,20 @@
    "answer": 1,
    "explanation": "Crops would produce less. Arabic: المحاصيل ستنتج طعامًا أقل.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd110",
+   "q": "PASSAGE (original): When a town built a new bridge for walkers and cyclists, shop owners feared losing car customers. A year later, sales on the main street had risen. More people crossed the bridge on foot and stopped at cafes, while drivers still used a nearby road bridge. Air near the river became cleaner, and the bridge itself became a meeting place at sunset. The mayor now receives visits from other towns asking how the change was planned. The answer is usually the same: involve shop owners early and count people, not only cars.\n\nWhat happened to main street sales after a year?",
+   "choices": [
+    "They had fallen sharply",
+    "They had risen",
+    "They stayed exactly the same",
+    "All shops closed"
+   ],
+   "answer": 1,
+   "explanation": "Sales had risen because more people crossed on foot and stopped at cafes.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -715,6 +1415,20 @@
    "sample": false
   },
   {
+   "id": "rd111",
+   "q": "PASSAGE (original): When a town built a new bridge for walkers and cyclists, shop owners feared losing car customers. A year later, sales on the main street had risen. More people crossed the bridge on foot and stopped at cafes, while drivers still used a nearby road bridge. Air near the river became cleaner, and the bridge itself became a meeting place at sunset. The mayor now receives visits from other towns asking how the change was planned. The answer is usually the same: involve shop owners early and count people, not only cars.\n\nTrue, False or Not Given: Drivers could no longer cross the river at all.",
+   "choices": [
+    "True",
+    "Not Given",
+    "False",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "Drivers still used a nearby road bridge.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd052",
    "q": "PASSAGE (original): Honey bees help farmers by carrying pollen between flowers. Without bees, many fruit and vegetable crops would produce much less food. In recent years bee numbers have fallen in some regions, mainly because of disease, farm chemicals, and loss of wild flowers. Planting flower strips beside fields is one simple way to help them.\n\nOne simple way to help bees is:",
    "choices": [
@@ -726,6 +1440,20 @@
    "answer": 0,
    "explanation": "Plant flower strips beside fields. Arabic: زراعة شرائط زهور بجانب الحقول.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd112",
+   "q": "PASSAGE (original): When a town built a new bridge for walkers and cyclists, shop owners feared losing car customers. A year later, sales on the main street had risen. More people crossed the bridge on foot and stopped at cafes, while drivers still used a nearby road bridge. Air near the river became cleaner, and the bridge itself became a meeting place at sunset. The mayor now receives visits from other towns asking how the change was planned. The answer is usually the same: involve shop owners early and count people, not only cars.\n\nWhat advice does the mayor give other towns?",
+   "choices": [
+    "Build bridges without asking anyone in the town first",
+    "Count only cars",
+    "Close all cafes",
+    "Involve shop owners early and count people, not only cars"
+   ],
+   "answer": 3,
+   "explanation": "Involve shop owners early and count people, not only cars.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -743,6 +1471,20 @@
    "sample": false
   },
   {
+   "id": "rd113",
+   "q": "PASSAGE (original): Handwriting is disappearing from many classrooms as students type most work. Some teachers welcome the change because typed text is easier to read and edit. Others worry that writing by hand helps memory: forming letters slowly may fix words in the mind. Studies comparing the two methods show small differences, and results depend on the task. For short notes, handwriting may help recall; for long essays, typing allows faster revision. Many schools now teach both skills and let students choose for each task.\n\nWhy do some teachers welcome typing?",
+   "choices": [
+    "Typed text is easier to read and edit",
+    "It improves handwriting",
+    "It removes the need to study",
+    "It makes essays shorter"
+   ],
+   "answer": 0,
+   "explanation": "Typed text is easier to read and edit, and allows faster revision.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd054",
    "q": "PASSAGE (original): Online courses let students learn from home at any hour. Recorded lessons can be paused and replayed, which helps learners who need more time. But some students miss asking questions face to face and lose motivation without classmates. Experts say the best results often come from mixing online lessons with regular meetings with a teacher.\n\nSome online students lose motivation because:",
    "choices": [
@@ -754,6 +1496,20 @@
    "answer": 1,
    "explanation": "They miss people and direct questions. Arabic: يفتقدون الزملاء والأسئلة المباشرة.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd114",
+   "q": "PASSAGE (original): Handwriting is disappearing from many classrooms as students type most work. Some teachers welcome the change because typed text is easier to read and edit. Others worry that writing by hand helps memory: forming letters slowly may fix words in the mind. Studies comparing the two methods show small differences, and results depend on the task. For short notes, handwriting may help recall; for long essays, typing allows faster revision. Many schools now teach both skills and let students choose for each task.\n\nWhat benefit may handwriting have?",
+   "choices": [
+    "It is always faster",
+    "It may help memory and recall",
+    "It needs no practice",
+    "It replaces reading"
+   ],
+   "answer": 1,
+   "explanation": "Forming letters slowly may fix words in the mind; for short notes it may help recall.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -771,6 +1527,20 @@
    "sample": false
   },
   {
+   "id": "rd115",
+   "q": "PASSAGE (original): Handwriting is disappearing from many classrooms as students type most work. Some teachers welcome the change because typed text is easier to read and edit. Others worry that writing by hand helps memory: forming letters slowly may fix words in the mind. Studies comparing the two methods show small differences, and results depend on the task. For short notes, handwriting may help recall; for long essays, typing allows faster revision. Many schools now teach both skills and let students choose for each task.\n\nTrue, False or Not Given: Studies show typing is better for every task.",
+   "choices": [
+    "True",
+    "Not Given",
+    "False",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "Differences are small and depend on the task.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd056",
    "q": "PASSAGE (original): Online courses let students learn from home at any hour. Recorded lessons can be paused and replayed, which helps learners who need more time. But some students miss asking questions face to face and lose motivation without classmates. Experts say the best results often come from mixing online lessons with regular meetings with a teacher.\n\nThe passage mainly discusses:",
    "choices": [
@@ -782,6 +1552,20 @@
    "answer": 1,
    "explanation": "Pros and cons of online learning. Arabic: مزايا التعلم عبر الإنترنت وحدوده.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd116",
+   "q": "PASSAGE (original): Handwriting is disappearing from many classrooms as students type most work. Some teachers welcome the change because typed text is easier to read and edit. Others worry that writing by hand helps memory: forming letters slowly may fix words in the mind. Studies comparing the two methods show small differences, and results depend on the task. For short notes, handwriting may help recall; for long essays, typing allows faster revision. Many schools now teach both skills and let students choose for each task.\n\nWhat do many schools do now?",
+   "choices": [
+    "Ban all typing",
+    "Ban handwriting completely",
+    "Stop teaching writing",
+    "Teach both skills and let students choose"
+   ],
+   "answer": 3,
+   "explanation": "Many schools teach both and let students choose for each task.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -799,6 +1583,20 @@
    "sample": false
   },
   {
+   "id": "rd117",
+   "q": "PASSAGE (original): A mountain village had one road, often blocked by snow in winter. Instead of widening the road, the village invested in a small cable car. It carries people and goods to the valley town in twelve minutes. Farmers now sell cheese and vegetables in the town market all year, and children reach school even in heavy snow. Tickets are cheap for residents and higher for tourists, whose money helps pay for maintenance. The old road remains for emergencies and for those who prefer to drive in summer.\n\nWhy did the village build a cable car?",
+   "choices": [
+    "The road was often blocked by snow",
+    "Tourists demanded it",
+    "The road was too wide",
+    "Farmers wanted a new market"
+   ],
+   "answer": 0,
+   "explanation": "The single road was often blocked by snow in winter.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd058",
    "q": "PASSAGE (original): Plastic bags are light and cheap, but they can last for hundreds of years in nature. Many countries now charge money for each bag in shops. After such charges began, bag use often fell by more than half within a year. Shoppers quickly learned to bring their own reusable bags.\n\nMany countries now:",
    "choices": [
@@ -810,6 +1608,20 @@
    "answer": 1,
    "explanation": "Shops charge for bags. Arabic: المتاجر تفرض مبلغًا على كل كيس.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd118",
+   "q": "PASSAGE (original): A mountain village had one road, often blocked by snow in winter. Instead of widening the road, the village invested in a small cable car. It carries people and goods to the valley town in twelve minutes. Farmers now sell cheese and vegetables in the town market all year, and children reach school even in heavy snow. Tickets are cheap for residents and higher for tourists, whose money helps pay for maintenance. The old road remains for emergencies and for those who prefer to drive in summer.\n\nHow long does the cable car journey take?",
+   "choices": [
+    "Twelve hours",
+    "Twelve minutes",
+    "Two minutes",
+    "One hour"
+   ],
+   "answer": 1,
+   "explanation": "It carries people and goods to the valley town in twelve minutes.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   },
   {
@@ -827,6 +1639,20 @@
    "sample": false
   },
   {
+   "id": "rd119",
+   "q": "PASSAGE (original): A mountain village had one road, often blocked by snow in winter. Instead of widening the road, the village invested in a small cable car. It carries people and goods to the valley town in twelve minutes. Farmers now sell cheese and vegetables in the town market all year, and children reach school even in heavy snow. Tickets are cheap for residents and higher for tourists, whose money helps pay for maintenance. The old road remains for emergencies and for those who prefer to drive in summer.\n\nTrue, False or Not Given: Tourist tickets help pay for maintenance.",
+   "choices": [
+    "False",
+    "Not Given",
+    "True",
+    "Partly true"
+   ],
+   "answer": 2,
+   "explanation": "Tourists pay more, and their money helps pay for maintenance.",
+   "source": "Original passage, IELTS reading style",
+   "sample": false
+  },
+  {
    "id": "rd060",
    "q": "PASSAGE (original): Plastic bags are light and cheap, but they can last for hundreds of years in nature. Many countries now charge money for each bag in shops. After such charges began, bag use often fell by more than half within a year. Shoppers quickly learned to bring their own reusable bags.\n\nShoppers learned to:",
    "choices": [
@@ -838,6 +1664,20 @@
    "answer": 1,
    "explanation": "They bring reusable bags. Arabic: المتسوقون يحضرون أكياسًا قابلة لإعادة الاستخدام.",
    "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd120",
+   "q": "PASSAGE (original): A mountain village had one road, often blocked by snow in winter. Instead of widening the road, the village invested in a small cable car. It carries people and goods to the valley town in twelve minutes. Farmers now sell cheese and vegetables in the town market all year, and children reach school even in heavy snow. Tickets are cheap for residents and higher for tourists, whose money helps pay for maintenance. The old road remains for emergencies and for those who prefer to drive in summer.\n\nWhat is the old road used for now?",
+   "choices": [
+    "Only for tourists",
+    "Nothing at all",
+    "A market",
+    "Emergencies and summer driving"
+   ],
+   "answer": 3,
+   "explanation": "The old road remains for emergencies and summer drivers.",
+   "source": "Original passage, IELTS reading style",
    "sample": false
   }
  ]

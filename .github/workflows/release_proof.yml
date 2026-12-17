@@ -14,11 +14,11 @@ on:
       version_name:
         description: 'Version name'
         required: true
-        default: '1.2.0'
+        default: '1.3.0'
       version_code:
         description: 'Version code'
         required: true
-        default: '3'
+        default: '4'
       send_telegram:
         description: 'Send the proven APK to Telegram'
         type: boolean
@@ -106,5 +106,5 @@ jobs:
           pip install --quiet telethon
           SEND_PATH="ielts-v${{ inputs.version_name }}+${{ inputs.version_code }}.apk"
           cp build/app/outputs/flutter-apk/app-release.apk "$SEND_PATH"
-          python .github/scripts/send_to_telegram.py "$SEND_PATH" "🚀 ielts v${{ inputs.version_name }}+${{ inputs.version_code }} — هوية جديدة: رحلة لغة (كرة أرضية/فقاعة كلام، محطات Listening/Reading/Writing/Speaking)، 360 سؤال، مجاني 35% لكل مهارة، قراءة بصوت الجهاز، إعلانات تجريبية (AdMob الحقيقي لسه ما انعمل)، نافذة شراء + خصم. تطبيق مستقل غير تابع لـ IELTS. جرّبها."
+          python .github/scripts/send_to_telegram.py "$SEND_PATH" "🚀 ielts v${{ inputs.version_name }}+${{ inputs.version_code }} — رحلة الباند بالعربي: كبرنا الأسئلة من 360 إلى 720 (120 بكل قسم)، شرح عربي لكل سؤال، كتابة ومحادثة بمعايير التقييم وإجابات نموذجية، مجاني 252 سؤال (42 بكل قسم)، قراءة بصوت الجهاز، إعلانات تجريبية (AdMob الحقيقي لسه ما انعمل)، نافذة شراء + خصم. تطبيق مستقل غير تابع لـ IELTS. جرّبها."
           python .github/scripts/telegram_organize.py cleanup ielts
