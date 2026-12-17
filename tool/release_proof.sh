@@ -90,6 +90,7 @@ sleep 3
 shot 06_home_banner_above_nav
 dump_ui; cp "$OUT/ui.xml" "$OUT/ui_home.xml" || true
 if grep -q 'Free open:' "$OUT/ui_home.xml"; then echo "OK: free open count visible"; else echo "::error::free open count not found in UI dump"; FAIL=1; fi
+if grep -q '252 of 720' "$OUT/ui_home.xml"; then echo "OK: free tier 252 of 720 visible"; else echo "::error::expected free tier 252 of 720 on Home"; FAIL=1; fi
 if grep -qi 'skill route' "$OUT/ui_home.xml"; then echo "OK: skill route home"; else echo "WARN: skill route heading below fold"; fi
 # Rewarded entry on Home, visible before free quota ends.
 if tap_text "open +10 in this section"; then
@@ -155,6 +156,8 @@ if tap_text "Question of the day"; then
   sleep 2
   tap_text "Check" || tap_xy 540 2250
   sleep 2; shot 13c_checked
+  dump_ui; cp "$OUT/ui.xml" "$OUT/ui_checked.xml" || true
+  if grep -qi 'Explanation' "$OUT/ui_checked.xml"; then echo "OK: explanation shown immediately after answer"; else adb shell input swipe 540 1600 540 800 400; sleep 2; dump_ui; cp "$OUT/ui.xml" "$OUT/ui_checked.xml" || true; grep -qi 'Explanation' "$OUT/ui_checked.xml" && echo "OK: explanation shown after scroll" || { echo "::error::explanation not shown after answer"; FAIL=1; }; fi
   tap_text "Finish" || tap_text "Next" || tap_xy 540 2250
   sleep 3; shot 14_results
   tap_text "Back to home" || tap_xy 540 2250
