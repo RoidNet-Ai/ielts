@@ -35,6 +35,12 @@
                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
             </intent-filter>
         </receiver>
+        <!-- Impeller/OpenGLES froze the CI emulator seconds after launch
+             (logcat stops after "Using the Impeller rendering backend");
+             Skia rendering is stable on emulator and real devices. -->
+        <meta-data
+            android:name="io.flutter.embedding.android.EnableImpeller"
+            android:value="false" />
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
             android:value="${admobAppId}"/>
