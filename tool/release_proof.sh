@@ -167,6 +167,10 @@ sleep 35
 # Daily ticket is far down Home (hero + 6 skill stations first); its title
 # is not tappable, the "Question of the day" stub is. Scroll until the
 # stub itself is visible, up to 12 swipes.
+tap_text "Journey" || tap_xy 113 2240
+sleep 3
+for i in 1 2 3; do adb shell input swipe 540 700 540 1900 400; sleep 1; done
+shot 12b_home_before_daily
 FOUND_DAILY=0
 for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
   if tap_text "Question of the day"; then FOUND_DAILY=1; break; fi
