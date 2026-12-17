@@ -30,7 +30,15 @@ dump_ui() {
   timeout 20 adb pull /sdcard/ui.xml "$OUT/ui.xml" >/dev/null 2>&1
   [ -s "$OUT/ui.xml" ]
 }
-device_alive() { timeout 10 adb shell echo ok 2>/dev/null | grep -q ok; }
+device_alive() {
+  local i
+  for i in $(seq 1 12); do
+    if timeout 10 adb shell echo ok 2>/dev/null | grep -q ok; then return 0; fi
+    timeout 10 adb reconnect offline >/dev/null 2>&1 || true
+    sleep 5
+  done
+  return 1
+}
 tap_xy() { echo "tap xy $1 $2"; adb shell input tap "$1" "$2"; sleep 3; }
 tap_text() {
   local needle="$1" xy
