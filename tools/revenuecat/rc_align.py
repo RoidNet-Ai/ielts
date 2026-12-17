@@ -184,10 +184,12 @@ def apply(apps,products,entitlements,offering_packages):
                     print("delete empty $rc_annual package ->",_st,json.dumps(_d)[:300] if _st>=300 else "")
     default=offering_packages.get("default")
     if not default:
-        status,data=write("create offering default","POST",f"/projects/{PROJECT}/offerings",{"lookup_key":"default","display_name":"Default","is_current":True})
+        status,data=write("create offering default","POST",f"/projects/{PROJECT}/offerings",{"lookup_key":"default","display_name":"Default"})
         if status<300: default=(data,[])
     if default:
         offering,pkgs=default
+        if not offering.get("is_current"):
+            write("set default offering current","POST",f"/projects/{PROJECT}/offerings/{offering['id']}",{"is_current":True})
         by_lookup={p.get("lookup_key"):p for p in pkgs}
         for suf,lookup in PACKAGES.items():
             pkg=by_lookup.get(lookup)
@@ -202,7 +204,7 @@ def apply(apps,products,entitlements,offering_packages):
     # Welcome (discount) offering: yearly + lifetime discount packages.
     welcome=offering_packages.get("discount") or offering_packages.get("welcome")
     if not welcome:
-        status,data=write("create offering discount","POST",f"/projects/{PROJECT}/offerings",{"lookup_key":"discount","display_name":"Discount","is_current":False})
+        status,data=write("create offering discount","POST",f"/projects/{PROJECT}/offerings",{"lookup_key":"discount","display_name":"Discount"})
         if status<300: welcome=(data,[])
     if welcome:
         offering,pkgs=welcome
