@@ -4,6 +4,10 @@ name: Release proof + Telegram APK
 # rewarded/app-open/interstitial, settings, launcher icon), and only
 # then, if send_telegram is true, sends that same file to Telegram and
 # deletes this app's older APKs so only the newest remains.
+# Emulator image: google_apis (the google_apis_playstore image died
+# after app launch in runs 50031148929/50031152966; sibling apps prove
+# on google_apis). Native test creative may not fill without Play
+# Store; the proof logs that honestly instead of hanging.
 # Ads: Google test units (ADMOB_TEST_ADS) until the real ielts AdMob
 # app/units exist - creation via API returns 403 PERMISSION_DENIED on
 # this account (verified 2026-12-17). Rebuild with real IDs before
@@ -77,7 +81,7 @@ jobs:
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
-          target: google_apis_playstore
+          target: google_apis
           arch: x86_64
           profile: pixel_6
           disable-animations: true
