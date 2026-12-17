@@ -165,11 +165,17 @@ close_ad
 sleep 35
 # Interstitial at a natural break: daily question -> results -> home.
 # Daily card sits below the skill route; scroll it into view first.
+tap_text "Journey" || tap_xy 113 2240
+sleep 3
+for i in 1 2 3; do adb shell input swipe 540 700 540 1900 400; sleep 1; done
 FOUND_DAILY=0
-for i in 1 2 3 4; do
+for i in 1 2 3 4 5 6 7 8; do
   # Daily card sits below the skill route; scroll it into view first.
+tap_text "Journey" || tap_xy 113 2240
+sleep 3
+for i in 1 2 3; do adb shell input swipe 540 700 540 1900 400; sleep 1; done
 FOUND_DAILY=0
-for i in 1 2 3 4; do
+for i in 1 2 3 4 5 6 7 8; do
   if tap_text "Today on your route"; then FOUND_DAILY=1; break; fi
   adb shell input swipe 540 1800 540 700 400; sleep 2
 done
