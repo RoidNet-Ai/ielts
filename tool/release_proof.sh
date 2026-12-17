@@ -103,9 +103,11 @@ sleep 3
 shot 09_home_after_rewarded
 # Practice tab: native ad in list + locked counts.
 tap_text "Practice" || tap_xy 324 2240
-wait_log "AdsInit: native loaded" 90 "native loaded" || true
+sleep 3
 adb shell input swipe 540 1800 540 700 400; sleep 2
-adb shell input swipe 540 1800 540 700 400; sleep 3
+adb shell input swipe 540 1800 540 700 400; sleep 2
+wait_log "AdsInit: native loaded" 60 "native loaded" || true
+sleep 3
 shot 10_practice_native
 # Settings: WhatsApp button, no number as text.
 tap_text "Settings" || tap_xy 961 2240
@@ -126,7 +128,7 @@ sleep 35
 # Interstitial at a natural break: daily question -> results -> home.
 if tap_text "Question of the day"; then
   shot 13_quiz_daily
-  adb shell input tap 540 900; sleep 2
+  adb shell input tap 540 820; sleep 2
   tap_text "Check" || tap_xy 540 2227
   tap_text "Finish" || tap_text "Next" || tap_xy 540 2227
   sleep 3; shot 14_results
