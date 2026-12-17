@@ -5,6 +5,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.widget.Button
 import android.widget.ImageView
+import android.widget.RatingBar
 import android.widget.TextView
 import com.google.android.gms.ads.nativead.MediaView
 import com.google.android.gms.ads.nativead.NativeAd
@@ -68,6 +69,33 @@ class ListTileNativeAdFactory(private val context: Context) :
         } else {
             cta.visibility = View.VISIBLE
             cta.text = nativeAd.callToAction
+        }
+
+        val store = adView.findViewById<TextView>(R.id.ad_store)
+        adView.storeView = store
+        if (nativeAd.store == null) {
+            store.visibility = View.GONE
+        } else {
+            store.visibility = View.VISIBLE
+            store.text = nativeAd.store
+        }
+
+        val price = adView.findViewById<TextView>(R.id.ad_price)
+        adView.priceView = price
+        if (nativeAd.price == null) {
+            price.visibility = View.GONE
+        } else {
+            price.visibility = View.VISIBLE
+            price.text = nativeAd.price
+        }
+
+        val stars = adView.findViewById<RatingBar>(R.id.ad_stars)
+        adView.starRatingView = stars
+        if (nativeAd.starRating == null) {
+            stars.visibility = View.GONE
+        } else {
+            stars.visibility = View.VISIBLE
+            stars.rating = nativeAd.starRating!!.toFloat()
         }
 
         adView.setNativeAd(nativeAd)

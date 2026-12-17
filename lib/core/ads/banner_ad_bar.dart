@@ -35,10 +35,9 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
   }
 
   Future<void> _load() async {
-    final width = MediaQuery.of(context).size.width.truncate();
-    final size =
-        await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
-    if (size == null || !mounted) return;
+    // Fixed banner size: large adaptive returned a tall box with black
+    // bars around a 320x50 creative on the emulator proof.
+    const size = AdSize.banner;
     final ad = BannerAd(
       adUnitId: AdConfig.bannerUnitId,
       size: size,
@@ -72,10 +71,12 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
     if (!_loaded || ad == null) return const SizedBox.shrink();
     return SafeArea(
       top: false,
-      child: SizedBox(
-        width: ad.size.width.toDouble(),
-        height: ad.size.height.toDouble(),
-        child: AdWidget(ad: ad),
+      child: Center(
+        child: SizedBox(
+          width: ad.size.width.toDouble(),
+          height: ad.size.height.toDouble(),
+          child: AdWidget(ad: ad),
+        ),
       ),
     );
   }
