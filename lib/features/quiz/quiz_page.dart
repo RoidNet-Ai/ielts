@@ -81,12 +81,11 @@ class _QuizPageState extends ConsumerState<QuizPage> {
         .recordAnswer(q.id, _picked == q.answerIndex);
   }
 
-  /// Free tier: weak-area drills are Pro, and one full mock exam per day.
+  /// Fail-closed guard: entry points already filter to open questions,
+  /// and a pro-only session still stops here for free users.
   bool _limitHit() {
     if (!ref.read(billingProvider).gating) return false;
-    if (config.proOnly) return true;
-    return config.mode == QuizMode.exam &&
-        ref.read(progressProvider).examsToday >= AppConfig.freeMocksPerDay;
+    return config.proOnly;
   }
 
   void _next() {

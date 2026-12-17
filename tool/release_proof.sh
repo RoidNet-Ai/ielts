@@ -1,0 +1,146 @@
+#!/usr/bin/env bash
+# Release-build proof on an emulator, driving the real first-run path:
+# clean install, onboarding, disclaimer, first paywall, close -> discount
+# offer, close -> home, banner above the slim bottom bar, rewarded entry
+# on Home (+10), native ad in Practice, settings (no phone number as
+# text), app-open on resume, interstitial after a finished quiz,
+# launcher icon. Ads are Google test units (ADMOB_TEST_ADS build) until
+# the real ielts AdMob app/units exist; creation via API is 403 on this
+# account, so the proof build is labelled test-ads and must be rebuilt
+# with real IDs before any store submission.
+set -uo pipefail
+PKG=com.roidnet.ielts
+OUT=release-shots
+mkdir -p "$OUT"
+FAIL=0
+APK="${APK:-build/app/outputs/flutter-apk/app-release.apk}"
+shot() { adb exec-out screencap -p > "$OUT/$1.png" || true; echo "captured $1"; }
+log_has() { adb logcat -d 2>/dev/null | grep -q "$1"; }
+wait_log() {
+  local pat="$1" secs="$2" label="$3" i
+  for i in $(seq 1 "$secs"); do
+    if log_has "$pat"; then echo "OK: $label"; return 0; fi
+    sleep 1
+  done
+  echo "::error::missing log '$pat' ($label)"; FAIL=1; return 1
+}
+dump_ui() {
+  adb shell rm -f /sdcard/ui.xml >/dev/null 2>&1
+  adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+  adb pull /sdcard/ui.xml "$OUT/ui.xml" >/dev/null 2>&1
+  [ -s "$OUT/ui.xml" ]
+}
+tap_xy() { echo "tap xy $1 $2"; adb shell input tap "$1" "$2"; sleep 3; }
+tap_text() {
+  local needle="$1" xy
+  dump_ui
+  xy=$(python3 - "$needle" <<'PY'
+import re,sys
+needle=sys.argv[1]
+xml=open('release-shots/ui.xml',encoding='utf8',errors='replace').read()
+for m in re.finditer(r'(?:text|content-desc)="([^"]*)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',xml):
+    if needle.lower() in m.group(1).lower():
+        print((int(m.group(2))+int(m.group(4)))//2,(int(m.group(3))+int(m.group(5)))//2); break
+PY
+)
+  if [ -z "$xy" ]; then echo "tap_text MISS: $needle"; return 1; fi
+  echo "tap '$needle' at $xy"; adb shell input tap $xy; sleep 3; return 0
+}
+close_ad() {
+  for xy in "1010 90" "1030 70" "60 90" "1010 160"; do adb shell input tap $xy || true; sleep 2; done
+  adb shell input keyevent KEYCODE_BACK || true; sleep 2
+}
+adb shell settings put global hide_error_dialogs 1 || true
+adb shell settings put global window_animation_scale 0 || true
+adb shell settings put global transition_animation_scale 0 || true
+adb shell settings put global animator_duration_scale 0 || true
+adb uninstall "$PKG" >/dev/null 2>&1 || true
+adb install "$APK" || { echo "::error::install failed"; exit 1; }
+adb logcat -c || true
+adb shell am start -W -n "$PKG/.MainActivity" >/dev/null 2>&1 || true
+sleep 10
+shot 01_onboarding
+dump_ui; cp "$OUT/ui.xml" "$OUT/ui_onboarding.xml" || true
+# Onboarding: Continue x3, then the last step button.
+for i in 1 2 3 4; do tap_text "Continue" || tap_xy 900 2280; done
+sleep 3
+shot 02_disclaimer
+tap_text "I understand" || tap_xy 540 1500
+sleep 6
+shot 03_first_paywall
+adb logcat -d 2>/dev/null | grep -E 'Billing:|AdsInit:' | tail -20 || true
+# Close first paywall (X) -> discount offer; close that -> home.
+tap_xy 70 190
+shot 04_discount_offer
+dump_ui; cp "$OUT/ui.xml" "$OUT/ui_discount.xml" || true
+if grep -qi 'special price' "$OUT/ui_discount.xml"; then echo "OK: discount offer shown"; else echo "::error::discount offer not shown"; FAIL=1; fi
+tap_xy 70 190
+sleep 3
+shot 05_home
+wait_log "AdsInit: ready" 60 "ads SDK ready" || true
+wait_log "AdsInit: banner loaded" 90 "banner loaded" || true
+sleep 3
+shot 06_home_banner_above_nav
+dump_ui; cp "$OUT/ui.xml" "$OUT/ui_home.xml" || true
+if grep -q '21 of 60' "$OUT/ui_home.xml"; then echo "OK: free 21 of 60 visible"; else echo "WARN: free count text not found in UI dump"; fi
+# Rewarded entry on Home, visible before free quota ends.
+if tap_text "Watch a video"; then
+  wait_log "AdsInit: rewarded shown" 60 "rewarded shown" || true
+  sleep 3; shot 07_rewarded_shown
+  wait_log "AdsInit: rewarded earned" 90 "rewarded earned (+10)" || true
+  shot 08_rewarded_after
+  close_ad
+  wait_log "AdsInit: rewarded dismissed" 30 "rewarded dismissed" || true
+else
+  echo "::error::rewarded entry not found on Home"; FAIL=1
+fi
+sleep 3
+shot 09_home_after_rewarded
+# Practice tab: native ad in list + locked counts.
+tap_text "Practice" || tap_xy 324 2280
+wait_log "AdsInit: native loaded" 90 "native loaded" || true
+adb shell input swipe 540 1800 540 700 400; sleep 2
+adb shell input swipe 540 1800 540 700 400; sleep 3
+shot 10_practice_native
+# Settings: WhatsApp button, no number as text.
+tap_text "Settings" || tap_xy 961 2280
+sleep 3
+adb shell input swipe 540 1800 540 600 400; sleep 2
+shot 11_settings
+dump_ui; cp "$OUT/ui.xml" "$OUT/ui_settings.xml" || true
+if grep -qE '905510185488|963933025098' "$OUT/ui_settings.xml"; then echo "::error::phone number shown as text"; FAIL=1; else echo "OK: no phone number as text"; fi
+# App-open on resume after a real background stay.
+tap_text "Home" || tap_xy 113 2280
+sleep 35
+adb shell input keyevent KEYCODE_HOME; sleep 20
+adb shell am start -W -n "$PKG/.MainActivity" >/dev/null 2>&1 || true
+wait_log "AdsInit: appopen shown" 60 "app-open shown on resume" || true
+sleep 3; shot 12_appopen_resume
+close_ad
+sleep 35
+# Interstitial at a natural break: daily question -> results -> home.
+if tap_text "Question of the day"; then
+  shot 13_quiz_daily
+  adb shell input tap 540 900; sleep 2
+  tap_text "Check" || tap_xy 540 2250
+  tap_text "Finish" || tap_text "Next" || tap_xy 540 2250
+  sleep 3; shot 14_results
+  tap_text "Back to home" || tap_xy 540 1000
+  wait_log "AdsInit: interstitial shown" 45 "interstitial shown" || true
+  sleep 3; shot 15_interstitial_shown
+  close_ad
+else
+  echo "::error::daily question entry not found"; FAIL=1
+fi
+# Launcher icon.
+adb shell input keyevent KEYCODE_HOME; sleep 3
+adb shell monkey -p com.google.android.apps.nexuslauncher -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
+sleep 2
+adb shell input swipe 540 2000 540 800 400; sleep 3
+shot 16_launcher
+adb logcat -d > "$OUT/logcat.txt" 2>&1 || true
+grep -E 'AdsInit:|Billing:' "$OUT/logcat.txt" | tail -40 || true
+if grep -q 'FATAL EXCEPTION' "$OUT/logcat.txt"; then echo "::error::FATAL EXCEPTION"; FAIL=1; fi
+ls -la "$OUT"
+if [ "$FAIL" -ne 0 ]; then echo "RESULT RELEASE-PROOF FAILED"; exit 1; fi
+echo "RESULT RELEASE-PROOF PASS"

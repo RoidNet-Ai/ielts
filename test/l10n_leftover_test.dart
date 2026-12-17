@@ -2,12 +2,11 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ielts/core/l10n/strings.dart';
 
 /// Guards against template leftovers: other apps' names, CDL/FMCSA text,
 /// dead category keys and categories that fall back to English.
 void main() {
-  final table = Strings.table;
+  final table = arbTable();
   final appName = table['en']!['appName']!;
   final foreign = <String>[
     'Polis Akademisi', 'YDS Kelime', 'ACT Prep', 'Accuplacer', 'TABC',
@@ -49,4 +48,17 @@ void main() {
       }
     }
   });
+}
+
+Map<String, Map<String, String>> arbTable() {
+  final out = <String, Map<String, String>>{};
+  for (final loc in ['en', 'ar', 'tr']) {
+    final raw = jsonDecode(File('lib/l10n/app_$loc.arb').readAsStringSync())
+        as Map<String, dynamic>;
+    out[loc] = {
+      for (final e in raw.entries)
+        if (!e.key.startsWith('@')) e.key: e.value as String,
+    };
+  }
+  return out;
 }

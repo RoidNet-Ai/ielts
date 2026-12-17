@@ -293,6 +293,552 @@
    "explanation": "Spare time is best used to proofread. Unrelated extra text does not help, and a rewrite late in the test risks new errors.",
    "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
    "sample": false
+  },
+  {
+   "id": "wr022",
+   "q": "In Writing Task 2, the introduction should:",
+   "choices": [
+    "paraphrase the question and give your position",
+    "copy the question word for word",
+    "list every example you know",
+    "start with a personal story"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: paraphrase the question and give your position. Arabic: السبب: المقدمة تعيد صياغة السؤال وتوضح موقفك.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr023",
+   "q": "A good Task 2 essay usually has:",
+   "choices": [
+    "one very long paragraph",
+    "an introduction, two or three body paragraphs and a conclusion",
+    "only a conclusion",
+    "ten short paragraphs"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: an introduction, two or three body paragraphs and a conclusion. Arabic: السبب: بنية واضحة: مقدمة وفقرات جسم وخاتمة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr024",
+   "q": "Each body paragraph should start with:",
+   "choices": [
+    "a statistic with no explanation",
+    "the word 'firstly' only",
+    "a clear topic sentence",
+    "a question to the reader"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: a clear topic sentence. Arabic: السبب: جملة موضوع واضحة في بداية كل فقرة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr025",
+   "q": "Which linking word shows contrast?",
+   "choices": [
+    "Moreover",
+    "Therefore",
+    "For example",
+    "However"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: However. Arabic: السبب: However تفيد التناقض.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr026",
+   "q": "Which linking word gives a result?",
+   "choices": [
+    "Therefore",
+    "However",
+    "Meanwhile",
+    "In contrast"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: Therefore. Arabic: السبب: Therefore تفيد النتيجة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr027",
+   "q": "In Task 1, you should NOT:",
+   "choices": [
+    "describe main trends",
+    "give your personal opinion",
+    "compare figures",
+    "write an overview"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: give your personal opinion. Arabic: السبب: في المهمة الأولى لا تعطي رأيك الشخصي.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr028",
+   "q": "The minimum word count for Task 1 is:",
+   "choices": [
+    "100 words",
+    "200 words",
+    "150 words",
+    "250 words"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: 150 words. Arabic: السبب: الحد الأدنى للمهمة الأولى 150 كلمة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr029",
+   "q": "The minimum word count for Task 2 is:",
+   "choices": [
+    "150 words",
+    "200 words",
+    "300 words",
+    "250 words"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: 250 words. Arabic: السبب: الحد الأدنى للمهمة الثانية 250 كلمة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr030",
+   "q": "Paraphrasing means:",
+   "choices": [
+    "saying the same idea in different words",
+    "copying exactly",
+    "making the text longer only",
+    "translating word by word"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: saying the same idea in different words. Arabic: السبب: إعادة الصياغة هي قول الفكرة بكلمات مختلفة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr031",
+   "q": "A strong conclusion should:",
+   "choices": [
+    "add a brand new idea",
+    "restate your position and main points briefly",
+    "ask the examiner a question",
+    "repeat the introduction exactly"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: restate your position and main points briefly. Arabic: السبب: الخاتمة تعيد موقفك ونقاطك الرئيسية باختصار.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr032",
+   "q": "Which sentence is formal enough for Task 2?",
+   "choices": [
+    "Kids these days love phones a lot.",
+    "You know, tech is really cool.",
+    "Many people believe that technology has changed education.",
+    "I reckon school is boring."
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: Many people believe that technology has changed education.. Arabic: السبب: الأسلوب الرسمي يناسب المهمة الثانية.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr033",
+   "q": "To support a main idea, you should give:",
+   "choices": [
+    "only a famous quote",
+    "three new ideas",
+    "your name and age",
+    "an explanation and an example"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: an explanation and an example. Arabic: السبب: ادعم الفكرة بشرح ومثال.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr034",
+   "q": "In a process diagram (Task 1), use mainly:",
+   "choices": [
+    "the passive voice and sequence words",
+    "your opinions",
+    "future plans only",
+    "questions"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: the passive voice and sequence words. Arabic: السبب: في وصف العمليات استخدم المبني للمجهول وكلمات التسلسل.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr035",
+   "q": "A map description (Task 1) should compare:",
+   "choices": [
+    "your favourite places",
+    "what changed between the two maps",
+    "prices in the town",
+    "the weather"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: what changed between the two maps. Arabic: السبب: قارن ما تغير بين الخريطتين.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr036",
+   "q": "Which word describes a small increase?",
+   "choices": [
+    "a dramatic surge",
+    "a sharp fall",
+    "a slight rise",
+    "a complete collapse"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: a slight rise. Arabic: السبب: slight rise تعني ارتفاعًا بسيطًا.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr037",
+   "q": "Which word describes a fast, large fall?",
+   "choices": [
+    "a steady growth",
+    "a slight rise",
+    "a stable level",
+    "a sharp decline"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: a sharp decline. Arabic: السبب: sharp decline تعني انخفاضًا حادًا.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr038",
+   "q": "'The figure remained stable' means it:",
+   "choices": [
+    "did not change much",
+    "rose quickly",
+    "fell to zero",
+    "doubled"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: did not change much. Arabic: السبب: remained stable تعني بقي ثابتًا تقريبًا.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr039",
+   "q": "In Task 2, if the question asks 'To what extent do you agree?', you should:",
+   "choices": [
+    "describe both sides with no position",
+    "state how much you agree and defend it",
+    "write only examples",
+    "ask for more information"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: state how much you agree and defend it. Arabic: السبب: حدد درجة موافقتك ودافع عنها.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr040",
+   "q": "A 'discuss both views' essay must:",
+   "choices": [
+    "cover one view only",
+    "avoid an opinion",
+    "cover both views and give your opinion",
+    "list statistics only"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: cover both views and give your opinion. Arabic: السبب: ناقش الرأيين وأعطِ رأيك.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr041",
+   "q": "Good time management in Writing is about:",
+   "choices": [
+    "60 minutes for Task 1",
+    "10 minutes for both",
+    "writing Task 2 first always",
+    "20 minutes for Task 1 and 40 for Task 2"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: 20 minutes for Task 1 and 40 for Task 2. Arabic: السبب: نحو 20 دقيقة للمهمة الأولى و40 للثانية.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr042",
+   "q": "Before writing, planning helps you:",
+   "choices": [
+    "organise ideas and avoid repeating yourself",
+    "write faster without thinking",
+    "use more difficult words only",
+    "skip the conclusion"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: organise ideas and avoid repeating yourself. Arabic: السبب: التخطيط ينظم الأفكار ويمنع التكرار.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr043",
+   "q": "Which is the best overview sentence?",
+   "choices": [
+    "Sales were 20 in 2000 and 30 in 2001 and 40 in 2002.",
+    "Overall, sales rose in both countries, but growth was faster in the first.",
+    "I think sales are interesting.",
+    "The chart is a bar chart with two countries."
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: Overall, sales rose in both countries, but growth was faster in the first.. Arabic: السبب: النظرة العامة تلخص الاتجاه الرئيسي بدون أرقام.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr044",
+   "q": "Using a wide range of vocabulary means:",
+   "choices": [
+    "using the longest words you know",
+    "inventing new words",
+    "using varied words accurately, not repeating the same word",
+    "using slang"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: using varied words accurately, not repeating the same word. Arabic: السبب: تنوع المفردات مع الدقة، لا تكرار نفس الكلمة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr045",
+   "q": "A sentence with a range of structures is:",
+   "choices": [
+    "Prices rose. Demand stayed. Incomes grew.",
+    "Prices, prices, prices rose.",
+    "Rising prices and demand.",
+    "Although prices rose, demand remained high because incomes grew."
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: Although prices rose, demand remained high because incomes grew.. Arabic: السبب: جملة مركبة تظهر تنوع التراكيب.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr046",
+   "q": "Spelling and punctuation errors:",
+   "choices": [
+    "can lower your score if they make meaning unclear",
+    "never matter",
+    "raise your score",
+    "are required"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: can lower your score if they make meaning unclear. Arabic: السبب: الأخطاء التي تعيق المعنى تخفض الدرجة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr047",
+   "q": "In General Training Task 1, you write:",
+   "choices": [
+    "an essay",
+    "a letter",
+    "a report about a chart",
+    "a story"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: a letter. Arabic: السبب: في التدريب العام المهمة الأولى رسالة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr048",
+   "q": "A formal letter should end with:",
+   "choices": [
+    "See you soon",
+    "Love from",
+    "Yours faithfully or Yours sincerely",
+    "Bye for now"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: Yours faithfully or Yours sincerely. Arabic: السبب: نهاية رسمية للرسالة الرسمية.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr049",
+   "q": "Which phrase introduces an example?",
+   "choices": [
+    "In conclusion",
+    "On the other hand",
+    "As a result",
+    "For instance"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: For instance. Arabic: السبب: For instance تقدم مثالًا.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr050",
+   "q": "Which phrase adds another point?",
+   "choices": [
+    "Furthermore",
+    "However",
+    "Instead",
+    "In contrast"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: Furthermore. Arabic: السبب: Furthermore تضيف نقطة أخرى.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr051",
+   "q": "To compare two figures, you can write:",
+   "choices": [
+    "very high high",
+    "twice as high as",
+    "more high than",
+    "highly than"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: twice as high as. Arabic: السبب: twice as high as للمقارنة الدقيقة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr052",
+   "q": "'Approximately' is used when a figure is:",
+   "choices": [
+    "exactly correct",
+    "very large",
+    "not exact",
+    "very small"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: not exact. Arabic: السبب: approximately تعني تقريبًا، الرقم غير دقيق.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr053",
+   "q": "In Task 2, memorised essays are risky because:",
+   "choices": [
+    "examiners love them",
+    "they are always too short",
+    "they use good grammar",
+    "they may not answer the actual question"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: they may not answer the actual question. Arabic: السبب: المقالات المحفوظة قد لا تجيب عن السؤال الفعلي.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr054",
+   "q": "A clear position means the reader knows:",
+   "choices": [
+    "exactly what you think about the topic",
+    "your age",
+    "where you live",
+    "how fast you write"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: exactly what you think about the topic. Arabic: السبب: الموقف الواضح يبين رأيك بدقة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr055",
+   "q": "Paragraphs help the reader by:",
+   "choices": [
+    "making the essay look longer",
+    "grouping related ideas together",
+    "hiding weak ideas",
+    "avoiding linking words"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: grouping related ideas together. Arabic: السبب: الفقرات تجمع الأفكار المرتبطة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr056",
+   "q": "Which is a good topic sentence?",
+   "choices": [
+    "Online learning is a thing.",
+    "Many things can be said.",
+    "One major benefit of online learning is flexibility.",
+    "In my country, many people."
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: One major benefit of online learning is flexibility.. Arabic: السبب: جملة موضوع واضحة ومحددة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr057",
+   "q": "Data in Task 1 should be:",
+   "choices": [
+    "copied in full",
+    "invented if missing",
+    "put in the introduction",
+    "selected and grouped, not every number listed"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: selected and grouped, not every number listed. Arabic: السبب: اختر الأرقام المهمة وجمّعها، لا تسرد كل رقم.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr058",
+   "q": "If you finish early, you should:",
+   "choices": [
+    "check grammar, spelling and word count",
+    "add a new paragraph with new ideas",
+    "leave immediately",
+    "rewrite everything"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: check grammar, spelling and word count. Arabic: السبب: راجع القواعد والإملاء وعدد الكلمات.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr059",
+   "q": "Writing in pencil or pen in the test:",
+   "choices": [
+    "is always forbidden",
+    "follow the test centre instructions on the day",
+    "must be in colour",
+    "does not matter at all"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: follow the test centre instructions on the day. Arabic: السبب: اتبع تعليمات مركز الاختبار في اليوم نفسه.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr060",
+   "q": "A band 7 essay shows:",
+   "choices": [
+    "perfect English with no errors",
+    "very short paragraphs",
+    "clear ideas, good organisation and varied language with some errors",
+    "only simple sentences"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: clear ideas, good organisation and varied language with some errors. Arabic: السبب: الدرجة 7: أفكار واضحة وتنظيم جيد ولغة متنوعة مع بعض الأخطاء.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
   }
  ]
 }

@@ -1,12 +1,15 @@
-IELTS Prep: Practice Test 2027 is an offline IELTS practice app built for Arabic and Turkish speakers - every question carries an explanation in Arabic and Turkish alongside the English one.
+IELTS Prep: Practice Test 2027 is an offline IELTS practice app built for Arabic and Turkish speakers. Every question carries an explanation in Arabic alongside the English one.
 
 What you get:
-- 100 original IELTS-style questions: Vocabulary (36, with the Arabic meaning of every word), Reading (24, three original academic passages), Grammar & Use (24) and Listening (16, transcript-based tasks - no audio files).
-- Explanations for every question in Arabic and Turkish - the gap other IELTS apps leave open.
-- Vocabulary organized by band level with Arabic meanings, so you learn the words examiners reward.
-- Timed mock tests, a missed-question queue, stats and daily goals.
+- 360 original IELTS-style questions: Vocabulary, Reading, Grammar, Listening (transcript-based, no audio), Writing and Speaking - 60 questions in each section.
+- An Arabic explanation for every question, so you understand why the answer is right.
+- Timed mock exams, a missed-question queue, bookmarks, daily goals, stats and a band-score calculator.
 - Works fully offline. Your progress never leaves your device.
 
-Free to use with optional Pro (weekly, monthly, yearly or lifetime) for unlimited mock tests and extras.
+Free plan: 35% of every section is open (21 of 60 questions per section). Watch a video to open 10 more questions in a section. Pro opens everything, removes all ads, and is available weekly, monthly, yearly or as a one-time lifetime purchase.
 
 Note: IELTS is a registered trademark of the British Council, IDP: IELTS Australia and Cambridge English, which do not endorse and are not affiliated with this app. All questions are original - not official test content. Verify the current test format at ielts.org. Listening tasks are transcript-based reading practice; this app includes no audio.
+
+
+Terms of Use (EULA): https://roidnet.com/links/app-terms.html
+Privacy Policy: https://roidnet.com/links/app-privacy.html

@@ -7,25 +7,27 @@ class AppConfig {
   static const String packageName = 'com.roidnet.ielts';
   static const String packageSuffix = 'ielts';
   static const String appName = 'IELTS Prep';
+  static const String appNameAr = 'تحضير IELTS';
   static const String storeTitle = 'IELTS Prep: Practice Test 2027';
   static const String developerName = 'RoidNet';
 
-  // Monetization: AdMob banner on Home and Practice. IAP stays off until
-  // the owner's RevenueCat keys are passed at build time.
-  /// Free tier: full mock exams per day. Applies only when billing is
-  /// configured (RevenueCat keys passed at build time).
-  static const int freeMocksPerDay = 1;
-  static const bool adsEnabled = true; // banner only; IDs in core/ads/ad_config.dart
-  static const bool iapEnabled = false;
+  // Monetization (owner rules): free tier opens 35% of every section,
+  // capped at 100 open questions per section. A rewarded ad opens 10
+  // more questions in one section. Pro opens everything, no ads.
+  static const double freeFraction = 0.35;
+  static const int freeCapPerSection = 100;
+  static const int rewardedUnlockCount = 10;
+  static const bool adsEnabled = true;
+  static const bool iapEnabled = true;
 
-  // Links (all external links carry UTM tracking).
-  static const String website =
-      'https://roidnet.com/?utm_source=$packageSuffix';
-  static const String whatsapp =
-      'https://wa.me/963933025098?utm_source=$packageSuffix';
-  static const String playStoreUrl =
-      'https://play.google.com/store/apps/details?id=$packageName&utm_source=$packageSuffix';
-  static const String ieltsUrl = 'https://ielts.org';
+  // Target US prices from the competitor study in docs/competitor-study.md.
+  // The stores are the source of truth; these are the prices to create.
+  static const String priceWeekly = '2.99';
+  static const String priceMonthly = '6.99';
+  static const String priceYearly = '29.99';
+  static const String priceYearlyDiscount = '19.99';
+  static const String priceLifetime = '49.99';
+  static const String priceLifetimeDiscount = '34.99';
 
   // IELTS has no pass mark; scores are bands 0-9. 60% is a band-6-style
   // study target, shown as such in the app.
@@ -36,7 +38,8 @@ class AppConfig {
   static const List<int> dailyGoalOptions = [10, 20, 30];
   static const int defaultDailyGoal = 20;
 
-  // Standard RoidNet settings/contact config (skills: roidnet-standards)
+  // Standard RoidNet settings/contact config (skills: roidnet-standards).
+  // One Syrian WhatsApp number, kept here only and never shown as text.
   static const bool isReligiousApp = false;
   static const String feedbackCollection = 'feedback';
   static String get privacyPolicyUrl =>
@@ -52,13 +55,16 @@ class AppConfig {
   static const String roidnetUrl = 'https://roidnet.com/';
   static const String supportEmail = 'info@roidnet.com';
   static const String whatsappNumber = '+963933025098';
-  static const String contactPhone = '+963 933 025 098';
   static String getWhatsappUrl(String languageCode) {
     final isArabic = languageCode == 'ar';
-    final waName = appName;
+    final name = isArabic ? appNameAr : appName;
     final message = isArabic
-        ? 'السلام عليكم، أنا قادم من تطبيق ($waName) وأرغب في الاستفسار عن خدمات تطوير التطبيقات مخصصة.'
-        : 'Hello, I am coming from ($waName) app and I want to inquire about custom app development services.';
+        ? 'السلام عليكم، أنا قادم من تطبيق ($name) وأرغب في الاستفسار عن خدمات تطوير التطبيقات مخصصة.'
+        : 'Hello, I am coming from ($name) app and I want to inquire about custom app development services.';
     return 'https://wa.me/${whatsappNumber.replaceAll('+', '').replaceAll(' ', '')}?text=${Uri.encodeComponent(message)}';
   }
+
+  static const String playStoreUrl =
+      'https://play.google.com/store/apps/details?id=$packageName&utm_source=$packageSuffix';
+  static const String ieltsUrl = 'https://ielts.org';
 }

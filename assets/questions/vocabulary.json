@@ -503,6 +503,342 @@
    "explanation": "To emphasize is to give special importance. Arabic: يؤكد / يشدد",
    "source": "Original, IELTS band 6 vocabulary",
    "sample": false
+  },
+  {
+   "id": "v037",
+   "q": "Choose the word closest in meaning to INEVITABLE:",
+   "choices": [
+    "certain to happen",
+    "easy to avoid",
+    "hard to notice",
+    "quick to finish"
+   ],
+   "answer": 0,
+   "explanation": "Inevitable means certain to happen. Arabic: حتمي، لا يمكن تجنبه",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v038",
+   "q": "Choose the word closest in meaning to SIGNIFICANT:",
+   "choices": [
+    "very small",
+    "important or large enough to notice",
+    "not related",
+    "easy to copy"
+   ],
+   "answer": 1,
+   "explanation": "Significant means important or large enough to notice. Arabic: مهم أو كبير بشكل ملحوظ",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v039",
+   "q": "Choose the word closest in meaning to DECLINE:",
+   "choices": [
+    "to grow fast",
+    "to stay hidden",
+    "to become less or worse",
+    "to agree fully"
+   ],
+   "answer": 2,
+   "explanation": "Decline means to become less or worse. Arabic: ينخفض أو يتراجع",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v040",
+   "q": "Choose the word closest in meaning to DEMONSTRATE:",
+   "choices": [
+    "to hide carefully",
+    "to guess quickly",
+    "to forget slowly",
+    "to show clearly"
+   ],
+   "answer": 3,
+   "explanation": "Demonstrate means to show clearly. Arabic: يُظهر بوضوح / يبرهن",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v041",
+   "q": "Choose the word closest in meaning to CONSEQUENCE:",
+   "choices": [
+    "a result of an action",
+    "a reason before an event",
+    "a type of question",
+    "a short summary"
+   ],
+   "answer": 0,
+   "explanation": "Consequence means a result of an action. Arabic: نتيجة أو عاقبة",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v042",
+   "q": "Choose the word closest in meaning to ESSENTIAL:",
+   "choices": [
+    "not needed",
+    "very necessary",
+    "slightly useful",
+    "easy to replace"
+   ],
+   "answer": 1,
+   "explanation": "Essential means very necessary. Arabic: ضروري جدًا",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v043",
+   "q": "Choose the word closest in meaning to FACTOR:",
+   "choices": [
+    "a final answer only",
+    "a written report",
+    "one thing that affects a result",
+    "a strong opinion"
+   ],
+   "answer": 2,
+   "explanation": "Factor means one thing that affects a result. Arabic: عامل مؤثر",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v044",
+   "q": "Choose the word closest in meaning to GLOBAL:",
+   "choices": [
+    "only in one city",
+    "inside a building",
+    "very local",
+    "relating to the whole world"
+   ],
+   "answer": 3,
+   "explanation": "Global means relating to the whole world. Arabic: عالمي",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v045",
+   "q": "Choose the word closest in meaning to IMPACT:",
+   "choices": [
+    "a strong effect",
+    "a weak colour",
+    "a small tool",
+    "a short visit"
+   ],
+   "answer": 0,
+   "explanation": "Impact means a strong effect. Arabic: تأثير قوي",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v046",
+   "q": "Choose the word closest in meaning to INDIVIDUAL:",
+   "choices": [
+    "a large group",
+    "one single person",
+    "a public building",
+    "a shared rule"
+   ],
+   "answer": 1,
+   "explanation": "Individual means one single person. Arabic: فرد واحد",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v047",
+   "q": "Choose the word closest in meaning to MAJOR:",
+   "choices": [
+    "tiny and unimportant",
+    "hidden from view",
+    "large or important",
+    "easy to break"
+   ],
+   "answer": 2,
+   "explanation": "Major means large or important. Arabic: رئيسي أو كبير",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v048",
+   "q": "Choose the word closest in meaning to OBTAIN:",
+   "choices": [
+    "to lose something",
+    "to refuse something",
+    "to sell something",
+    "to get something"
+   ],
+   "answer": 3,
+   "explanation": "Obtain means to get something. Arabic: يحصل على",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v049",
+   "q": "Choose the word closest in meaning to PREVIOUS:",
+   "choices": [
+    "happening before",
+    "happening later",
+    "happening now",
+    "never happening"
+   ],
+   "answer": 0,
+   "explanation": "Previous means happening before. Arabic: سابق",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v050",
+   "q": "Choose the word closest in meaning to REQUIRE:",
+   "choices": [
+    "to offer something",
+    "to need something",
+    "to avoid something",
+    "to repeat something"
+   ],
+   "answer": 1,
+   "explanation": "Require means to need something. Arabic: يتطلب / يحتاج",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v051",
+   "q": "Choose the word closest in meaning to RESOURCE:",
+   "choices": [
+    "a useless object",
+    "a strict rule",
+    "something useful that can be used",
+    "a short story"
+   ],
+   "answer": 2,
+   "explanation": "Resource means something useful that can be used. Arabic: مورد مفيد",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v052",
+   "q": "Choose the word closest in meaning to SIMILAR:",
+   "choices": [
+    "completely different",
+    "very expensive",
+    "hard to find",
+    "almost the same"
+   ],
+   "answer": 3,
+   "explanation": "Similar means almost the same. Arabic: متشابه",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v053",
+   "q": "Choose the word closest in meaning to SPECIFIC:",
+   "choices": [
+    "clearly defined and exact",
+    "general and vague",
+    "loud and public",
+    "slow and weak"
+   ],
+   "answer": 0,
+   "explanation": "Specific means clearly defined and exact. Arabic: محدد ودقيق",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v054",
+   "q": "Choose the word closest in meaning to STRATEGY:",
+   "choices": [
+    "a random guess",
+    "a plan to reach a goal",
+    "a final result",
+    "a daily habit only"
+   ],
+   "answer": 1,
+   "explanation": "Strategy means a plan to reach a goal. Arabic: استراتيجية / خطة",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v055",
+   "q": "Choose the word closest in meaning to SUFFICIENT:",
+   "choices": [
+    "too little",
+    "more than needed",
+    "enough",
+    "not available"
+   ],
+   "answer": 2,
+   "explanation": "Sufficient means enough. Arabic: كافٍ",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v056",
+   "q": "Choose the word closest in meaning to TRADITIONAL:",
+   "choices": [
+    "very new and modern",
+    "rare and unknown",
+    "simple to change",
+    "following old customs"
+   ],
+   "answer": 3,
+   "explanation": "Traditional means following old customs. Arabic: تقليدي",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v057",
+   "q": "Choose the word closest in meaning to BENEFIT:",
+   "choices": [
+    "an advantage or good result",
+    "a problem or loss",
+    "a strict limit",
+    "a hidden cost"
+   ],
+   "answer": 0,
+   "explanation": "Benefit means an advantage or good result. Arabic: فائدة أو ميزة",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v058",
+   "q": "Choose the word closest in meaning to CHALLENGE:",
+   "choices": [
+    "an easy answer",
+    "a difficult task or problem",
+    "a quick success",
+    "a free gift"
+   ],
+   "answer": 1,
+   "explanation": "Challenge means a difficult task or problem. Arabic: تحدٍّ أو مهمة صعبة",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v059",
+   "q": "Choose the word closest in meaning to ENVIRONMENT:",
+   "choices": [
+    "a school subject only",
+    "a type of machine",
+    "the natural world around us",
+    "a city centre only"
+   ],
+   "answer": 2,
+   "explanation": "Environment means the natural world around us. Arabic: البيئة",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v060",
+   "q": "Choose the word closest in meaning to EVIDENCE:",
+   "choices": [
+    "a personal feeling",
+    "a future plan",
+    "a short opinion",
+    "facts that show something is true"
+   ],
+   "answer": 3,
+   "explanation": "Evidence means facts that show something is true. Arabic: دليل أو أدلة",
+   "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
   }
  ]
 }

@@ -4,7 +4,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../../core/ads/banner_ad_bar.dart';
+import '../../core/access/free_tier.dart';
+import '../../core/ads/native_ad_tile.dart';
+import '../../core/ads/rewarded_unlock_button.dart';
+import '../../core/billing/billing.dart';
 import '../../core/config/app_config.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
@@ -46,10 +49,11 @@ class HomePage extends ConsumerWidget {
           ),
         ],
       ),
-      bottomNavigationBar: const BannerAdBar(),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+          _HeroCard(total: total),
+          const SizedBox(height: 12),
           Text(context.tr('homeGreeting'),
               style: Theme.of(context).textTheme.titleLarge),
           const SizedBox(height: 12),
@@ -132,7 +136,12 @@ class HomePage extends ConsumerWidget {
                   icon: Icons.wb_sunny_outlined,
                   label: context.tr('homeQuickDaily'),
                   onTap: () {
-                    final all = allAsync.value ?? const <Question>[];
+                    final all = FreeTier.openAcross(
+                      FreeTier.groupByCategory(
+                          allAsync.value ?? const <Question>[]),
+                      progress: progress,
+                      pro: ref.read(billingProvider).pro,
+                    );
                     if (all.isEmpty) return;
                     // Same question all day: index from the calendar date.
                     final now = DateTime.now();
@@ -156,7 +165,11 @@ class HomePage extends ConsumerWidget {
           Text(context.tr('homeCategories'),
               style: Theme.of(context).textTheme.titleMedium),
           const SizedBox(height: 8),
-          for (final c in cats) _CategoryTile(category: c, icons: _icons),
+          for (final c in cats) ...[
+            _CategoryTile(category: c, icons: _icons),
+            const SizedBox(height: 8),
+          ],
+          const NativeAdTile(),
         ],
       ),
     );
@@ -205,6 +218,13 @@ class _CategoryTile extends ConsumerWidget {
     final progress = ref.watch(progressProvider);
     final answered =
         questions.where((q) => progress.attempts.containsKey(q.id)).length;
+    final pro = ref.watch(billingProvider).pro;
+    final open = FreeTier.openCount(
+      total: questions.length,
+      categoryId: category.id,
+      progress: progress,
+      pro: pro,
+    );
     final empty = questions.isEmpty;
     final allSample = questions.isNotEmpty && questions.every((q) => q.sample);
 
@@ -228,10 +248,17 @@ class _CategoryTile extends ConsumerWidget {
         ),
         subtitle: Text(empty
             ? context.tr('comingSoon')
-            : context.tr('questionsCount', {'n': '${questions.length}'}) +
-                (answered > 0
-                    ? '  ·  ${context.tr('doneN', {'n': '$answered'})}'
-                    : '')),
+            : pro
+                ? context.tr('allOpenPro')
+                : '${context.tr('freeOfTotal', {
+                        'free': '$open',
+                        'total': '${questions.length}'
+                      })}  ·  ${context.tr('lockedCount', {
+                        'n': '${questions.length - open}'
+                      })}' +
+                    (answered > 0
+                        ? '  ·  ${context.tr('doneN', {'n': '$answered'})}'
+                        : '')),
         trailing: empty
             ? null
             : _AccuracyBadge(questions: questions, progress: progress),
@@ -246,7 +273,9 @@ class _CategoryTile extends ConsumerWidget {
                   '/quiz',
                   extra: QuizConfig(
                     title: context.cat(category.id, category.title),
-                    questions: List.of(questions)..shuffle(),
+                    questions: FreeTier.openQuestions(questions,
+                        progress: progress, pro: pro)
+                      ..shuffle(),
                     mode: QuizMode.practice,
                     categoryId: category.id,
                   ),
@@ -332,6 +361,83 @@ class _AccuracyBadge extends StatelessWidget {
             style: TextStyle(fontWeight: FontWeight.bold, color: color)),
         const Icon(Icons.chevron_right),
       ],
+    );
+  }
+}
+
+/// Colourful hero: what is open for free, and the rewarded entry,
+/// visible before the free quota runs out.
+class _HeroCard extends ConsumerWidget {
+  const _HeroCard({required this.total});
+  final int total;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final progress = ref.watch(progressProvider);
+    final pro = ref.watch(billingProvider).pro;
+    final cats = ref.watch(categoriesProvider).value ?? const <QuizCategory>[];
+    final first = cats.isEmpty ? null : cats.first;
+    final firstQuestions = first == null
+        ? const <Question>[]
+        : ref.watch(categoryQuestionsProvider(first.id)).value ??
+            const <Question>[];
+    final open = first == null
+        ? 0
+        : FreeTier.openCount(
+            total: firstQuestions.length,
+            categoryId: first.id,
+            progress: progress,
+            pro: pro,
+          );
+    final cs = Theme.of(context).colorScheme;
+    return Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(20),
+        gradient: LinearGradient(
+          colors: [cs.primary, cs.tertiary],
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+        ),
+      ),
+      padding: const EdgeInsets.all(18),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Icon(Icons.school, size: 40, color: cs.onPrimary),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Text(
+                  context.tr('welcomeTitle'),
+                  style: Theme.of(context)
+                      .textTheme
+                      .titleLarge
+                      ?.copyWith(color: cs.onPrimary),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 10),
+          Text(
+            pro
+                ? context.tr('allOpenPro')
+                : context.tr('freePlanNote'),
+            style: Theme.of(context)
+                .textTheme
+                .bodyMedium
+                ?.copyWith(color: cs.onPrimary),
+          ),
+          if (!pro && first != null) ...[
+            const SizedBox(height: 12),
+            RewardedUnlockButton(
+              categoryId: first.id,
+              total: firstQuestions.length,
+              open: open,
+            ),
+          ],
+        ],
+      ),
     );
   }
 }

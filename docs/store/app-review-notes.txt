@@ -1,0 +1,56 @@
+App Review Notes - IELTS Prep: Practice Test 2027 (com.roidnet.ielts)
+
+Purpose and audience:
+Offline IELTS-style practice for students preparing for the IELTS test,
+especially Arabic and Turkish speakers. 360 original practice questions
+in 6 sections (Vocabulary, Reading, Grammar, Listening transcript,
+Writing, Speaking), 60 per section, each with an English and Arabic
+explanation. Timed mock exams, missed-question review, bookmarks,
+daily goal, band-score calculator and progress stats. No account,
+no login, no user-generated content, no backend; progress stays on
+the device.
+
+Non-affiliation disclaimer (also shown in the app and listing):
+IELTS is a registered trademark of the British Council, IDP: IELTS
+Australia and Cambridge English, which do not endorse and are not
+affiliated with this app. All questions are original, written by
+RoidNet in the style of the test; they are NOT official IELTS
+questions. Listening tasks are transcript-based reading practice;
+the app contains no audio recordings.
+
+Free tier and paid content:
+Free opens 35% of every section (21 of 60 questions per section,
+126 total), with lock counts visible. Watching a rewarded ad opens
+10 more questions in one section. Pro unlocks all questions, all
+mock exams and removes all ads. The paywall is shown once after
+onboarding; closing it shows a one-time discount offer with real
+discount products; closing that returns home. Results are never
+locked behind payment.
+
+In-app purchases (all unlock the same "pro" entitlement):
+- pro_weekly (auto-renewable, 1 week)
+- pro_monthly (auto-renewable, 1 month)
+- pro_yearly (auto-renewable, 1 year)
+- pro_yearly_discount (auto-renewable, 1 year, discount offer)
+- pro_lifetime (non-consumable)
+- pro_lifetime_discount (non-consumable, discount offer)
+Prices are shown from the store before purchase; restore purchases
+is available on the paywall and in Settings.
+
+External services:
+RevenueCat (subscriptions), Google AdMob (banner, interstitial,
+app-open, native labelled "Ad", rewarded; Pro removes all), UMP
+consent where required, App Tracking Transparency on iOS
+(non-personalized ads when tracking is not authorized), on-device
+text-to-speech for read-aloud, local notifications for an opt-in
+study reminder. No analytics account, no sign-in, no data upload.
+
+Regional differences: none in content. UI languages: English,
+Arabic (RTL), Turkish. Questions and choices stay in English like
+the real test; explanations are available in Arabic (all questions)
+and Turkish (original bank).
+
+How to reach paid content for review: finish onboarding, accept the
+disclaimer, the paywall appears; or open any section in Practice -
+locked counts, the rewarded button and "Open all with Pro" are
+visible there. Free questions can be answered without purchase.

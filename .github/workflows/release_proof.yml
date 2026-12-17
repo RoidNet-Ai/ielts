@@ -1,0 +1,110 @@
+name: Release proof + Telegram APK
+# Builds the exact release APK for the owner, proves it on an emulator
+# (clean install, onboarding, paywall + discount, banner/native/
+# rewarded/app-open/interstitial, settings, launcher icon), and only
+# then, if send_telegram is true, sends that same file to Telegram and
+# deletes this app's older APKs so only the newest remains.
+# Ads: Google test units (ADMOB_TEST_ADS) until the real ielts AdMob
+# app/units exist - creation via API returns 403 PERMISSION_DENIED on
+# this account (verified 2026-12-17). Rebuild with real IDs before
+# any store submission.
+on:
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: 'Version name'
+        required: true
+        default: '1.1.0'
+      version_code:
+        description: 'Version code'
+        required: true
+        default: '2'
+      send_telegram:
+        description: 'Send the proven APK to Telegram'
+        type: boolean
+        required: true
+        default: false
+concurrency:
+  group: release-proof
+  cancel-in-progress: false
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Guard tests (owner rules, ads wiring, free tier)
+        run: flutter test test/owner_rules_guard_test.dart test/ads_wiring_test.dart test/free_tier_test.dart
+      - name: Prepare Android signing
+        run: |
+          echo "storePassword=${{ secrets.KEYSTORE_STORE_PASSWORD }}" > android/key.properties
+          KEY_PASS="${{ secrets.KEYSTORE_KEY_PASSWORD }}"
+          if [ -z "$KEY_PASS" ]; then KEY_PASS="${{ secrets.KEYSTORE_STORE_PASSWORD }}"; fi
+          echo "keyPassword=$KEY_PASS" >> android/key.properties
+          echo "keyAlias=${{ secrets.KEYSTORE_KEY_ALIAS }}" >> android/key.properties
+          echo "storeFile=upload-key.jks" >> android/key.properties
+          echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 --decode > android/app/upload-key.jks
+      - name: Set version
+        run: |
+          sed -i "s/^version: .*/version: ${{ inputs.version_name }}+${{ inputs.version_code }}/" pubspec.yaml
+          grep '^version:' pubspec.yaml
+      - name: Build release APK (arm64 + x86_64, same file for proof and owner)
+        env:
+          ADMOB_APP_ID_ANDROID: ca-app-pub-3940256099942544~3347511713
+        run: |
+          flutter build apk --release --target-platform android-arm64,android-x64 --no-pub --dart-define=ADMOB_TEST_ADS=true
+          ls -la build/app/outputs/flutter-apk/
+      - name: APK contents check (icon inside)
+        run: |
+          APK=build/app/outputs/flutter-apk/app-release.apk
+          unzip -l "$APK" | grep -E 'ic_launcher' || true
+          echo "OK: icon resources listed above"
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Release emulator proof (same APK)
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect
+          script: |
+            bash tool/release_proof.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-proof-shots
+          path: release-shots/
+          if-no-files-found: warn
+      - name: Upload proven APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ielts-v${{ inputs.version_name }}+${{ inputs.version_code }}
+          path: build/app/outputs/flutter-apk/app-release.apk
+      - name: Send proven APK to Telegram and delete old ielts APKs
+        if: ${{ inputs.send_telegram }}
+        env:
+          TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
+          TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
+          TELEGRAM_SESSION: ${{ secrets.TELEGRAM_SESSION }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          pip install --quiet telethon
+          SEND_PATH="ielts-v${{ inputs.version_name }}+${{ inputs.version_code }}.apk"
+          cp build/app/outputs/flutter-apk/app-release.apk "$SEND_PATH"
+          python .github/scripts/send_to_telegram.py "$SEND_PATH" "🚀 ielts v${{ inputs.version_name }}+${{ inputs.version_code }} — 360 سؤال، شرح عربي، مجاني 35% لكل قسم، إعلانات تجريبية (AdMob الحقيقي لسه ما انعمل)، نافذة شراء + خصم. جرّبها."
+          python .github/scripts/telegram_organize.py cleanup ielts

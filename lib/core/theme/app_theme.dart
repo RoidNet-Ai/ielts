@@ -51,6 +51,26 @@ class AppTheme {
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       ),
       appBarTheme: const AppBarTheme(centerTitle: false),
+      // Large, bold, easy-to-read text (owner rule: simple step-by-step
+      // UX with big fonts, in English, Arabic and Turkish alike).
+      textTheme: const TextTheme(
+        headlineSmall: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
+        titleLarge: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+        titleMedium: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+        titleSmall: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+        bodyLarge: TextStyle(fontSize: 17, height: 1.45),
+        bodyMedium: TextStyle(fontSize: 16, height: 1.4),
+        labelLarge: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
+      ),
+      filledButtonTheme: FilledButtonThemeData(
+        style: FilledButton.styleFrom(
+          minimumSize: const Size.fromHeight(52),
+          textStyle:
+              const TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
+          shape:
+              RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+        ),
+      ),
       chipTheme: ChipThemeData(
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
       ),

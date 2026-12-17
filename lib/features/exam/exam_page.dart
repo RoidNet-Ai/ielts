@@ -2,7 +2,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/access/free_tier.dart';
+import '../../core/billing/billing.dart';
 import '../../core/config/app_config.dart';
+import '../../core/state/app_state.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
@@ -23,7 +26,12 @@ class ExamPage extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final cats = ref.watch(categoriesProvider).value ?? const <QuizCategory>[];
     final allAsync = ref.watch(allQuestionsProvider);
-    final all = allAsync.value ?? const <Question>[];
+    // Free plan: mock exams draw only from open questions.
+    final all = FreeTier.openAcross(
+      FreeTier.groupByCategory(allAsync.value ?? const <Question>[]),
+      progress: ref.watch(progressProvider),
+      pro: ref.watch(billingProvider).pro,
+    );
 
     return Scaffold(
       appBar: AppBar(title: Text(context.tr('examTitle'))),
@@ -71,8 +79,11 @@ class _CategoryExamTile extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final questions =
-        ref.watch(categoryQuestionsProvider(category.id)).value ?? const [];
+    final questions = FreeTier.openQuestions(
+      ref.watch(categoryQuestionsProvider(category.id)).value ?? const [],
+      progress: ref.watch(progressProvider),
+      pro: ref.watch(billingProvider).pro,
+    );
     if (questions.isEmpty) return const SizedBox.shrink();
     final n = questions.length < 20 ? questions.length : 20;
     return _ExamTile(

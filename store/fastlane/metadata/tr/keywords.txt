@@ -1,1 +1,1 @@
-ielts,ielts deneme,ielts kelime,ielts okuma,ielts dinleme,ielts yazma
+ielts,ielts pratik,ielts sınavı,ielts kelime,ielts okuma,ielts yazma,ielts konuşma,band puanı,ingilizce sınavı

@@ -293,6 +293,552 @@
    "explanation": "You hear the audio once, so use the time before each part to read the questions and predict the kind of answer needed.",
    "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
    "sample": false
+  },
+  {
+   "id": "li022",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'I would like to join the gym.' Man: 'We have two plans. Monthly is 40 dollars. Yearly is 300 dollars.' Woman: 'Yearly is cheaper in the end. I will take that.'\n\nHow much is the monthly plan?",
+   "choices": [
+    "30 dollars",
+    "40 dollars",
+    "300 dollars",
+    "400 dollars"
+   ],
+   "answer": 1,
+   "explanation": "Monthly is 40 dollars. Arabic: الخطة الشهرية 40 دولارًا.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li023",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'I would like to join the gym.' Man: 'We have two plans. Monthly is 40 dollars. Yearly is 300 dollars.' Woman: 'Yearly is cheaper in the end. I will take that.'\n\nWhich plan does the woman choose?",
+   "choices": [
+    "Monthly",
+    "Yearly",
+    "Neither",
+    "Both"
+   ],
+   "answer": 1,
+   "explanation": "She chooses yearly. Arabic: تختار الخطة السنوية.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li024",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'I would like to join the gym.' Man: 'We have two plans. Monthly is 40 dollars. Yearly is 300 dollars.' Woman: 'Yearly is cheaper in the end. I will take that.'\n\nWhy does she choose it?",
+   "choices": [
+    "It is cheaper in the end",
+    "It starts later",
+    "It has a pool",
+    "It is free"
+   ],
+   "answer": 0,
+   "explanation": "Yearly is cheaper in the end. Arabic: السنوية أرخص في النهاية.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li025",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'The train to the airport leaves at 6:15 from platform 3.' Woman: 'Is there a later one?' Man: 'Yes, at 6:45, but it stops at every station.'\n\nWhen does the first train leave?",
+   "choices": [
+    "6:15",
+    "6:45",
+    "7:15",
+    "5:45"
+   ],
+   "answer": 0,
+   "explanation": "The first train leaves at 6:15. Arabic: القطار الأول يغادر 6:15.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li026",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'The train to the airport leaves at 6:15 from platform 3.' Woman: 'Is there a later one?' Man: 'Yes, at 6:45, but it stops at every station.'\n\nFrom which platform?",
+   "choices": [
+    "Platform 1",
+    "Platform 2",
+    "Platform 3",
+    "Platform 4"
+   ],
+   "answer": 2,
+   "explanation": "Platform 3. Arabic: الرصيف 3.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li027",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'The train to the airport leaves at 6:15 from platform 3.' Woman: 'Is there a later one?' Man: 'Yes, at 6:45, but it stops at every station.'\n\nThe later train:",
+   "choices": [
+    "is faster",
+    "stops at every station",
+    "goes to another city",
+    "is cancelled"
+   ],
+   "answer": 1,
+   "explanation": "It stops at every station. Arabic: القطار اللاحق يقف في كل محطة.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li028",
+   "q": "TRANSCRIPT (original, read instead of audio): Student: 'Can I borrow this book for three weeks?' Librarian: 'Normally two weeks, but you can renew it online once.' Student: 'Great, I will do that.'\n\nHow long can the student borrow the book at first?",
+   "choices": [
+    "One week",
+    "Two weeks",
+    "Three weeks",
+    "Four weeks"
+   ],
+   "answer": 1,
+   "explanation": "Normally two weeks. Arabic: عادة أسبوعان.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li029",
+   "q": "TRANSCRIPT (original, read instead of audio): Student: 'Can I borrow this book for three weeks?' Librarian: 'Normally two weeks, but you can renew it online once.' Student: 'Great, I will do that.'\n\nHow can she keep it longer?",
+   "choices": [
+    "Pay money",
+    "Renew it online",
+    "Ask a friend",
+    "Return and borrow again"
+   ],
+   "answer": 1,
+   "explanation": "Renew online once. Arabic: التجديد عبر الإنترنت مرة واحدة.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li030",
+   "q": "TRANSCRIPT (original, read instead of audio): Student: 'Can I borrow this book for three weeks?' Librarian: 'Normally two weeks, but you can renew it online once.' Student: 'Great, I will do that.'\n\nHow many times can she renew it?",
+   "choices": [
+    "Once",
+    "Twice",
+    "Three times",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "Once. Arabic: مرة واحدة.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li031",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'I need a room for two nights, from Friday.' Hotel clerk: 'We have a double room for 90 dollars a night, breakfast included.' Woman: 'Perfect.'\n\nHow many nights does she need?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "Seven"
+   ],
+   "answer": 1,
+   "explanation": "Two nights. Arabic: ليلتان.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li032",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'I need a room for two nights, from Friday.' Hotel clerk: 'We have a double room for 90 dollars a night, breakfast included.' Woman: 'Perfect.'\n\nFrom which day?",
+   "choices": [
+    "Monday",
+    "Wednesday",
+    "Friday",
+    "Sunday"
+   ],
+   "answer": 2,
+   "explanation": "From Friday. Arabic: من يوم الجمعة.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li033",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'I need a room for two nights, from Friday.' Hotel clerk: 'We have a double room for 90 dollars a night, breakfast included.' Woman: 'Perfect.'\n\nBreakfast is:",
+   "choices": [
+    "extra",
+    "included",
+    "not served",
+    "only on Sunday"
+   ],
+   "answer": 1,
+   "explanation": "Breakfast is included. Arabic: الفطور مشمول.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li034",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'My phone screen is broken. How long will repair take?' Technician: 'About two hours. It costs 60 dollars.' Man: 'OK, I will wait in the cafe next door.'\n\nWhat is broken?",
+   "choices": [
+    "The battery",
+    "The screen",
+    "The camera",
+    "The speaker"
+   ],
+   "answer": 1,
+   "explanation": "The screen is broken. Arabic: الشاشة مكسورة.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li035",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'My phone screen is broken. How long will repair take?' Technician: 'About two hours. It costs 60 dollars.' Man: 'OK, I will wait in the cafe next door.'\n\nRepair takes about:",
+   "choices": [
+    "20 minutes",
+    "Two hours",
+    "Two days",
+    "A week"
+   ],
+   "answer": 1,
+   "explanation": "About two hours. Arabic: نحو ساعتين.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li036",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'My phone screen is broken. How long will repair take?' Technician: 'About two hours. It costs 60 dollars.' Man: 'OK, I will wait in the cafe next door.'\n\nWhere will the man wait?",
+   "choices": [
+    "At home",
+    "In the cafe next door",
+    "In the shop",
+    "At work"
+   ],
+   "answer": 1,
+   "explanation": "In the cafe next door. Arabic: في المقهى المجاور.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li037",
+   "q": "TRANSCRIPT (original, read instead of audio): Teacher: 'The exam is on Tuesday morning in Room 12. Bring a pencil and your student card.' Student: 'Can we use a dictionary?' Teacher: 'No, dictionaries are not allowed.'\n\nWhen is the exam?",
+   "choices": [
+    "Monday morning",
+    "Tuesday morning",
+    "Tuesday evening",
+    "Friday morning"
+   ],
+   "answer": 1,
+   "explanation": "Tuesday morning. Arabic: صباح الثلاثاء.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li038",
+   "q": "TRANSCRIPT (original, read instead of audio): Teacher: 'The exam is on Tuesday morning in Room 12. Bring a pencil and your student card.' Student: 'Can we use a dictionary?' Teacher: 'No, dictionaries are not allowed.'\n\nWhere is the exam?",
+   "choices": [
+    "Room 2",
+    "Room 12",
+    "Room 20",
+    "The library"
+   ],
+   "answer": 1,
+   "explanation": "Room 12. Arabic: الغرفة 12.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li039",
+   "q": "TRANSCRIPT (original, read instead of audio): Teacher: 'The exam is on Tuesday morning in Room 12. Bring a pencil and your student card.' Student: 'Can we use a dictionary?' Teacher: 'No, dictionaries are not allowed.'\n\nStudents must bring:",
+   "choices": [
+    "A dictionary",
+    "A pencil and student card",
+    "A computer",
+    "Food and drink"
+   ],
+   "answer": 1,
+   "explanation": "A pencil and student card. Arabic: قلم رصاص وبطاقة طالب.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li040",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'I would like to book a table for four people at 7 tonight.' Waiter: 'Inside or outside?' Woman: 'Outside, please, if the weather stays fine.'\n\nFor how many people?",
+   "choices": [
+    "Two",
+    "Three",
+    "Four",
+    "Six"
+   ],
+   "answer": 2,
+   "explanation": "Four people. Arabic: أربعة أشخاص.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li041",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'I would like to book a table for four people at 7 tonight.' Waiter: 'Inside or outside?' Woman: 'Outside, please, if the weather stays fine.'\n\nAt what time?",
+   "choices": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "At 7 tonight. Arabic: الساعة 7 مساءً.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li042",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'I would like to book a table for four people at 7 tonight.' Waiter: 'Inside or outside?' Woman: 'Outside, please, if the weather stays fine.'\n\nShe prefers to sit:",
+   "choices": [
+    "Inside",
+    "Outside",
+    "At the bar",
+    "Near the kitchen"
+   ],
+   "answer": 1,
+   "explanation": "Outside. Arabic: في الخارج.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li043",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'I lost my wallet on the bus yesterday.' Officer: 'What colour is it?' Man: 'Brown, with my driving licence inside.' Officer: 'A brown wallet was found this morning. Come to the office.'\n\nWhat did the man lose?",
+   "choices": [
+    "His phone",
+    "His wallet",
+    "His keys",
+    "His bag"
+   ],
+   "answer": 1,
+   "explanation": "He lost his wallet. Arabic: فقد محفظته.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li044",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'I lost my wallet on the bus yesterday.' Officer: 'What colour is it?' Man: 'Brown, with my driving licence inside.' Officer: 'A brown wallet was found this morning. Come to the office.'\n\nWhat colour is it?",
+   "choices": [
+    "Black",
+    "Brown",
+    "Blue",
+    "Red"
+   ],
+   "answer": 1,
+   "explanation": "Brown. Arabic: بنية اللون.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li045",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'I lost my wallet on the bus yesterday.' Officer: 'What colour is it?' Man: 'Brown, with my driving licence inside.' Officer: 'A brown wallet was found this morning. Come to the office.'\n\nWhere should he go?",
+   "choices": [
+    "The bus station cafe",
+    "The office",
+    "The police car",
+    "Home"
+   ],
+   "answer": 1,
+   "explanation": "Come to the office. Arabic: يذهب إلى المكتب.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li046",
+   "q": "TRANSCRIPT (original, read instead of audio): Student: 'I want to change my course from morning to evening.' Secretary: 'Evening classes are full this month. Next month there is a place.' Student: 'Then I will wait until next month.'\n\nWhat does the student want?",
+   "choices": [
+    "A new teacher",
+    "To change to evening classes",
+    "To leave the school",
+    "A morning class"
+   ],
+   "answer": 1,
+   "explanation": "Change from morning to evening. Arabic: التغيير إلى دروس مسائية.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li047",
+   "q": "TRANSCRIPT (original, read instead of audio): Student: 'I want to change my course from morning to evening.' Secretary: 'Evening classes are full this month. Next month there is a place.' Student: 'Then I will wait until next month.'\n\nEvening classes this month are:",
+   "choices": [
+    "Empty",
+    "Full",
+    "Cancelled",
+    "Free"
+   ],
+   "answer": 1,
+   "explanation": "They are full. Arabic: الدروس المسائية ممتلئة هذا الشهر.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li048",
+   "q": "TRANSCRIPT (original, read instead of audio): Student: 'I want to change my course from morning to evening.' Secretary: 'Evening classes are full this month. Next month there is a place.' Student: 'Then I will wait until next month.'\n\nThe student will:",
+   "choices": [
+    "Wait until next month",
+    "Leave",
+    "Pay more",
+    "Study online"
+   ],
+   "answer": 0,
+   "explanation": "Wait until next month. Arabic: سينتظر حتى الشهر المقبل.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li049",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'Does this bus go to the university?' Driver: 'No, you need number 24 from the next stop.' Woman: 'Thank you. How often does it come?' Driver: 'Every ten minutes.'\n\nWhich bus goes to the university?",
+   "choices": [
+    "Number 14",
+    "Number 24",
+    "Number 42",
+    "This bus"
+   ],
+   "answer": 1,
+   "explanation": "Number 24. Arabic: الحافلة رقم 24.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li050",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'Does this bus go to the university?' Driver: 'No, you need number 24 from the next stop.' Woman: 'Thank you. How often does it come?' Driver: 'Every ten minutes.'\n\nWhere does she catch it?",
+   "choices": [
+    "Here",
+    "The next stop",
+    "The university",
+    "The station"
+   ],
+   "answer": 1,
+   "explanation": "From the next stop. Arabic: من الموقف التالي.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li051",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'Does this bus go to the university?' Driver: 'No, you need number 24 from the next stop.' Woman: 'Thank you. How often does it come?' Driver: 'Every ten minutes.'\n\nIt comes every:",
+   "choices": [
+    "Five minutes",
+    "Ten minutes",
+    "Twenty minutes",
+    "Hour"
+   ],
+   "answer": 1,
+   "explanation": "Every ten minutes. Arabic: كل عشر دقائق.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li052",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'I would like to open a bank account.' Clerk: 'You need your passport and proof of address.' Man: 'I have my passport, but the address letter is at home.' Clerk: 'Bring it tomorrow and we will finish.'\n\nWhat does the man want?",
+   "choices": [
+    "A loan",
+    "A bank account",
+    "A credit card",
+    "To close an account"
+   ],
+   "answer": 1,
+   "explanation": "Open a bank account. Arabic: فتح حساب بنكي.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li053",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'I would like to open a bank account.' Clerk: 'You need your passport and proof of address.' Man: 'I have my passport, but the address letter is at home.' Clerk: 'Bring it tomorrow and we will finish.'\n\nWhat is he missing?",
+   "choices": [
+    "His passport",
+    "Proof of address",
+    "Money",
+    "A photo"
+   ],
+   "answer": 1,
+   "explanation": "Proof of address is at home. Arabic: إثبات العنوان في البيت.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li054",
+   "q": "TRANSCRIPT (original, read instead of audio): Man: 'I would like to open a bank account.' Clerk: 'You need your passport and proof of address.' Man: 'I have my passport, but the address letter is at home.' Clerk: 'Bring it tomorrow and we will finish.'\n\nWhen will they finish?",
+   "choices": [
+    "Today",
+    "Tomorrow",
+    "Next week",
+    "Never"
+   ],
+   "answer": 1,
+   "explanation": "Tomorrow. Arabic: غدًا.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li055",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'My flight lands at 9 in the evening. Can you meet me?' Brother: 'Of course. I will wait at the arrivals gate with a sign.' Woman: 'Great. I will have one red suitcase.'\n\nWhen does the flight land?",
+   "choices": [
+    "9 in the morning",
+    "9 in the evening",
+    "7 in the evening",
+    "Midnight"
+   ],
+   "answer": 1,
+   "explanation": "9 in the evening. Arabic: 9 مساءً.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li056",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'My flight lands at 9 in the evening. Can you meet me?' Brother: 'Of course. I will wait at the arrivals gate with a sign.' Woman: 'Great. I will have one red suitcase.'\n\nWhere will her brother wait?",
+   "choices": [
+    "The car park",
+    "The arrivals gate",
+    "The cafe",
+    "Outside the airport"
+   ],
+   "answer": 1,
+   "explanation": "At the arrivals gate. Arabic: عند بوابة الوصول.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li057",
+   "q": "TRANSCRIPT (original, read instead of audio): Woman: 'My flight lands at 9 in the evening. Can you meet me?' Brother: 'Of course. I will wait at the arrivals gate with a sign.' Woman: 'Great. I will have one red suitcase.'\n\nHer suitcase is:",
+   "choices": [
+    "Blue",
+    "Black",
+    "Red",
+    "Green"
+   ],
+   "answer": 2,
+   "explanation": "One red suitcase. Arabic: حقيبة حمراء واحدة.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li058",
+   "q": "TRANSCRIPT (original, read instead of audio): Teacher: 'For homework, read pages 20 to 25 and answer questions 1 to 5.' Student: 'Is it for tomorrow?' Teacher: 'No, for Thursday. Tomorrow we have a listening test.'\n\nWhich pages must students read?",
+   "choices": [
+    "10 to 15",
+    "20 to 25",
+    "25 to 30",
+    "1 to 5"
+   ],
+   "answer": 1,
+   "explanation": "Pages 20 to 25. Arabic: الصفحات 20 إلى 25.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li059",
+   "q": "TRANSCRIPT (original, read instead of audio): Teacher: 'For homework, read pages 20 to 25 and answer questions 1 to 5.' Student: 'Is it for tomorrow?' Teacher: 'No, for Thursday. Tomorrow we have a listening test.'\n\nHomework is for:",
+   "choices": [
+    "Tomorrow",
+    "Thursday",
+    "Friday",
+    "Monday"
+   ],
+   "answer": 1,
+   "explanation": "For Thursday. Arabic: ليوم الخميس.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "li060",
+   "q": "TRANSCRIPT (original, read instead of audio): Teacher: 'For homework, read pages 20 to 25 and answer questions 1 to 5.' Student: 'Is it for tomorrow?' Teacher: 'No, for Thursday. Tomorrow we have a listening test.'\n\nTomorrow there is:",
+   "choices": [
+    "A writing test",
+    "A listening test",
+    "No class",
+    "A trip"
+   ],
+   "answer": 1,
+   "explanation": "A listening test. Arabic: اختبار استماع.",
+   "source": "Original transcript, IELTS-style",
+   "sample": false
   }
  ]
 }
