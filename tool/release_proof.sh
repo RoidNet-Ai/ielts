@@ -127,8 +127,8 @@ sleep 35
 if tap_text "Question of the day"; then
   shot 13_quiz_daily
   adb shell input tap 540 900; sleep 2
-  tap_text "Check" || tap_xy 540 2250
-  tap_text "Finish" || tap_text "Next" || tap_xy 540 2250
+  tap_text "Check" || tap_xy 540 2227
+  tap_text "Finish" || tap_text "Next" || tap_xy 540 2227
   sleep 3; shot 14_results
   tap_text "Back to home" || tap_xy 540 1000
   wait_log "AdsInit: interstitial shown" 45 "interstitial shown" || true
