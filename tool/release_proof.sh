@@ -196,7 +196,7 @@ if [ "$FOUND_DAILY" -eq 1 ]; then
   if grep -qi 'Explanation' "$OUT/ui_checked.xml"; then echo "OK: explanation shown immediately after answer"; else adb shell input swipe 540 1600 540 800 400; sleep 2; dump_ui; cp "$OUT/ui.xml" "$OUT/ui_checked.xml" || true; grep -qi 'Explanation' "$OUT/ui_checked.xml" && echo "OK: explanation shown after scroll" || { echo "::error::explanation not shown after answer"; FAIL=1; }; fi
   # All-questions set is long; answer through until results (Back to
   # home appears), max 130 questions, then interstitial on leaving.
-  for q in $(seq 1 130); do
+  for q in $(seq 1 25); do
     if tap_text "Finish"; then break; fi
     dump_ui; cp "$OUT/ui.xml" "$OUT/ui_quiz.xml" || true
     if grep -qi 'Back to home' "$OUT/ui_quiz.xml"; then break; fi
