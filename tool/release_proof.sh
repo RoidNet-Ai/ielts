@@ -173,14 +173,17 @@ sleep 35
 # proved flaky in runs 50051861069..50063830715): expand Vocabulary and
 # start All questions. This is the same tap-opens-exercise path a user takes.
 FOUND_DAILY=0
-if tap_text "Practice" || tap_xy 324 2240; then
+for attempt in 1 2 3; do
+  tap_text "Practice" || tap_xy 324 2240
   sleep 3
   adb shell input swipe 540 700 540 1800 400; sleep 2
+  shot 12c_practice_entry
   if tap_text "Vocabulary"; then
     sleep 2
-    if tap_text "All questions"; then FOUND_DAILY=1; fi
+    if tap_text "All questions"; then FOUND_DAILY=1; break; fi
   fi
-fi
+  tap_text "Journey" || tap_xy 113 2240; sleep 2
+done
 if [ "$FOUND_DAILY" -eq 1 ]; then
   sleep 3
   shot 13_quiz_daily
