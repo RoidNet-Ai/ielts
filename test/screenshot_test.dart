@@ -19,6 +19,7 @@ import 'package:ielts/core/models/question.dart';
 import 'package:ielts/core/data/question_repository.dart';
 import 'package:ielts/core/state/app_state.dart';
 import 'package:ielts/core/theme/app_theme.dart';
+import 'package:ielts/l10n/app_localizations.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -70,7 +71,7 @@ Future<void> _pumpScreen(
         theme: _withArabic(AppTheme.build(_bright)),
         locale: Locale(_lang),
         supportedLocales: const [Locale('en'), Locale('ar')],
-        localizationsDelegates: GlobalMaterialLocalizations.delegates,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
         home: child,
       ),
     ),

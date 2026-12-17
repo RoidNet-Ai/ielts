@@ -335,6 +335,510 @@
    "explanation": "'Hardly... when' with inversion and past perfect. Arabic: hardly...when مع القلب والماضي التام",
    "source": "Original, IELTS grammar",
    "sample": false
+  },
+  {
+   "id": "gr025",
+   "q": "She has lived in this city _____ 2019.",
+   "choices": [
+    "for",
+    "since",
+    "from",
+    "until"
+   ],
+   "answer": 1,
+   "explanation": "Use since with a starting point in time. Arabic: نستخدم since مع نقطة بداية في الزمن.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr026",
+   "q": "If it rains tomorrow, we _____ at home.",
+   "choices": [
+    "stay",
+    "stayed",
+    "will stay",
+    "would stayed"
+   ],
+   "answer": 2,
+   "explanation": "First conditional: if + present, will + verb. Arabic: الشرط الأول: if + مضارع، ثم will + فعل.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr027",
+   "q": "The report _____ by the team last week.",
+   "choices": [
+    "wrote",
+    "was written",
+    "writes",
+    "is write"
+   ],
+   "answer": 1,
+   "explanation": "Passive past: was + past participle. Arabic: المبني للمجهول في الماضي: was + التصريف الثالث.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr028",
+   "q": "He is interested _____ learning new languages.",
+   "choices": [
+    "on",
+    "at",
+    "in",
+    "for"
+   ],
+   "answer": 2,
+   "explanation": "Interested in + noun or -ing. Arabic: نقول interested in ثم اسم أو فعل ing.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr029",
+   "q": "There are _____ students in the class today.",
+   "choices": [
+    "much",
+    "many",
+    "a little",
+    "less"
+   ],
+   "answer": 1,
+   "explanation": "Many is used with countable plural nouns. Arabic: many مع الأسماء المعدودة بصيغة الجمع.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr030",
+   "q": "I have _____ finished my homework.",
+   "choices": [
+    "yet",
+    "already",
+    "still",
+    "ever"
+   ],
+   "answer": 1,
+   "explanation": "Already is used in positive present perfect sentences. Arabic: already في جمل المضارع التام المثبتة.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr031",
+   "q": "The more you practise, _____ you become.",
+   "choices": [
+    "the better",
+    "more better",
+    "best",
+    "the best"
+   ],
+   "answer": 0,
+   "explanation": "The more..., the better... is a fixed pattern. Arabic: نمط ثابت: the more... the better...",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr032",
+   "q": "She asked me where I _____.",
+   "choices": [
+    "live",
+    "lived",
+    "lives",
+    "living"
+   ],
+   "answer": 1,
+   "explanation": "Reported speech moves the tense back. Arabic: في الكلام المنقول نرجع بالزمن خطوة.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr033",
+   "q": "You _____ smoke in the hospital. It is forbidden.",
+   "choices": [
+    "must not",
+    "do not have to",
+    "might not",
+    "would not"
+   ],
+   "answer": 0,
+   "explanation": "Must not means it is forbidden. Arabic: must not تعني ممنوع.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr034",
+   "q": "By 2030, the city _____ a new airport.",
+   "choices": [
+    "builds",
+    "will have built",
+    "built yesterday",
+    "is build"
+   ],
+   "answer": 1,
+   "explanation": "Future perfect: will have + past participle. Arabic: المستقبل التام: will have + التصريف الثالث.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr035",
+   "q": "Neither the teacher nor the students _____ in the room.",
+   "choices": [
+    "was",
+    "were",
+    "is",
+    "be"
+   ],
+   "answer": 1,
+   "explanation": "With neither...nor, the verb agrees with the nearer subject. Arabic: مع neither...nor يوافق الفعل الفاعل الأقرب.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr036",
+   "q": "He suggested _____ a break.",
+   "choices": [
+    "to take",
+    "take",
+    "taking",
+    "took"
+   ],
+   "answer": 2,
+   "explanation": "Suggest is followed by -ing. Arabic: بعد suggest يأتي فعل ing.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr037",
+   "q": "The book, _____ was written in 1990, is still popular.",
+   "choices": [
+    "who",
+    "which",
+    "where",
+    "when"
+   ],
+   "answer": 1,
+   "explanation": "Which refers to things. Arabic: which تعود على الأشياء.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr038",
+   "q": "I wish I _____ more time to study.",
+   "choices": [
+    "have",
+    "had",
+    "has",
+    "having"
+   ],
+   "answer": 1,
+   "explanation": "Wish + past simple for a present wish. Arabic: wish + ماضٍ بسيط لأمنية في الحاضر.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr039",
+   "q": "She speaks English _____ than her brother.",
+   "choices": [
+    "more fluent",
+    "fluently",
+    "more fluently",
+    "most fluent"
+   ],
+   "answer": 2,
+   "explanation": "Comparative adverb: more fluently than. Arabic: صيغة المقارنة للظرف: more fluently than.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr040",
+   "q": "The data _____ that prices are rising.",
+   "choices": [
+    "show",
+    "shows",
+    "showing",
+    "shown"
+   ],
+   "answer": 0,
+   "explanation": "Data is treated as plural in academic writing. Arabic: data تُعامل كجمع في الكتابة الأكاديمية.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr041",
+   "q": "He denied _____ the money.",
+   "choices": [
+    "take",
+    "to take",
+    "taking",
+    "took"
+   ],
+   "answer": 2,
+   "explanation": "Deny is followed by -ing. Arabic: بعد deny يأتي فعل ing.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr042",
+   "q": "_____ the bad weather, the match continued.",
+   "choices": [
+    "Because",
+    "Despite",
+    "Although",
+    "Unless"
+   ],
+   "answer": 1,
+   "explanation": "Despite + noun phrase. Arabic: despite يتبعها اسم أو عبارة اسمية.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr043",
+   "q": "She is used to _____ early.",
+   "choices": [
+    "get up",
+    "getting up",
+    "got up",
+    "gets up"
+   ],
+   "answer": 1,
+   "explanation": "Be used to + -ing means be accustomed to. Arabic: be used to + ing تعني معتاد على.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr044",
+   "q": "The students, as well as the teacher, _____ present.",
+   "choices": [
+    "was",
+    "were",
+    "is",
+    "be"
+   ],
+   "answer": 1,
+   "explanation": "The main subject here is plural in meaning with as well as in this exam pattern; were fits the plural group. Arabic: الفاعل هنا جمع في المعنى، فنستخدم were.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr045",
+   "q": "I look forward to _____ from you.",
+   "choices": [
+    "hear",
+    "hearing",
+    "heard",
+    "hears"
+   ],
+   "answer": 1,
+   "explanation": "Look forward to + -ing. Arabic: بعد look forward to يأتي فعل ing.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr046",
+   "q": "Hardly had he arrived _____ it started to rain.",
+   "choices": [
+    "than",
+    "when",
+    "then",
+    "that"
+   ],
+   "answer": 1,
+   "explanation": "Hardly...when is a fixed pattern. Arabic: نمط ثابت: hardly...when.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr047",
+   "q": "The harder she worked, _____ results she got.",
+   "choices": [
+    "the better",
+    "better",
+    "best",
+    "more good"
+   ],
+   "answer": 0,
+   "explanation": "The harder..., the better... pattern. Arabic: نمط: the harder... the better...",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr048",
+   "q": "He would rather _____ at home tonight.",
+   "choices": [
+    "stay",
+    "stays",
+    "staying",
+    "stayed"
+   ],
+   "answer": 0,
+   "explanation": "Would rather + base verb. Arabic: would rather + فعل أساسي.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr049",
+   "q": "It is important that every student _____ on time.",
+   "choices": [
+    "arrive",
+    "arrives",
+    "arrived",
+    "arriving"
+   ],
+   "answer": 0,
+   "explanation": "Subjunctive after it is important that: base verb. Arabic: بعد it is important that نستخدم الفعل الأساسي.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr050",
+   "q": "She had her car _____ yesterday.",
+   "choices": [
+    "repair",
+    "repaired",
+    "repairing",
+    "repairs"
+   ],
+   "answer": 1,
+   "explanation": "Have something done: have + object + past participle. Arabic: have + مفعول + تصريف ثالث تعني جعل شخصًا يفعل الشيء.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr051",
+   "q": "_____ you study, you will not pass.",
+   "choices": [
+    "If",
+    "Unless",
+    "Because",
+    "Although"
+   ],
+   "answer": 1,
+   "explanation": "Unless means if not. Arabic: unless تعني إذا لم.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr052",
+   "q": "The number of cars _____ increased.",
+   "choices": [
+    "have",
+    "has",
+    "are",
+    "were"
+   ],
+   "answer": 1,
+   "explanation": "The number of takes a singular verb. Arabic: the number of تأخذ فعلًا مفردًا.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr053",
+   "q": "A number of cars _____ parked outside.",
+   "choices": [
+    "is",
+    "was",
+    "are",
+    "be"
+   ],
+   "answer": 2,
+   "explanation": "A number of takes a plural verb. Arabic: a number of تأخذ فعلًا جمعًا.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr054",
+   "q": "He stopped _____ coffee because it kept him awake.",
+   "choices": [
+    "drink",
+    "to drink",
+    "drinking",
+    "drank"
+   ],
+   "answer": 2,
+   "explanation": "Stop + -ing means quit an activity. Arabic: stop + ing تعني التوقف عن نشاط.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr055",
+   "q": "She remembered _____ the door before leaving.",
+   "choices": [
+    "lock",
+    "locking",
+    "locked",
+    "locks"
+   ],
+   "answer": 1,
+   "explanation": "Remember + -ing looks back at a past action. Arabic: remember + ing تعني تذكّر فعل حدث في الماضي.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr056",
+   "q": "The film was so boring that I _____ asleep.",
+   "choices": [
+    "fall",
+    "fell",
+    "fallen",
+    "falls"
+   ],
+   "answer": 1,
+   "explanation": "Past simple fell after was. Arabic: الماضي البسيط fell.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr057",
+   "q": "No sooner had we left _____ the phone rang.",
+   "choices": [
+    "than",
+    "when",
+    "then",
+    "that"
+   ],
+   "answer": 0,
+   "explanation": "No sooner...than is a fixed pattern. Arabic: نمط ثابت: no sooner...than.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr058",
+   "q": "He is capable _____ solving the problem.",
+   "choices": [
+    "to",
+    "of",
+    "for",
+    "with"
+   ],
+   "answer": 1,
+   "explanation": "Capable of + -ing. Arabic: capable of + ing.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr059",
+   "q": "The teacher made the students _____ the exercise again.",
+   "choices": [
+    "do",
+    "to do",
+    "doing",
+    "did"
+   ],
+   "answer": 0,
+   "explanation": "Make someone + base verb. Arabic: make + شخص + فعل أساسي.",
+   "source": "Original, IELTS grammar",
+   "sample": false
+  },
+  {
+   "id": "gr060",
+   "q": "I would prefer tea _____ coffee.",
+   "choices": [
+    "than",
+    "to",
+    "from",
+    "over than"
+   ],
+   "answer": 1,
+   "explanation": "Prefer X to Y. Arabic: نقول prefer X to Y.",
+   "source": "Original, IELTS grammar",
+   "sample": false
   }
  ]
 }

@@ -6,7 +6,7 @@ import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/l10n/explanation_text.dart';
 import '../../core/theme/app_theme.dart';
-import '../paywall/paywall_page.dart';
+import '../../core/ads/fullscreen_ads.dart';
 import 'session.dart';
 
 class ResultsPage extends ConsumerWidget {
@@ -31,7 +31,6 @@ class ResultsPage extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          const FirstResultPaywallTrigger(),
           Card(
             child: Padding(
               padding: const EdgeInsets.all(20),
@@ -125,7 +124,12 @@ class ResultsPage extends ConsumerWidget {
           ],
           const SizedBox(height: 12),
           FilledButton(
-            onPressed: () => context.go('/home'),
+            onPressed: () {
+              // Natural break: leaving results may show an interstitial
+              // (capped, never in the first minute, never for Pro).
+              FullScreenAds.maybeShowInterstitial();
+              context.go('/home');
+            },
             child: Text(context.tr('resultsBackHome')),
           ),
         ],

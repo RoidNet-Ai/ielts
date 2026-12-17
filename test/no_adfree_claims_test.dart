@@ -1,10 +1,12 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ielts/core/l10n/strings.dart';
 
-/// No ad-free claims anywhere: the app shows ads and Pro must never be
-/// sold as removing them. Covers every locale string, README and store copy.
+/// The free app shows ads; only Pro removes them (owner rule). This
+/// guard forbids ad-free claims outside the Pro/paywall strings.
 final _claims = RegExp(
   r'remove ads|ad[- ]?free|ads[- ]free|without ads|no ads|hide (the )?(banner|ads)|'
   r'reklams[ıi]z|reklamlar[ıi] kald[ıi]r|reklam yok|'
@@ -18,8 +20,9 @@ final _claims = RegExp(
 
 void main() {
   test('no ad-free claims in any locale string', () {
-    for (final loc in Strings.table.entries) {
+    for (final loc in arbTable().entries) {
       for (final e in loc.value.entries) {
+        if (e.key.startsWith('paywall') || e.key == 'allOpenPro') continue;
         expect(_claims.hasMatch(e.value), isFalse,
             reason: '${loc.key}/${e.key} makes an ad-free claim');
       }
@@ -40,4 +43,17 @@ void main() {
           reason: '${f.path} makes an ad-free claim');
     }
   });
+}
+
+Map<String, Map<String, String>> arbTable() {
+  final out = <String, Map<String, String>>{};
+  for (final loc in ['en', 'ar', 'tr']) {
+    final raw = jsonDecode(File('lib/l10n/app_$loc.arb').readAsStringSync())
+        as Map<String, dynamic>;
+    out[loc] = {
+      for (final e in raw.entries)
+        if (!e.key.startsWith('@')) e.key: e.value as String,
+    };
+  }
+  return out;
 }

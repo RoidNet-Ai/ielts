@@ -3,7 +3,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'core/ads/banner_ad_bar.dart';
+import 'core/ads/fullscreen_ads.dart';
 import 'core/l10n/strings.dart';
+import 'l10n/app_localizations.dart';
 import 'core/state/app_state.dart';
 import 'core/theme/app_theme.dart';
 import 'features/about/disclaimer_page.dart';
@@ -81,13 +84,16 @@ final _router = GoRouter(
   ],
 );
 
-class CdlPrepApp extends ConsumerWidget {
-  const CdlPrepApp({super.key});
+class IeltsPrepApp extends ConsumerWidget {
+  const IeltsPrepApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
-    ref.watch(billingProvider); // starts billing; ads and limits follow it
+    final billing = ref.watch(billingProvider);
+    FullScreenAds.premium = billing.pro;
+    FullScreenAds.canShowAppOpen = () =>
+        progress.onboarded && progress.disclaimerAccepted;
     final mode = switch (progress.themeCode) {
       'light' => ThemeMode.light,
       'dark' => ThemeMode.dark,
@@ -104,7 +110,7 @@ class CdlPrepApp extends ConsumerWidget {
           ? null
           : Locale(progress.localeCode),
       supportedLocales: const [Locale('en'), Locale('ar'), Locale('tr')],
-      localizationsDelegates: GlobalMaterialLocalizations.delegates,
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
       builder: (context, child) => _FirstRunGate(child: child!),
     );
   }
@@ -170,7 +176,16 @@ class _ShellState extends State<_Shell> {
       },
       child: Scaffold(
         body: shell,
-        bottomNavigationBar: NavigationBar(
+        // Banner sits fully above the slim bottom bar and collapses
+        // to nothing while loading, on no-fill, or for Pro users.
+        bottomNavigationBar: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const BannerAdBar(),
+            NavigationBar(
+              height: 62,
+              labelBehavior:
+                  NavigationDestinationLabelBehavior.alwaysShow,
           selectedIndex: shell.currentIndex,
           onDestinationSelected: (i) =>
               shell.goBranch(i, initialLocation: i == shell.currentIndex),
@@ -195,6 +210,8 @@ class _ShellState extends State<_Shell> {
                 icon: const Icon(Icons.settings_outlined),
                 selectedIcon: const Icon(Icons.settings),
                 label: context.tr('tabSettings')),
+            ],
+            ),
           ],
         ),
       ),

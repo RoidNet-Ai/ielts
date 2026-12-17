@@ -1,12 +1,15 @@
-IELTS Prep: Deneme Testi 2027, Arapça ve Türkçe konuşanlar için hazırlanmış çevrimdışı bir IELTS pratik uygulamasıdır - her sorunun İngilizcesinin yanında Arapça ve Türkçe açıklaması bulunur.
+IELTS Prep: Practice Test 2027, Arapça ve Türkçe konuşanlar için çevrimdışı bir IELTS pratik uygulamasıdır. Her sorunun İngilizce açıklamasının yanında Arapça açıklaması da vardır.
 
-Kazandıklarınız:
-- 100 özgün IELTS tarzı soru: Kelime Bilgisi (36, her kelimenin Arapça anlamıyla), Okuma (24, üç özgün akademik metin), Dilbilgisi ve Kullanım (24) ve Dinleme (16, transkript tabanlı görevler - ses dosyası yok).
-- Her soru için Arapça ve Türkçe açıklama - diğer IELTS uygulamalarının bıraktığı boşluk.
-- Sınavcıların ödüllendirdiği kelimeleri öğrenmeniz için band seviyesine göre düzenlenmiş kelime listeleri.
-- Süreli deneme sınavları, yanlış soru kuyruğu, istatistikler ve günlük hedefler.
+Neler var:
+- 360 özgün IELTS tarzı soru: Kelime, Okuma, Dilbilgisi, Dinleme (transkript tabanlı, ses yok), Yazma ve Konuşma - her bölümde 60 soru.
+- Her soru için Arapça açıklama; cevabın neden doğru olduğunu anlarsınız.
+- Süreli deneme sınavları, yanlış soru listesi, yer imleri, günlük hedef, istatistik ve band hesaplayıcı.
 - Tamamen çevrimdışı çalışır. İlerlemeniz cihazınızdan çıkmaz.
 
-Sınırsız deneme sınavı ve ekstralar için isteğe bağlı Pro (haftalık, aylık, yıllık veya ömür boyu) ile ücretsiz kullanım.
+Ücretsiz plan: her bölümün %35'i açıktır (bölüm başına 60 sorudan 21'i). Bir bölümde 10 soru daha açmak için video izleyin. Pro her şeyi açar, tüm reklamları kaldırır; haftalık, aylık, yıllık veya tek seferlik ömür boyu olarak sunulur.
 
-Not: IELTS; British Council, IDP: IELTS Australia ve Cambridge English kuruluşlarının tescilli markasıdır ve bu kuruluşlar bu uygulamayı desteklemez ve bu uygulamayla bağlantılı değildir. Tüm sorular özgündür - resmi sınav içeriği değildir. Güncel sınav formatını ielts.org adresinden doğrulayın. Dinleme görevleri transkript tabanlı okuma pratiğidir; bu uygulamada ses yoktur. Türkçe arayüz ve açıklamalar henüz anadili Türkçe olan biri tarafından gözden geçirilmemiştir.
+Not: IELTS, British Council, IDP: IELTS Australia ve Cambridge English'in tescilli markasıdır; bu kuruluşlar uygulamayı onaylamaz ve uygulamayla bağlantılı değildir. Tüm sorular özgündür, resmi sınav içeriği değildir. Güncel sınav biçimini ielts.org adresinden doğrulayın. Dinleme görevleri transkript tabanlı okuma pratiğidir; uygulamada ses yoktur.
+
+
+Kullanım Koşulları (EULA): https://roidnet.com/links/app-terms.html
+Gizlilik Politikası: https://roidnet.com/links/app-privacy.html

@@ -8,8 +8,8 @@ import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 
-/// Four short steps: welcome and language, license class, test date, daily
-/// goal with a plan preview. The paywall follows right after the disclaimer.
+/// Four short steps: welcome and language, target band, test date,
+/// daily goal with a plan preview. The paywall follows the disclaimer.
 class OnboardingPage extends ConsumerStatefulWidget {
   const OnboardingPage({super.key});
 
@@ -19,17 +19,11 @@ class OnboardingPage extends ConsumerStatefulWidget {
 
 class _OnboardingPageState extends ConsumerState<OnboardingPage> {
   int _step = 0;
-  String _klass = 'English';
+  String _klass = '7.0';
   final Set<String> _endorsements = {};
   String _window = 'month';
   int _goal = AppConfig.defaultDailyGoal;
 
-  static const _options = <String, String>{
-    'english': 'English',
-    'math': 'Math',
-    'reading': 'Reading',
-    'science': 'Science',
-  };
 
   static const _steps = 4;
 
@@ -101,7 +95,7 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         const SizedBox(height: 8),
-        Icon(Icons.local_shipping, size: 56, color: theme.colorScheme.primary),
+        Icon(Icons.school, size: 64, color: theme.colorScheme.primary),
         const SizedBox(height: 16),
         Text(context.tr('welcomeTitle'), style: theme.textTheme.headlineSmall),
         const SizedBox(height: 8),
@@ -149,51 +143,34 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(context.tr('onboardingTitle'), style: theme.textTheme.headlineSmall),
+        Text(context.tr('targetBandTitle'),
+            style: theme.textTheme.headlineSmall),
         const SizedBox(height: 8),
-        Text(context.tr('onboardingSubtitle'),
-            style: theme.textTheme.bodyMedium),
+        Text(context.tr('targetBandSub'), style: theme.textTheme.bodyMedium),
         const SizedBox(height: 20),
-        Text(context.tr('onboardingClass'), style: theme.textTheme.titleMedium),
-        const SizedBox(height: 8),
         RadioGroup<String>(
           groupValue: _klass,
-          onChanged: (v) => setState(() => _klass = v ?? 'A'),
+          onChanged: (v) => setState(() => _klass = v ?? '7.0'),
           child: Column(
             children: [
-              for (final (code, title, desc) in [
-                ('A', context.tr('classA'), context.tr('classADesc')),
-                ('B', context.tr('classB'), context.tr('classBDesc')),
-                ('C', context.tr('classC'), context.tr('classCDesc')),
-              ])
+              for (final band in ['6.0', '6.5', '7.0', '7.5+'])
                 Card(
                   child: RadioListTile<String>(
-                    value: code,
-                    title: Text(title),
-                    subtitle: Text(desc),
+                    value: band,
+                    title: Text('Band $band',
+                        style: theme.textTheme.titleMedium),
                   ),
                 ),
             ],
           ),
         ),
-        const SizedBox(height: 20),
-        Text(context.tr('onboardingEndorsements'),
-            style: theme.textTheme.titleMedium),
-        const SizedBox(height: 8),
-        Wrap(
-          spacing: 8,
-          runSpacing: 8,
-          children: [
-            for (final e in _options.entries.where((e) =>
-                (ref.watch(categoriesProvider).value ?? const <QuizCategory>[])
-                    .any((c) => c.id == e.key)))
-              FilterChip(
-                label: Text(context.cat(e.key, e.value)),
-                selected: _endorsements.contains(e.key),
-                onSelected: (sel) => setState(() =>
-                    sel ? _endorsements.add(e.key) : _endorsements.remove(e.key)),
-              ),
-          ],
+        const SizedBox(height: 16),
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Text(context.tr('freePlanNote'),
+                style: theme.textTheme.bodyMedium),
+          ),
         ),
       ],
     );

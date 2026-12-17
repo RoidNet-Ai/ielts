@@ -391,6 +391,454 @@
    "explanation": "With about 20 minutes per passage, skim for structure and scan for keywords. Reading every word leaves too little time for the later passages.",
    "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
    "sample": false
+  },
+  {
+   "id": "rd029",
+   "q": "PASSAGE (original): Many cities now paint roofs white or cover them with plants. A white roof reflects sunlight instead of absorbing it, so rooms below stay cooler and air conditioners work less. Green roofs go further: soil and leaves slow rainwater, give insects a home, and clean the air a little. Both cost more than a normal roof at first, but owners often save the extra money through lower energy bills within a few years.\n\nWhat is the main idea of the passage?",
+   "choices": [
+    "White and green roofs can cool buildings and save money",
+    "Air conditioners should be banned in cities",
+    "Plants grow better on roofs than in gardens",
+    "Normal roofs are always the cheapest choice"
+   ],
+   "answer": 0,
+   "explanation": "The passage explains benefits and savings of both roof types. Arabic: الفكرة الرئيسية: الأسطح البيضاء والخضراء تبرد المباني وتوفر المال.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd030",
+   "q": "PASSAGE (original): Many cities now paint roofs white or cover them with plants. A white roof reflects sunlight instead of absorbing it, so rooms below stay cooler and air conditioners work less. Green roofs go further: soil and leaves slow rainwater, give insects a home, and clean the air a little. Both cost more than a normal roof at first, but owners often save the extra money through lower energy bills within a few years.\n\nWhy does a white roof keep rooms cooler?",
+   "choices": [
+    "It absorbs more sunlight",
+    "It reflects sunlight",
+    "It stops all rain",
+    "It makes walls thicker"
+   ],
+   "answer": 1,
+   "explanation": "White surfaces reflect sunlight. Arabic: السطح الأبيض يعكس ضوء الشمس.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd031",
+   "q": "PASSAGE (original): Many cities now paint roofs white or cover them with plants. A white roof reflects sunlight instead of absorbing it, so rooms below stay cooler and air conditioners work less. Green roofs go further: soil and leaves slow rainwater, give insects a home, and clean the air a little. Both cost more than a normal roof at first, but owners often save the extra money through lower energy bills within a few years.\n\nWhich benefit belongs only to green roofs in the passage?",
+   "choices": [
+    "Lower energy bills",
+    "Cooler rooms",
+    "A home for insects",
+    "Higher first cost"
+   ],
+   "answer": 2,
+   "explanation": "Only green roofs are said to house insects. Arabic: الأسطح الخضراء فقط ذُكر أنها مأوى للحشرات.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd032",
+   "q": "PASSAGE (original): Many cities now paint roofs white or cover them with plants. A white roof reflects sunlight instead of absorbing it, so rooms below stay cooler and air conditioners work less. Green roofs go further: soil and leaves slow rainwater, give insects a home, and clean the air a little. Both cost more than a normal roof at first, but owners often save the extra money through lower energy bills within a few years.\n\nAccording to the passage, the extra cost is often recovered through:",
+   "choices": [
+    "selling plants",
+    "lower energy bills",
+    "higher rent",
+    "government gifts"
+   ],
+   "answer": 1,
+   "explanation": "Owners save through lower energy bills. Arabic: يُسترد المال من انخفاض فواتير الطاقة.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd033",
+   "q": "PASSAGE (original): Sleep helps memory. In one study, students who slept after learning new words remembered more of them the next day than students who stayed awake. Scientists think the brain replays new information during deep sleep and stores it more strongly. Short naps can help too, but they do not replace a full night of sleep, especially before an exam.\n\nWhat did the study find?",
+   "choices": [
+    "Staying awake improves memory",
+    "Sleep after learning improves memory",
+    "Naps are better than night sleep",
+    "Words are hardest to learn at night"
+   ],
+   "answer": 1,
+   "explanation": "Sleeping students remembered more words. Arabic: النوم بعد التعلم يحسن الذاكرة.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd034",
+   "q": "PASSAGE (original): Sleep helps memory. In one study, students who slept after learning new words remembered more of them the next day than students who stayed awake. Scientists think the brain replays new information during deep sleep and stores it more strongly. Short naps can help too, but they do not replace a full night of sleep, especially before an exam.\n\nDuring deep sleep, the brain:",
+   "choices": [
+    "forgets new information",
+    "replays and stores new information",
+    "stops working completely",
+    "learns new languages"
+   ],
+   "answer": 1,
+   "explanation": "The brain replays and stores information. Arabic: الدماغ يعيد المعلومات ويخزنها أثناء النوم العميق.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd035",
+   "q": "PASSAGE (original): Sleep helps memory. In one study, students who slept after learning new words remembered more of them the next day than students who stayed awake. Scientists think the brain replays new information during deep sleep and stores it more strongly. Short naps can help too, but they do not replace a full night of sleep, especially before an exam.\n\nShort naps, according to the passage:",
+   "choices": [
+    "can help but do not replace full sleep",
+    "are useless",
+    "replace night sleep fully",
+    "harm memory"
+   ],
+   "answer": 0,
+   "explanation": "Naps help but are not a replacement. Arabic: القيلولة تساعد لكنها لا تعوض نوم الليل.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd036",
+   "q": "PASSAGE (original): Sleep helps memory. In one study, students who slept after learning new words remembered more of them the next day than students who stayed awake. Scientists think the brain replays new information during deep sleep and stores it more strongly. Short naps can help too, but they do not replace a full night of sleep, especially before an exam.\n\nThe passage is mainly about:",
+   "choices": [
+    "exam timetables",
+    "sleep and memory",
+    "how to learn languages",
+    "brain diseases"
+   ],
+   "answer": 1,
+   "explanation": "The topic is sleep and memory. Arabic: الموضوع: النوم والذاكرة.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd037",
+   "q": "PASSAGE (original): Bicycles are becoming common in large cities again. They are cheap, quiet, and do not pollute the air. However, riders need safe roads. Cities that build protected cycle lanes see more people cycling, including children and older adults. Without safe lanes, many people say they would like to cycle but feel afraid of traffic.\n\nWhy are bicycles popular again?",
+   "choices": [
+    "They are fast on highways",
+    "They are cheap, quiet and clean",
+    "They need no roads",
+    "They carry heavy goods"
+   ],
+   "answer": 1,
+   "explanation": "Cheap, quiet and non-polluting. Arabic: الدراجات رخيصة وهادئة ولا تلوث.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd038",
+   "q": "PASSAGE (original): Bicycles are becoming common in large cities again. They are cheap, quiet, and do not pollute the air. However, riders need safe roads. Cities that build protected cycle lanes see more people cycling, including children and older adults. Without safe lanes, many people say they would like to cycle but feel afraid of traffic.\n\nWhat do riders need most, according to the passage?",
+   "choices": [
+    "Expensive bicycles",
+    "Safe roads",
+    "Long holidays",
+    "Electric motors"
+   ],
+   "answer": 1,
+   "explanation": "Riders need safe roads. Arabic: الراكبون يحتاجون طرقًا آمنة.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd039",
+   "q": "PASSAGE (original): Bicycles are becoming common in large cities again. They are cheap, quiet, and do not pollute the air. However, riders need safe roads. Cities that build protected cycle lanes see more people cycling, including children and older adults. Without safe lanes, many people say they would like to cycle but feel afraid of traffic.\n\nProtected cycle lanes lead to:",
+   "choices": [
+    "fewer cyclists",
+    "more people cycling",
+    "more traffic jams only",
+    "closed shops"
+   ],
+   "answer": 1,
+   "explanation": "More people cycle when lanes are protected. Arabic: المسارات المحمية تزيد عدد راكبي الدراجات.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd040",
+   "q": "PASSAGE (original): Bicycles are becoming common in large cities again. They are cheap, quiet, and do not pollute the air. However, riders need safe roads. Cities that build protected cycle lanes see more people cycling, including children and older adults. Without safe lanes, many people say they would like to cycle but feel afraid of traffic.\n\nMany people do not cycle because:",
+   "choices": [
+    "they dislike exercise",
+    "they fear traffic",
+    "bicycles are illegal",
+    "roads are too wide"
+   ],
+   "answer": 1,
+   "explanation": "Fear of traffic stops them. Arabic: الخوف من حركة المرور يمنعهم.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd041",
+   "q": "PASSAGE (original): Farmers in dry regions are learning to save water. Drip irrigation sends water slowly to the roots of plants, drop by drop, instead of flooding whole fields. This can cut water use by half while crops grow just as well. The pipes cost money at first, so some governments help small farmers buy them.\n\nHow does drip irrigation work?",
+   "choices": [
+    "It floods fields quickly",
+    "It sends water slowly to roots",
+    "It uses rain only",
+    "It sprays water into the air"
+   ],
+   "answer": 1,
+   "explanation": "Water goes drop by drop to roots. Arabic: الماء يصل قطرة قطرة إلى الجذور.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd042",
+   "q": "PASSAGE (original): Farmers in dry regions are learning to save water. Drip irrigation sends water slowly to the roots of plants, drop by drop, instead of flooding whole fields. This can cut water use by half while crops grow just as well. The pipes cost money at first, so some governments help small farmers buy them.\n\nDrip irrigation can:",
+   "choices": [
+    "double water use",
+    "cut water use by half",
+    "stop crops growing",
+    "replace sunlight"
+   ],
+   "answer": 1,
+   "explanation": "It can halve water use. Arabic: يمكن أن يخفض استخدام الماء إلى النصف.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd043",
+   "q": "PASSAGE (original): Farmers in dry regions are learning to save water. Drip irrigation sends water slowly to the roots of plants, drop by drop, instead of flooding whole fields. This can cut water use by half while crops grow just as well. The pipes cost money at first, so some governments help small farmers buy them.\n\nWhy do governments help some farmers?",
+   "choices": [
+    "Pipes cost money at first",
+    "Farmers dislike water",
+    "Crops need no water",
+    "Fields are too small"
+   ],
+   "answer": 0,
+   "explanation": "The system costs money at first. Arabic: الأنابيب تكلف مالًا في البداية.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd044",
+   "q": "PASSAGE (original): Farmers in dry regions are learning to save water. Drip irrigation sends water slowly to the roots of plants, drop by drop, instead of flooding whole fields. This can cut water use by half while crops grow just as well. The pipes cost money at first, so some governments help small farmers buy them.\n\nThe best title is:",
+   "choices": [
+    "Farming without water",
+    "Saving water on farms",
+    "The history of pipes",
+    "Dry regions of the world"
+   ],
+   "answer": 1,
+   "explanation": "The passage is about saving water in farming. Arabic: العنوان: توفير الماء في المزارع.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd045",
+   "q": "PASSAGE (original): Public libraries are changing. People still borrow books, but many now come for free internet, study space, language classes, and help with job applications. In some towns the library is the only warm, free indoor place where anyone can sit all day. Librarians say their job is now as much about people as about books.\n\nWhat do people use libraries for now, besides books?",
+   "choices": [
+    "Only sleeping",
+    "Internet, study space and classes",
+    "Selling goods",
+    "Watching films only"
+   ],
+   "answer": 1,
+   "explanation": "Internet, study space, classes and job help. Arabic: الإنترنت ومكان الدراسة والدروس.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd046",
+   "q": "PASSAGE (original): Public libraries are changing. People still borrow books, but many now come for free internet, study space, language classes, and help with job applications. In some towns the library is the only warm, free indoor place where anyone can sit all day. Librarians say their job is now as much about people as about books.\n\nIn some towns, the library is:",
+   "choices": [
+    "the only free warm indoor place",
+    "closed all winter",
+    "only for children",
+    "a private club"
+   ],
+   "answer": 0,
+   "explanation": "It is the only warm free indoor place. Arabic: المكتبة المكان الداخلي المجاني الدافئ الوحيد.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd047",
+   "q": "PASSAGE (original): Public libraries are changing. People still borrow books, but many now come for free internet, study space, language classes, and help with job applications. In some towns the library is the only warm, free indoor place where anyone can sit all day. Librarians say their job is now as much about people as about books.\n\nLibrarians now work:",
+   "choices": [
+    "only with books",
+    "as much with people as with books",
+    "only online",
+    "without visitors"
+   ],
+   "answer": 1,
+   "explanation": "Their job is about people too. Arabic: عمل أمين المكتبة صار عن الناس أيضًا.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd048",
+   "q": "PASSAGE (original): Public libraries are changing. People still borrow books, but many now come for free internet, study space, language classes, and help with job applications. In some towns the library is the only warm, free indoor place where anyone can sit all day. Librarians say their job is now as much about people as about books.\n\nThe main idea is:",
+   "choices": [
+    "libraries are closing",
+    "libraries are changing their role",
+    "books are disappearing",
+    "internet is free everywhere"
+   ],
+   "answer": 1,
+   "explanation": "Libraries are changing. Arabic: المكتبات تتغير أدوارها.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd049",
+   "q": "PASSAGE (original): Honey bees help farmers by carrying pollen between flowers. Without bees, many fruit and vegetable crops would produce much less food. In recent years bee numbers have fallen in some regions, mainly because of disease, farm chemicals, and loss of wild flowers. Planting flower strips beside fields is one simple way to help them.\n\nHow do bees help farmers?",
+   "choices": [
+    "They eat insects",
+    "They carry pollen between flowers",
+    "They make rain",
+    "They protect soil"
+   ],
+   "answer": 1,
+   "explanation": "Bees carry pollen. Arabic: النحل ينقل حبوب اللقاح.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd050",
+   "q": "PASSAGE (original): Honey bees help farmers by carrying pollen between flowers. Without bees, many fruit and vegetable crops would produce much less food. In recent years bee numbers have fallen in some regions, mainly because of disease, farm chemicals, and loss of wild flowers. Planting flower strips beside fields is one simple way to help them.\n\nWithout bees, many crops would:",
+   "choices": [
+    "grow faster",
+    "produce much less food",
+    "need no water",
+    "change colour"
+   ],
+   "answer": 1,
+   "explanation": "Crops would produce less. Arabic: المحاصيل ستنتج طعامًا أقل.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd051",
+   "q": "PASSAGE (original): Honey bees help farmers by carrying pollen between flowers. Without bees, many fruit and vegetable crops would produce much less food. In recent years bee numbers have fallen in some regions, mainly because of disease, farm chemicals, and loss of wild flowers. Planting flower strips beside fields is one simple way to help them.\n\nBee numbers have fallen mainly because of:",
+   "choices": [
+    "too many flowers",
+    "disease, chemicals and flower loss",
+    "cold winters only",
+    "more farmers"
+   ],
+   "answer": 1,
+   "explanation": "Disease, chemicals and loss of wild flowers. Arabic: المرض والمواد الكيميائية وفقدان الزهور البرية.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd052",
+   "q": "PASSAGE (original): Honey bees help farmers by carrying pollen between flowers. Without bees, many fruit and vegetable crops would produce much less food. In recent years bee numbers have fallen in some regions, mainly because of disease, farm chemicals, and loss of wild flowers. Planting flower strips beside fields is one simple way to help them.\n\nOne simple way to help bees is:",
+   "choices": [
+    "planting flower strips",
+    "using more chemicals",
+    "removing all flowers",
+    "keeping bees indoors"
+   ],
+   "answer": 0,
+   "explanation": "Plant flower strips beside fields. Arabic: زراعة شرائط زهور بجانب الحقول.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd053",
+   "q": "PASSAGE (original): Online courses let students learn from home at any hour. Recorded lessons can be paused and replayed, which helps learners who need more time. But some students miss asking questions face to face and lose motivation without classmates. Experts say the best results often come from mixing online lessons with regular meetings with a teacher.\n\nOne advantage of recorded lessons is:",
+   "choices": [
+    "they cannot be paused",
+    "they can be replayed",
+    "they need a classroom",
+    "they are always short"
+   ],
+   "answer": 1,
+   "explanation": "Lessons can be paused and replayed. Arabic: يمكن إيقاف الدروس وإعادتها.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd054",
+   "q": "PASSAGE (original): Online courses let students learn from home at any hour. Recorded lessons can be paused and replayed, which helps learners who need more time. But some students miss asking questions face to face and lose motivation without classmates. Experts say the best results often come from mixing online lessons with regular meetings with a teacher.\n\nSome online students lose motivation because:",
+   "choices": [
+    "lessons are too easy",
+    "they miss classmates and face-to-face questions",
+    "teachers talk too much",
+    "courses are free"
+   ],
+   "answer": 1,
+   "explanation": "They miss people and direct questions. Arabic: يفتقدون الزملاء والأسئلة المباشرة.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd055",
+   "q": "PASSAGE (original): Online courses let students learn from home at any hour. Recorded lessons can be paused and replayed, which helps learners who need more time. But some students miss asking questions face to face and lose motivation without classmates. Experts say the best results often come from mixing online lessons with regular meetings with a teacher.\n\nExperts recommend:",
+   "choices": [
+    "online lessons only",
+    "classrooms only",
+    "mixing online lessons with teacher meetings",
+    "no homework"
+   ],
+   "answer": 2,
+   "explanation": "A mix works best. Arabic: المزج بين الدروس عبر الإنترنت ولقاء المعلم أفضل.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd056",
+   "q": "PASSAGE (original): Online courses let students learn from home at any hour. Recorded lessons can be paused and replayed, which helps learners who need more time. But some students miss asking questions face to face and lose motivation without classmates. Experts say the best results often come from mixing online lessons with regular meetings with a teacher.\n\nThe passage mainly discusses:",
+   "choices": [
+    "the price of courses",
+    "advantages and limits of online learning",
+    "how to record lessons",
+    "school buildings"
+   ],
+   "answer": 1,
+   "explanation": "Pros and cons of online learning. Arabic: مزايا التعلم عبر الإنترنت وحدوده.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd057",
+   "q": "PASSAGE (original): Plastic bags are light and cheap, but they can last for hundreds of years in nature. Many countries now charge money for each bag in shops. After such charges began, bag use often fell by more than half within a year. Shoppers quickly learned to bring their own reusable bags.\n\nWhy are plastic bags a problem?",
+   "choices": [
+    "They are heavy",
+    "They last for hundreds of years in nature",
+    "They are expensive",
+    "They break easily"
+   ],
+   "answer": 1,
+   "explanation": "They last for centuries. Arabic: الأكياس البلاستيكية تبقى مئات السنين.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd058",
+   "q": "PASSAGE (original): Plastic bags are light and cheap, but they can last for hundreds of years in nature. Many countries now charge money for each bag in shops. After such charges began, bag use often fell by more than half within a year. Shoppers quickly learned to bring their own reusable bags.\n\nMany countries now:",
+   "choices": [
+    "give free bags",
+    "charge money for each bag",
+    "ban all shops",
+    "make bags heavier"
+   ],
+   "answer": 1,
+   "explanation": "Shops charge for bags. Arabic: المتاجر تفرض مبلغًا على كل كيس.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd059",
+   "q": "PASSAGE (original): Plastic bags are light and cheap, but they can last for hundreds of years in nature. Many countries now charge money for each bag in shops. After such charges began, bag use often fell by more than half within a year. Shoppers quickly learned to bring their own reusable bags.\n\nAfter charges began, bag use:",
+   "choices": [
+    "rose quickly",
+    "fell by more than half",
+    "stayed the same",
+    "ended in one day"
+   ],
+   "answer": 1,
+   "explanation": "Use fell by over half. Arabic: انخفض الاستخدام أكثر من النصف.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "rd060",
+   "q": "PASSAGE (original): Plastic bags are light and cheap, but they can last for hundreds of years in nature. Many countries now charge money for each bag in shops. After such charges began, bag use often fell by more than half within a year. Shoppers quickly learned to bring their own reusable bags.\n\nShoppers learned to:",
+   "choices": [
+    "buy more bags",
+    "bring reusable bags",
+    "shop less often",
+    "use paper only"
+   ],
+   "answer": 1,
+   "explanation": "They bring reusable bags. Arabic: المتسوقون يحضرون أكياسًا قابلة لإعادة الاستخدام.",
+   "source": "Original passage, IELTS-style",
+   "sample": false
   }
  ]
 }

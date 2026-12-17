@@ -307,6 +307,538 @@
    "explanation": "The official guide says results use a 9-band scale from 1 (lowest) to 9 (highest), and all IELTS formats share it.",
    "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
    "sample": false
+  },
+  {
+   "id": "sp023",
+   "q": "In Speaking Part 2, you speak for:",
+   "choices": [
+    "1 to 2 minutes",
+    "10 seconds",
+    "5 minutes",
+    "30 minutes"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: 1 to 2 minutes. Arabic: السبب: في الجزء الثاني تتحدث من دقيقة إلى دقيقتين.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp024",
+   "q": "Before Part 2, you get:",
+   "choices": [
+    "10 minutes to write an essay",
+    "1 minute to prepare and make notes",
+    "no time at all",
+    "a dictionary"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: 1 minute to prepare and make notes. Arabic: السبب: دقيقة واحدة للتحضير والملاحظات.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp025",
+   "q": "Speaking Part 3 questions are:",
+   "choices": [
+    "only about your family",
+    "yes/no only",
+    "more abstract and about society in general",
+    "about spelling"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: more abstract and about society in general. Arabic: السبب: أسئلة الجزء الثالث أعم وأكثر تجريدًا.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp026",
+   "q": "If you do not understand a question, you should:",
+   "choices": [
+    "stay silent",
+    "answer a different question",
+    "leave the room",
+    "ask the examiner to repeat or explain it"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: ask the examiner to repeat or explain it. Arabic: السبب: اطلب من الممتحن إعادة السؤال أو شرحه.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp027",
+   "q": "Fluency means:",
+   "choices": [
+    "speaking smoothly without long pauses",
+    "speaking very fast",
+    "using only difficult words",
+    "never making mistakes"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: speaking smoothly without long pauses. Arabic: السبب: الطلاقة هي الكلام بسلاسة دون توقفات طويلة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp028",
+   "q": "Which answer develops the idea best? Q: 'Do you like your city?'",
+   "choices": [
+    "Yes.",
+    "Yes, it is lively and has good transport, although traffic can be slow at peak times.",
+    "City good.",
+    "I live in a city with buildings and roads and people."
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: Yes, it is lively and has good transport, although traffic can be slow at peak times.. Arabic: السبب: جواب مباشر مع سبب وتفصيل.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp029",
+   "q": "Using idioms in Speaking:",
+   "choices": [
+    "must be in every sentence",
+    "always lowers your score",
+    "can help if used naturally and correctly",
+    "replaces grammar"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: can help if used naturally and correctly. Arabic: السبب: التعابير الاصطلاحية تساعد إذا استُخدمت طبيعيًا وبصحة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp030",
+   "q": "Pronunciation is judged on:",
+   "choices": [
+    "having a British accent only",
+    "speaking loudly",
+    "speed only",
+    "how clearly the examiner can understand you"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: how clearly the examiner can understand you. Arabic: السبب: النطق يُقيّم بوضوح فهم الممتحن لك.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp031",
+   "q": "If you make a grammar mistake while speaking:",
+   "choices": [
+    "correct yourself briefly and continue",
+    "stop and start again from the beginning",
+    "apologise for a minute",
+    "stay silent"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: correct yourself briefly and continue. Arabic: السبب: صحح بسرعة وتابع.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp032",
+   "q": "Part 1 topics are usually about:",
+   "choices": [
+    "world politics",
+    "your life, home, work or studies and interests",
+    "advanced science",
+    "history dates"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: your life, home, work or studies and interests. Arabic: السبب: الجزء الأول عن حياتك واهتماماتك.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp033",
+   "q": "A good Part 2 answer follows:",
+   "choices": [
+    "a memorised story about another topic",
+    "only the first point",
+    "the points on the cue card in order",
+    "no structure at all"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: the points on the cue card in order. Arabic: السبب: اتبع نقاط بطاقة الموضوع بالترتيب.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp034",
+   "q": "Which phrase buys thinking time naturally?",
+   "choices": [
+    "Errr... ummm... (long silence)",
+    "I don't know, next question.",
+    "What?",
+    "That's an interesting question; let me think."
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: That's an interesting question; let me think.. Arabic: السبب: عبارة طبيعية لكسب وقت للتفكير.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp035",
+   "q": "Giving examples in Part 3:",
+   "choices": [
+    "makes your answer stronger and clearer",
+    "is forbidden",
+    "wastes time always",
+    "lowers fluency"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: makes your answer stronger and clearer. Arabic: السبب: الأمثلة تقوي الجواب وتوضحه.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp036",
+   "q": "Which is a good way to compare in Part 3?",
+   "choices": [
+    "Past letters. Today messages.",
+    "In the past people wrote letters, whereas today they send messages instantly.",
+    "People old, people new.",
+    "Letters good, messages good."
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: In the past people wrote letters, whereas today they send messages instantly.. Arabic: السبب: مقارنة واضحة بتركيب جيد.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp037",
+   "q": "The examiner will:",
+   "choices": [
+    "correct every mistake immediately",
+    "give you your score at the end",
+    "ask questions and listen; they are not your enemy",
+    "write your answers for you"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: ask questions and listen; they are not your enemy. Arabic: السبب: الممتحن يسأل ويستمع، ليس عدوك.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp038",
+   "q": "Memorised answers are risky because:",
+   "choices": [
+    "they are always perfect",
+    "examiners reward them",
+    "they improve pronunciation",
+    "they may not match the question and sound unnatural"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: they may not match the question and sound unnatural. Arabic: السبب: الأجوبة المحفوظة قد لا تناسب السؤال وتبدو غير طبيعية.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp039",
+   "q": "To show range of vocabulary, you can:",
+   "choices": [
+    "use precise words and paraphrase instead of repeating",
+    "repeat 'good' many times",
+    "use words you are unsure of",
+    "speak in your first language"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: use precise words and paraphrase instead of repeating. Arabic: السبب: كلمات دقيقة وإعادة صياغة بدل التكرار.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp040",
+   "q": "Which sentence uses a conditional well?",
+   "choices": [
+    "If I have time yesterday, I play piano.",
+    "If I had more free time, I would learn to play the piano.",
+    "I would if time more.",
+    "Free time piano learn."
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: If I had more free time, I would learn to play the piano.. Arabic: السبب: جملة شرطية صحيحة تظهر تنوع القواعد.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp041",
+   "q": "Speaking test length is about:",
+   "choices": [
+    "5 minutes",
+    "30 minutes",
+    "11 to 14 minutes",
+    "1 hour"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: 11 to 14 minutes. Arabic: السبب: اختبار المحادثة نحو 11 إلى 14 دقيقة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp042",
+   "q": "In Part 1, answers should be:",
+   "choices": [
+    "one word",
+    "five minutes long",
+    "memorised paragraphs",
+    "short but with a reason or detail"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: short but with a reason or detail. Arabic: السبب: أجوبة قصيرة مع سبب أو تفصيل.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp043",
+   "q": "If the examiner stops you in Part 2, it usually means:",
+   "choices": [
+    "you have spoken enough and time is up",
+    "you failed",
+    "your answer was wrong",
+    "the test is cancelled"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: you have spoken enough and time is up. Arabic: السبب: إيقافك يعني أن الوقت انتهى وتحدثت بما يكفي.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp044",
+   "q": "Eye contact and friendly tone:",
+   "choices": [
+    "are forbidden",
+    "help you sound natural and confident",
+    "lower your score",
+    "replace answers"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: help you sound natural and confident. Arabic: السبب: التواصل البصري والنبرة الودودة يساعدان على الطبيعية.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp045",
+   "q": "Which answer is best? Q: 'How do you usually travel to work?'",
+   "choices": [
+    "Bus.",
+    "I travel by bus, bus, bus every day bus.",
+    "I usually take the bus because it is cheap, though it can be crowded in the morning.",
+    "Work is important for money and life."
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: I usually take the bus because it is cheap, though it can be crowded in the morning.. Arabic: السبب: جواب واضح مع سبب وتفصيل.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp046",
+   "q": "Using linking words like 'because', 'so' and 'although':",
+   "choices": [
+    "is only for writing",
+    "confuses the examiner",
+    "must be avoided",
+    "helps organise your ideas clearly"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: helps organise your ideas clearly. Arabic: السبب: كلمات الربط تنظم أفكارك بوضوح.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp047",
+   "q": "If you cannot remember a word, you can:",
+   "choices": [
+    "describe it in other words and continue",
+    "stop speaking",
+    "use your first language only",
+    "end the test"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: describe it in other words and continue. Arabic: السبب: صِف الكلمة بكلمات أخرى وتابع.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp048",
+   "q": "Part 3 answers should be:",
+   "choices": [
+    "one word",
+    "longer, with reasons, examples and discussion",
+    "only personal stories",
+    "yes or no"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: longer, with reasons, examples and discussion. Arabic: السبب: أجوبة الجزء الثالث أطول مع أسباب وأمثلة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp049",
+   "q": "Which phrase introduces your opinion politely?",
+   "choices": [
+    "You are wrong because",
+    "Listen to me now",
+    "In my view,",
+    "Obviously everyone knows"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: In my view,. Arabic: السبب: In my view تقدم رأيك بأدب.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp050",
+   "q": "Recording yourself practising helps you:",
+   "choices": [
+    "memorise the examiner",
+    "avoid speaking",
+    "improve writing only",
+    "hear pauses, mistakes and pronunciation problems"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: hear pauses, mistakes and pronunciation problems. Arabic: السبب: التسجيل يكشف التوقفات والأخطاء ومشاكل النطق.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp051",
+   "q": "A band 7 speaker can:",
+   "choices": [
+    "speak at length with some hesitation and a range of language",
+    "speak perfectly with no errors",
+    "only use simple sentences",
+    "never pause"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: speak at length with some hesitation and a range of language. Arabic: السبب: متحدث الدرجة 7 يتكلم مطولًا بلغة متنوعة مع بعض التردد.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp052",
+   "q": "When describing a person in Part 2, mention:",
+   "choices": [
+    "only their age",
+    "who they are, how you know them and why they matter to you",
+    "their address",
+    "nothing personal"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: who they are, how you know them and why they matter to you. Arabic: السبب: اذكر من هو وكيف تعرفه ولماذا يهمك.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp053",
+   "q": "Which is natural small talk before the test starts?",
+   "choices": [
+    "Asking for your score",
+    "Reading your notes aloud",
+    "Answering the examiner's greeting politely and briefly",
+    "Staying silent and looking down"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: Answering the examiner's greeting politely and briefly. Arabic: السبب: رد التحية بأدب وباختصار.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp054",
+   "q": "Stress on the wrong syllable can:",
+   "choices": [
+    "improve fluency",
+    "raise your score",
+    "not matter at all",
+    "make a word hard to understand"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: make a word hard to understand. Arabic: السبب: النبر الخاطئ قد يصعّب فهم الكلمة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp055",
+   "q": "To extend an answer, add:",
+   "choices": [
+    "a reason, an example or a comparison",
+    "the same sentence again",
+    "a long silence",
+    "an unrelated topic"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: a reason, an example or a comparison. Arabic: السبب: أضف سببًا أو مثالًا أو مقارنة.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp056",
+   "q": "Which answer best fits Part 3? Q: 'Will online education replace schools?'",
+   "choices": [
+    "Yes.",
+    "Probably not completely, because schools also teach social skills, but online learning will keep growing.",
+    "Schools are buildings with teachers and students inside them.",
+    "I like my school very much."
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: Probably not completely, because schools also teach social skills, but online learning will keep growing.. Arabic: السبب: رأي متوازن مع سبب في الجزء الثالث.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp057",
+   "q": "Practising with a partner helps because:",
+   "choices": [
+    "you can memorise together only",
+    "it replaces studying vocabulary",
+    "you get used to real questions and timing",
+    "the examiner knows your partner"
+   ],
+   "answer": 2,
+   "explanation": "The best answer is: you get used to real questions and timing. Arabic: السبب: التدريب مع شريك يعودك على الأسئلة والتوقيت.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp058",
+   "q": "If a question is about a topic you know little about:",
+   "choices": [
+    "invent facts confidently",
+    "refuse to answer",
+    "change the topic completely",
+    "say so briefly, then give a general opinion"
+   ],
+   "answer": 3,
+   "explanation": "The best answer is: say so briefly, then give a general opinion. Arabic: السبب: اعترف باختصار ثم أعطِ رأيًا عامًا.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp059",
+   "q": "Good intonation means:",
+   "choices": [
+    "your voice rises and falls naturally to show meaning",
+    "speaking in one flat tone",
+    "shouting key words",
+    "whispering"
+   ],
+   "answer": 0,
+   "explanation": "The best answer is: your voice rises and falls naturally to show meaning. Arabic: السبب: التنغيم الجيد: صوت يرتفع وينخفض طبيعيًا.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp060",
+   "q": "At the end of the speaking test, you should:",
+   "choices": [
+    "ask for your band score",
+    "thank the examiner politely and leave when told",
+    "demand another question",
+    "take the cue card home"
+   ],
+   "answer": 1,
+   "explanation": "The best answer is: thank the examiner politely and leave when told. Arabic: السبب: اشكر الممتحن بأدب وغادر عند الطلب.",
+   "source": "RoidNet original, IELTS-style",
+   "sample": false
   }
  ]
 }

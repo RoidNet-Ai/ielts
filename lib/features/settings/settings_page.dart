@@ -153,7 +153,7 @@ class SettingsPage extends ConsumerWidget {
                     }
                   },
                 ),
-                if (ref.watch(billingProvider).configured) ...[
+                ...[
                   ListTile(
                     leading: const Icon(Icons.workspace_premium_outlined),
                     title: Text(
@@ -226,12 +226,13 @@ class SettingsPage extends ConsumerWidget {
                     TextButton.icon(
                       icon: const Icon(Icons.chat),
                       label: Text(context.tr('contactWhatsapp')),
-                      onPressed: () => _openUrl(AppConfig.whatsapp),
+                      onPressed: () => _openUrl(AppConfig.getWhatsappUrl(
+                              Localizations.localeOf(context).languageCode)),
                     ),
                     TextButton.icon(
                       icon: const Icon(Icons.language),
                       label: Text(context.tr('website')),
-                      onPressed: () => _openUrl(AppConfig.website),
+                      onPressed: () => _openUrl(AppConfig.roidnetUrl),
                     ),
                   ],
                 ),

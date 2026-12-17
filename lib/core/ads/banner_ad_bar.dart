@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../billing/billing.dart';
 import '../config/app_config.dart';
 import 'ad_config.dart';
+import 'ads_init.dart';
 
 /// Adaptive banner for the bottom of a screen. Collapses to nothing when ads
 /// are disabled, unsupported (web) or while no ad has loaded, so the layout
@@ -25,21 +26,12 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    if (_requested || !AppConfig.adsEnabled || kIsWeb) return;
+    if (_requested || !AppConfig.adsEnabled || kIsWeb || !AdConfig.isConfigured) return;
     _requested = true;
     // Consent first: wait until the consent flow lets ads start.
-    if (AdConfig.adsReady.value) {
-      _load();
-    } else {
-      AdConfig.adsReady.addListener(_onReady);
-    }
-  }
-
-  void _onReady() {
-    if (AdConfig.adsReady.value) {
-      AdConfig.adsReady.removeListener(_onReady);
-      if (mounted) _load();
-    }
+    AdsInit.whenReady().then((_) {
+      if (mounted && !_loaded) _load();
+    });
   }
 
   Future<void> _load() async {
@@ -53,9 +45,14 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
       request: AdRequest(nonPersonalizedAds: AdConfig.nonPersonalized),
       listener: BannerAdListener(
         onAdLoaded: (_) {
+          debugPrint('${AdsInit.logTag}: banner loaded');
           if (mounted) setState(() => _loaded = true);
         },
-        onAdFailedToLoad: (ad, _) => ad.dispose(),
+        onAdFailedToLoad: (ad, error) {
+          debugPrint(
+              '${AdsInit.logTag}: banner failed ${error.code} ${error.message}');
+          ad.dispose();
+        },
       ),
     );
     _ad = ad;
@@ -64,7 +61,6 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
 
   @override
   void dispose() {
-    AdConfig.adsReady.removeListener(_onReady);
     _ad?.dispose();
     super.dispose();
   }

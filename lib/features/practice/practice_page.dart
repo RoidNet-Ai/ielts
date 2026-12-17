@@ -2,7 +2,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../../core/ads/banner_ad_bar.dart';
+import '../../core/access/free_tier.dart';
+import '../../core/ads/native_ad_tile.dart';
+import '../../core/ads/rewarded_unlock_button.dart';
+import '../../core/billing/billing.dart';
+import '../paywall/paywall_page.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
@@ -19,13 +23,14 @@ class PracticePage extends ConsumerWidget {
     final cats = ref.watch(categoriesProvider).value ?? const <QuizCategory>[];
     return Scaffold(
       appBar: AppBar(title: Text(context.tr('practiceTitle'))),
-      bottomNavigationBar: const BannerAdBar(),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           const _SmartModes(),
           const SizedBox(height: 8),
           for (final c in cats) _PracticeTile(category: c),
+          const SizedBox(height: 8),
+          const NativeAdTile(),
         ],
       ),
     );
@@ -75,23 +80,31 @@ class _PracticeTile extends ConsumerWidget {
         ),
       );
     }
-    final unseen = questions
+    final pro = ref.watch(billingProvider).pro;
+    final openPool =
+        FreeTier.openQuestions(questions, progress: progress, pro: pro);
+    final open = openPool.length;
+    final unseen = openPool
         .where((q) => !progress.attempts.containsKey(q.id))
         .toList();
-    final missed = questions
+    final missed = openPool
         .where((q) => progress.missed.contains(q.id))
         .toList();
-    final answered = questions.length - unseen.length;
+    final answered =
+        questions.where((q) => progress.attempts.containsKey(q.id)).length;
 
     return Card(
       child: ExpansionTile(
         title: Text(context.cat(category.id, category.title)),
         subtitle: Text(
-          context.tr('practiceTileSub', {
-            'n': '${questions.length}',
-            'a': '$answered',
-            'm': '${missed.length}',
-          }),
+          pro
+              ? context.tr('allOpenPro')
+              : '${context.tr('freeOfTotal', {
+                      'free': '$open',
+                      'total': '${questions.length}'
+                    })}  ·  ${context.tr('lockedCount', {
+                      'n': '${questions.length - open}'
+                    })}',
         ),
         childrenPadding: const EdgeInsets.only(left: 16, right: 16, bottom: 12),
         children: [
@@ -112,7 +125,7 @@ class _PracticeTile extends ConsumerWidget {
             runSpacing: 8,
             children: [
               FilledButton.tonal(
-                onPressed: () => _start(context, ref, questions, ''),
+                onPressed: () => _start(context, ref, openPool, ''),
                 child: Text(context.tr('practiceAll')),
               ),
               OutlinedButton(
@@ -143,6 +156,26 @@ class _PracticeTile extends ConsumerWidget {
               ),
             ],
           ),
+          if (!pro && open < questions.length) ...[
+            const SizedBox(height: 12),
+            Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                RewardedUnlockButton(
+                  categoryId: category.id,
+                  total: questions.length,
+                  open: open,
+                ),
+                OutlinedButton.icon(
+                  icon: const Icon(Icons.lock_open_outlined),
+                  label: Text(context.tr('unlockAllPro')),
+                  onPressed: () => context.push('/paywall',
+                      extra: const PaywallArgs(source: PaywallSource.limit)),
+                ),
+              ],
+            ),
+          ],
         ],
       ),
     );
@@ -187,8 +220,13 @@ class _SmartModes extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final all = ref.watch(allQuestionsProvider).value ?? const <Question>[];
     final progress = ref.watch(progressProvider);
+    final all = FreeTier.openAcross(
+      FreeTier.groupByCategory(
+          ref.watch(allQuestionsProvider).value ?? const <Question>[]),
+      progress: progress,
+      pro: ref.watch(billingProvider).pro,
+    );
 
     List<Question> hard() {
       final scored = <Question>[
@@ -269,7 +307,7 @@ class _SmartModes extends ConsumerWidget {
           Icons.whatshot_outlined,
           context.tr('smartHard'),
           context.tr('smartHardSub'),
-          () => _go(context, context.tr('smartHard'), hard(), proOnly: true),
+          () => _go(context, context.tr('smartHard'), hard()),
         ),
         const SizedBox(height: 8),
         tile(

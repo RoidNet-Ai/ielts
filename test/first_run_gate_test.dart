@@ -11,7 +11,7 @@ void main() {
     final prefs = await SharedPreferences.getInstance();
     await tester.pumpWidget(ProviderScope(
       overrides: [prefsProvider.overrideWithValue(prefs)],
-      child: const CdlPrepApp(),
+      child: const IeltsPrepApp(),
     ));
     await tester.pumpAndSettle();
     expect(find.byType(OnboardingPage), findsOneWidget);

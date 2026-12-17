@@ -1,0 +1,427 @@
+{
+  "@@locale": "en",
+  "appName": "IELTS Prep",
+  "back": "Back",
+  "bookmark": "Bookmark",
+  "bookmarked": "Bookmarked",
+  "cancel": "Cancel",
+  "checkAnswer": "Check",
+  "classA": "Vocabulary",
+  "classADesc": "Band-focused words with Arabic meanings",
+  "classB": "Reading",
+  "classBDesc": "Timed passages with questions",
+  "classC": "Listening & Grammar",
+  "classCDesc": "Transcript tasks and language in use",
+  "close": "Close",
+  "comingSoon": "Coming soon",
+  "contactWhatsapp": "WhatsApp",
+  "continue": "Continue",
+  "correctAnswer": "Correct",
+  "ctaContinue": "Continue",
+  "ctaTrial": "Start free trial",
+  "customAppPitch": "Request a custom mobile app for your business",
+  "dateSub": "We use this to set your study pace.",
+  "dateTitle": "When is your test?",
+  "date_later": "In 1 to 3 months",
+  "date_month": "Within a month",
+  "date_none": "No date yet",
+  "date_soon": "Within 2 weeks",
+  "developedBy": "Developed by RoidNet",
+  "disclaimerAccept": "I understand",
+  "disclaimerBody": "IELTS Prep contains original practice questions written by RoidNet in the style of the IELTS test. They are NOT official IELTS questions. IELTS is a registered trademark of the British Council, IDP: IELTS Australia and Cambridge English, which do not endorse and are not affiliated with this app. Test format details change; always verify the current format at ielts.org before relying on them. Listening tasks here are transcript-based reading practice - this app has no audio.",
+  "disclaimerTitle": "About & disclaimer",
+  "done": "Done",
+  "doneN": "{n} done",
+  "@doneN": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyCategoryBody": "Questions for this category are being written and will ship in an update.",
+  "endSession": "End session",
+  "examAllMixed": "All categories mixed",
+  "examMinutes": "~{n} min",
+  "@examMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "examQuestions": "{n} questions",
+  "@examQuestions": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "examStart": "Start exam",
+  "examSubtitle": "Timed, no feedback until the end. Free plan uses your open questions.",
+  "examSuffix": "exam",
+  "examTitle": "Exam simulator",
+  "explanation": "Explanation",
+  "finishQuiz": "Finish",
+  "goalPlan": "{n} questions a day covers all {total} questions in about {days} days.",
+  "@goalPlan": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "goalSub": "A small daily habit beats a last-minute cram.",
+  "goalTitle": "Pick a daily goal",
+  "homeCategories": "Study by category",
+  "homeContinue": "Continue",
+  "homeDailyGoal": "Daily goal",
+  "homeDailyProgress": "{done} / {goal} today",
+  "@homeDailyProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "homeGreeting": "Ready to raise your IELTS band?",
+  "homeOfBank": "{done} of {total} questions answered",
+  "@homeOfBank": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "homePassChance": "Pass chance estimate",
+  "homePassChanceNeed": "Answer 20 questions to see your pass chance",
+  "homePassChanceNote": "Based on your accuracy and how much of the bank you covered. An estimate, not a prediction.",
+  "homeQuickBookmarks": "Bookmarks",
+  "homeQuickDaily": "Question of the day",
+  "homeQuickExam": "Exam simulator",
+  "homeQuickMissed": "Missed questions",
+  "homeQuickSearch": "Search",
+  "homeReadiness": "Readiness",
+  "homeStreak": "{n}-day streak",
+  "@homeStreak": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "keepGoing": "Keep going",
+  "langSystem": "Device language",
+  "legalOneOff": "One-time payment charged to your store account. It does not renew.",
+  "legalSub": "Weekly, monthly and yearly plans renew automatically at the price shown until you cancel. Payment is charged to your store account. If it includes a free trial, you are charged when the trial ends unless you cancel before. The store shows the trial length and the charge date before you confirm. Manage or cancel any time in your store account settings.",
+  "nextQuestion": "Next",
+  "ok": "OK",
+  "onboardingClass": "Focus skill",
+  "onboardingDone": "Build my plan",
+  "onboardingEndorsements": "Endorsements",
+  "onboardingSubtitle": "Pick the skill you care about most. We will order your study plan around it.",
+  "onboardingTitle": "What are you preparing for?",
+  "paywallB1": "All questions in every section, no locks",
+  "paywallB2": "Unlimited mock exams and weak-area drills",
+  "paywallB3": "No ads at all",
+  "paywallB4": "Everything works offline",
+  "paywallLimitTitle": "This part is locked in the free plan",
+  "paywallResultTitle": "Ready for the next mock exam?",
+  "paywallSub": "Free opens 35% of every section. Pro opens everything and removes ads.",
+  "paywallTitle": "Unlock everything for your test",
+  "perMonth": "{price} per month",
+  "@perMonth": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "perWeek": "{price} per week",
+  "@perWeek": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "planLifetimeNote": "One payment, yours for good",
+  "planRecommended": "Recommended",
+  "planRenewsMonthly": "Renews every month until cancelled",
+  "planRenewsWeekly": "Renews every week until cancelled",
+  "plan_pro_lifetime": "Lifetime",
+  "plan_pro_monthly": "Monthly",
+  "plan_pro_weekly": "Weekly",
+  "plan_pro_yearly": "Yearly",
+  "plansUnavailable": "Plans could not be loaded. Check your connection and try again.",
+  "practiceAll": "All questions",
+  "practiceMissed": "Previously missed",
+  "practiceStart": "Start practice",
+  "practiceTileSub": "{n} questions  ·  {a}/{n} done  ·  {m} missed",
+  "@practiceTileSub": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "a": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "practiceTitle": "Practice",
+  "practiceUnseen": "Unseen only",
+  "pressBackAgain": "Press back again to exit",
+  "proActive": "Pro is active",
+  "proUpgrade": "Upgrade to Pro",
+  "purchaseFailed": "The purchase did not go through. You have not been charged.",
+  "questionOf": "Question {current} of {total}",
+  "@questionOf": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "questionsCount": "{n} questions",
+  "@questionsCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "questionsEnglishNote": "Questions are in English, like the real test. Explanations are available in Arabic.",
+  "quitQuiz": "End session?",
+  "quitQuizBody": "Your progress in this session will be lost.",
+  "readAloud": "Read aloud (Pro)",
+  "reminderAt": "Every day at {t}",
+  "@reminderAt": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderBody": "A few IELTS questions today keep your streak going.",
+  "reminderDenied": "Notifications are blocked. Allow them in system settings to use reminders.",
+  "reminderOff": "Off",
+  "reminderSetting": "Daily study reminder",
+  "reminderTitle": "Time to study",
+  "restoreNone": "No purchases found to restore",
+  "restoreOk": "Purchases restored",
+  "restorePurchases": "Restore purchases",
+  "resultsBackHome": "Back to home",
+  "resultsFailed": "Keep practicing",
+  "resultsNewSession": "New session",
+  "resultsPassed": "You passed",
+  "resultsPct": "{pct}%",
+  "@resultsPct": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "resultsRetryMissed": "Retry missed",
+  "resultsReview": "Review answers",
+  "resultsScore": "{correct} / {total} correct",
+  "@resultsScore": {
+    "placeholders": {
+      "correct": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "resultsTime": "Time used: {time}",
+  "@resultsTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "retry": "Try again",
+  "reviewBookmarks": "Bookmarked",
+  "reviewCleared": "Removed from missed after two correct answers in a row",
+  "reviewEmptyBookmarks": "No bookmarks yet. Tap the bookmark icon on any question.",
+  "reviewEmptyMissed": "No missed questions. Nice work.",
+  "reviewMissed": "Missed questions",
+  "sampleTag": "Sample",
+  "searchEmpty": "No matches. Try another word.",
+  "searchHint": "Search questions, topics, rules...",
+  "seeAll": "See all",
+  "settingsAbout": "About & disclaimer",
+  "settingsDailyGoal": "Daily goal",
+  "settingsDailyGoalSub": "{n} questions per day",
+  "@settingsDailyGoalSub": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsLanguage": "Language",
+  "settingsPrivacy": "Privacy",
+  "settingsPrivacyBody": "Questions, answers and progress are stored on your phone and are not uploaded. No account is needed. The app shows ads through Google AdMob, which may use device identifiers and, where you allow it, personalized ads. In some regions you can change your ad choices when asked. Purchases are handled by the app store and RevenueCat; we do not see your payment details.",
+  "settingsRate": "Rate the app",
+  "settingsReset": "Reset all progress",
+  "settingsResetConfirm": "This deletes every answer, streak and exam result. Sure?",
+  "settingsResetYes": "Reset everything",
+  "settingsShare": "Share this app",
+  "settingsTheme": "Theme",
+  "settingsTitle": "Settings",
+  "smartChallenge": "Challenge",
+  "smartChallengeBadge": "Challenge badge earned: 90%+ twice",
+  "smartChallengeSub": "20 timed questions from your weak spots",
+  "smartDiagnostic": "Diagnostic test",
+  "smartDiagnosticSub": "30 mixed questions, timed, no feedback until the end",
+  "smartEmpty": "Nothing here yet. Answer some questions first.",
+  "smartHard": "Hard questions",
+  "smartHardSub": "Questions you get wrong most often",
+  "smartModes": "Quick modes",
+  "smartRandom": "Random 20",
+  "smartRandomSub": "Mixed questions from every category",
+  "smartSaved": "Saved questions",
+  "smartSavedSub": "Your bookmarks",
+  "sourceLabel": "Source",
+  "statsAccuracy": "Accuracy",
+  "statsAnswered": "Answered",
+  "statsBestCategory": "Strongest topic",
+  "statsByCategory": "Accuracy by category",
+  "statsExams": "Exam history",
+  "statsFailed": "Failed",
+  "statsNoExams": "No exams taken yet.",
+  "statsPassed": "Passed",
+  "statsTitle": "Your stats",
+  "statsWorstCategory": "Needs work",
+  "suffixMissed": "missed",
+  "suffixNew": "new",
+  "tabExam": "Exam",
+  "tabHome": "Home",
+  "tabPractice": "Practice",
+  "tabReview": "Review",
+  "tabSettings": "Settings",
+  "tabStats": "Stats",
+  "themeDark": "Dark",
+  "themeLight": "Light",
+  "themeSystem": "System",
+  "timeLeft": "{time} left",
+  "@timeLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "translatedNote": "The app and the explanations are translated into Arabic. Questions and answer choices stay in English, like the real test.",
+  "version": "Version {v}",
+  "@version": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "website": "Website",
+  "welcomeB1": "Original IELTS-style questions, every one explained in Arabic too",
+  "welcomeB2": "Vocabulary by band with Arabic meanings",
+  "welcomeB3": "Timed reading and transcript-based listening tasks",
+  "welcomeOffer": "One-time welcome offer",
+  "welcomeSub": "Practice with Arabic explanations for every question.",
+  "welcomeTitle": "Raise your IELTS band",
+  "wrongAnswer": "Incorrect",
+  "tagline": "IELTS practice with Arabic explanations: vocabulary by band, reading, listening, grammar.",
+  "cat_vocabulary": "Vocabulary",
+  "cat_reading": "Reading",
+  "cat_grammar": "Grammar & Use",
+  "cat_listening": "Listening (Transcript)",
+  "cat_writing": "Writing",
+  "cat_speaking": "Speaking",
+  "bandTitle": "Band score estimator",
+  "bandSub": "Pick your four section bands to see the overall band the way IELTS calculates it.",
+  "bandListening": "Listening",
+  "bandReading": "Reading",
+  "bandWriting": "Writing",
+  "bandSpeaking": "Speaking",
+  "bandResult": "Estimated overall band",
+  "bandFooter": "Overall band = average of the four sections, rounded to the nearest half band (an average ending in .25 rounds up to .5, and .75 rounds up to the next whole band). Source: ielts.org. This is an estimate, not an official result.",
+  "bandEntryTitle": "Band score estimator",
+  "bandEntrySub": "Work out your overall band from four sections",
+  "freeOfTotal": "Free: {free} of {total} questions",
+  "@freeOfTotal": {
+    "placeholders": {
+      "free": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "lockedCount": "{n} locked",
+  "@lockedCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "watchAdUnlock": "Watch a video, open +10 questions",
+  "watchAdUnlockCat": "Watch a video, open +10 in this section",
+  "unlockAllPro": "Open all with Pro",
+  "rewardedThanks": "Done. +10 questions are open now.",
+  "rewardedFailed": "The video did not finish. Nothing was opened. Try again.",
+  "adLabel": "Ad",
+  "discountTitle": "A special price for you",
+  "discountSub": "Same Pro, lower price. You see this offer once.",
+  "plan_pro_yearly_discount": "Yearly - special price",
+  "plan_pro_lifetime_discount": "Lifetime - special price",
+  "targetBandTitle": "What band do you want?",
+  "targetBandSub": "Pick a goal. You can change it later in your plan.",
+  "freePlanNote": "Free plan: 35% of every section is open. Watch a video to open +10 more in a section.",
+  "searchLocked": "Locked in the free plan",
+  "allOpenPro": "Pro: everything is open",
+  "openCount": "{n} open",
+  "@openCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsRateSub": "Tell other students if the app helps you",
+  "roidnetRate": "Rate the app",
+  "roidnetFeedback": "Send feedback",
+  "roidnetShare": "Share the app",
+  "roidnetShareText": "Try this app:",
+  "roidnetApps": "More apps from RoidNet",
+  "roidnetChannel": "Our apps channel (WhatsApp)",
+  "roidnetPrivacy": "Privacy Policy",
+  "roidnetTerms": "Terms of Use",
+  "roidnetDev": "Developed by RoidNet",
+  "roidnetContact": "Contact us on WhatsApp",
+  "roidnetWebsite": "Website",
+  "roidnetVersion": "Version"
+}

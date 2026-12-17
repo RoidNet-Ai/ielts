@@ -8,54 +8,8 @@ import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../config/app_config.dart';
+import '../l10n/strings.dart';
 
-const Map<String, Map<String, String>> _roidnetStrings = {
-  'en': {
-    'rate': 'Rate the app',
-    'feedback': 'Send feedback',
-    'share': 'Share the app',
-    'shareText': 'Try this app:',
-    'apps': 'More apps from RoidNet',
-    'channel': 'Our apps channel (WhatsApp)',
-    'iqra': 'Iqra Academy courses',
-    'privacy': 'Privacy Policy',
-    'terms': 'Terms of Use',
-    'dev': 'Developed by RoidNet',
-    'contact': 'Contact us on WhatsApp',
-    'website': 'Website',
-    'version': 'Version',
-  },
-  'ar': {
-    'rate': 'قيّم التطبيق',
-    'feedback': 'أرسل ملاحظاتك',
-    'share': 'شارك التطبيق',
-    'shareText': 'جرّب هذا التطبيق:',
-    'apps': 'المزيد من تطبيقات رويد نت',
-    'channel': 'قناة تطبيقاتنا (واتساب)',
-    'iqra': 'دورات أكاديمية إقرأ',
-    'privacy': 'سياسة الخصوصية',
-    'terms': 'شروط الاستخدام',
-    'dev': 'تطوير RoidNet',
-    'contact': 'تواصل معنا عبر واتساب',
-    'website': 'الموقع الإلكتروني',
-    'version': 'الإصدار',
-  },
-  'tr': {
-    'rate': 'Uygulamayı değerlendir',
-    'feedback': 'Geri bildirim gönder',
-    'share': 'Uygulamayı paylaş',
-    'shareText': 'Bu uygulamayı dene:',
-    'apps': 'RoidNet uygulamaları',
-    'channel': 'Uygulama kanalımız (WhatsApp)',
-    'iqra': 'Iqra Academy kursları',
-    'privacy': 'Gizlilik Politikası',
-    'terms': 'Kullanım Koşulları',
-    'dev': 'Geliştirici: RoidNet',
-    'contact': 'WhatsApp ile bize ulaşın',
-    'website': 'Web sitesi',
-    'version': 'Sürüm',
-  },
-};
 
 Future<void> _roidnetLaunch(String url) async {
   final uri = Uri.parse(url);
@@ -75,8 +29,7 @@ class RoidnetSettingsSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final code = Localizations.localeOf(context).languageCode;
-    final s = _roidnetStrings[code] ?? _roidnetStrings['en']!;
-    String t(String k) => s[k] ?? _roidnetStrings['en']![k]!;
+    String t(String k) => context.tr('roidnet${k[0].toUpperCase()}${k.substring(1)}');
     final tiles = <Widget>[];
     void add(String key, IconData icon, String label, VoidCallback onTap) {
       if (skip.contains(key)) return;
@@ -134,7 +87,6 @@ class RoidnetSettingsSection extends StatelessWidget {
       tiles.add(ListTile(
         leading: const Icon(Icons.chat_outlined),
         title: Text(t('contact')),
-        subtitle: Text(AppConfig.contactPhone, textDirection: TextDirection.ltr),
         onTap: () => _roidnetLaunch(AppConfig.getWhatsappUrl(code)),
       ));
       tiles.add(ListTile(

@@ -66,6 +66,7 @@ class ProgressData {
     this.firstPaywallShown = false,
     this.resultPaywallShown = false,
     this.welcomeShown = false,
+    this.rewardedUnlocks = const {},
   });
 
   /// questionId -> attempts
@@ -100,6 +101,9 @@ class ProgressData {
   final bool firstPaywallShown;
   final bool resultPaywallShown;
   final bool welcomeShown;
+
+  /// categoryId -> extra questions opened by rewarded ads (+10 each).
+  final Map<String, int> rewardedUnlocks;
 
   Set<String> get missed => missedStreak.keys.toSet();
 
@@ -178,6 +182,7 @@ class ProgressData {
     bool? firstPaywallShown,
     bool? resultPaywallShown,
     bool? welcomeShown,
+    Map<String, int>? rewardedUnlocks,
   }) {
     return ProgressData(
       attempts: attempts ?? this.attempts,
@@ -198,6 +203,7 @@ class ProgressData {
       firstPaywallShown: firstPaywallShown ?? this.firstPaywallShown,
       resultPaywallShown: resultPaywallShown ?? this.resultPaywallShown,
       welcomeShown: welcomeShown ?? this.welcomeShown,
+      rewardedUnlocks: rewardedUnlocks ?? this.rewardedUnlocks,
     );
   }
 }
@@ -239,6 +245,7 @@ class ProgressNotifier extends Notifier<ProgressData> {
         firstPaywallShown: j['firstPaywallShown'] as bool? ?? false,
         resultPaywallShown: j['resultPaywallShown'] as bool? ?? false,
         welcomeShown: j['welcomeShown'] as bool? ?? false,
+        rewardedUnlocks: mapOf('rewardedUnlocks'),
       );
     } on Exception {
       return const ProgressData();
@@ -269,6 +276,7 @@ class ProgressNotifier extends Notifier<ProgressData> {
         'firstPaywallShown': s.firstPaywallShown,
         'resultPaywallShown': s.resultPaywallShown,
         'welcomeShown': s.welcomeShown,
+        'rewardedUnlocks': s.rewardedUnlocks,
       }),
     );
   }
@@ -358,6 +366,14 @@ class ProgressNotifier extends Notifier<ProgressData> {
 
   Future<void> acceptDisclaimer() async {
     state = state.copyWith(disclaimerAccepted: true);
+    await _save();
+  }
+
+  /// Opens [count] more questions in one section after a rewarded ad.
+  Future<void> addRewardedUnlock(String categoryId, int count) async {
+    final next = Map<String, int>.from(state.rewardedUnlocks);
+    next[categoryId] = (next[categoryId] ?? 0) + count;
+    state = state.copyWith(rewardedUnlocks: next);
     await _save();
   }
 

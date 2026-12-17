@@ -8,12 +8,12 @@ import '../../core/l10n/strings.dart';
 import '../../core/state/app_state.dart';
 
 /// Where the paywall was opened from. Only used to pick the headline.
-enum PaywallSource { onboarding, result, limit, settings }
+enum PaywallSource { onboarding, limit, settings }
 
 class PaywallArgs {
-  const PaywallArgs({this.source = PaywallSource.settings, this.welcome = false});
+  const PaywallArgs({this.source = PaywallSource.settings, this.discount = false});
   final PaywallSource source;
-  final bool welcome;
+  final bool discount;
 }
 
 class PaywallPage extends ConsumerStatefulWidget {
@@ -34,9 +34,15 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
     BillingConfig.lifetime,
   ];
 
+  static const _discountOrder = [
+    BillingConfig.yearlyDiscount,
+    BillingConfig.lifetimeDiscount,
+  ];
+
   String? _kind(Package p) {
     final id = p.storeProduct.identifier;
-    for (final k in _order) {
+    // Discount ids contain the base ids, so check them first.
+    for (final k in [..._discountOrder, ..._order]) {
       if (id.contains(k)) return k;
     }
     return null;
@@ -65,18 +71,17 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
     final billing = ref.read(billingProvider);
     final progress = ref.read(progressProvider);
     final notifier = ref.read(progressProvider.notifier);
-    // One-time welcome offer when the first paywall is closed.
-    if (!widget.args.welcome &&
-        !progress.welcomeShown &&
-        billing.welcome != null &&
-        billing.welcome!.availablePackages.isNotEmpty) {
+    // Owner rule: closing the first paywall immediately shows the
+    // discount offer with real discount products/prices. Closing the
+    // discount offer goes home. The discount is shown once.
+    if (!widget.args.discount && !progress.welcomeShown) {
       await notifier.markPaywall(welcome: true);
       if (!mounted) return;
       context.pushReplacement('/paywall',
-          extra: PaywallArgs(source: widget.args.source, welcome: true));
+          extra: PaywallArgs(source: widget.args.source, discount: true));
       return;
     }
-    if (mounted) context.pop();
+    if (mounted) context.go('/home');
   }
 
   String _perWeek(BuildContext context, Package p) {
@@ -94,7 +99,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
   @override
   Widget build(BuildContext context) {
     final billing = ref.watch(billingProvider);
-    final offering = widget.args.welcome ? billing.welcome : billing.current;
+    final offering = widget.args.discount ? billing.discount : billing.current;
     final pk = _packages(offering);
     final theme = Theme.of(context);
     if (billing.pro) {
@@ -106,11 +111,12 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
       _selected = _defaultKind(pk);
     }
     final sel = pk[_selected];
-    final headline = switch (widget.args.source) {
-      PaywallSource.limit => context.tr('paywallLimitTitle'),
-      PaywallSource.result => context.tr('paywallResultTitle'),
-      _ => context.tr('paywallTitle'),
-    };
+    final headline = widget.args.discount
+        ? context.tr('discountTitle')
+        : switch (widget.args.source) {
+            PaywallSource.limit => context.tr('paywallLimitTitle'),
+            _ => context.tr('paywallTitle'),
+          };
 
     return PopScope(
       canPop: false,
@@ -129,14 +135,17 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
           child: ListView(
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
             children: [
-              if (widget.args.welcome)
+              if (widget.args.discount)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 8),
                   child: Chip(label: Text(context.tr('welcomeOffer'))),
                 ),
               Text(headline, style: theme.textTheme.headlineSmall),
               const SizedBox(height: 6),
-              Text(context.tr('paywallSub'), style: theme.textTheme.bodyMedium),
+              Text(
+                  context.tr(
+                      widget.args.discount ? 'discountSub' : 'paywallSub'),
+                  style: theme.textTheme.bodyMedium),
               const SizedBox(height: 16),
               for (final k in [
                 'paywallB1',
@@ -178,7 +187,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                   ),
                 )
               else
-                for (final k in _order)
+                for (final k in widget.args.discount ? _discountOrder : _order)
                   if (pk.containsKey(k))
                     _PlanCard(
                       selected: _selected == k,
@@ -186,13 +195,17 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                       title: context.tr('plan_$k'),
                       price: pk[k]!.storeProduct.priceString,
                       note: switch (k) {
-                        BillingConfig.yearly =>
+                        BillingConfig.yearly ||
+                        BillingConfig.yearlyDiscount =>
                           '${_perWeek(context, pk[k]!)}  ·  ${_perMonth(context, pk[k]!)}',
-                        BillingConfig.lifetime => context.tr('planLifetimeNote'),
+                        BillingConfig.lifetime ||
+                        BillingConfig.lifetimeDiscount =>
+                          context.tr('planLifetimeNote'),
                         BillingConfig.weekly => context.tr('planRenewsWeekly'),
                         _ => context.tr('planRenewsMonthly'),
                       },
-                      badge: k == BillingConfig.yearly
+                      badge: k == BillingConfig.yearly ||
+                              k == BillingConfig.yearlyDiscount
                           ? context.tr('planRecommended')
                           : null,
                     ),
@@ -207,7 +220,8 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                           if (ok && context.mounted && context.canPop()) context.pop();
                         },
                   child: Text(
-                    _kind(sel) == BillingConfig.yearly &&
+                    (_kind(sel) == BillingConfig.yearly ||
+                                _kind(sel) == BillingConfig.yearlyDiscount) &&
                             sel.storeProduct.introductoryPrice != null
                         ? context.tr('ctaTrial')
                         : context.tr('ctaContinue'),
@@ -226,7 +240,9 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                 child: Text(context.tr('restorePurchases')),
               ),
               Text(
-                sel != null && _kind(sel) != BillingConfig.lifetime
+                sel != null &&
+                        _kind(sel) != BillingConfig.lifetime &&
+                        _kind(sel) != BillingConfig.lifetimeDiscount
                     ? context.tr('legalSub')
                     : context.tr('legalOneOff'),
                 style: theme.textTheme.bodySmall,
@@ -314,33 +330,4 @@ class _PlanCard extends StatelessWidget {
       ),
     );
   }
-}
-
-/// Shows the paywall once after the first practice result, and nothing
-/// otherwise. Place it inside a results screen.
-class FirstResultPaywallTrigger extends ConsumerStatefulWidget {
-  const FirstResultPaywallTrigger({super.key});
-
-  @override
-  ConsumerState<FirstResultPaywallTrigger> createState() => _FrtState();
-}
-
-class _FrtState extends ConsumerState<FirstResultPaywallTrigger> {
-  @override
-  void initState() {
-    super.initState();
-    Future.delayed(const Duration(milliseconds: 1800), () async {
-      if (!mounted) return;
-      final billing = ref.read(billingProvider);
-      final progress = ref.read(progressProvider);
-      if (!billing.gating || progress.resultPaywallShown) return;
-      await ref.read(progressProvider.notifier).markPaywall(result: true);
-      if (!mounted) return;
-      context.push('/paywall',
-          extra: const PaywallArgs(source: PaywallSource.result));
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) => const SizedBox.shrink();
 }
