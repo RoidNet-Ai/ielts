@@ -66,7 +66,7 @@ close_ad() {
   # 50043300757. Dismiss that sheet first, then the ad's own close.
   tap_text "Got it" || adb shell input tap 925 630 || true; sleep 2
   adb shell input swipe 540 0 540 600 300 || true; sleep 2
-  for xy in "1010 90" "1030 70" "60 90" "1010 160"; do adb shell input tap $xy || true; sleep 2; done
+  for xy in "930 630" "1010 90" "1030 70" "60 90" "1010 160"; do adb shell input tap $xy || true; sleep 2; done
   adb shell input keyevent KEYCODE_BACK || true; sleep 2
 }
 adb shell settings put global hide_error_dialogs 1 || true
