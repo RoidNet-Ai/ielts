@@ -163,16 +163,21 @@ wait_log "AdsInit: appopen shown" 60 "app-open shown on resume" || true
 sleep 3; shot 12_appopen_resume
 close_ad
 sleep 35
-# Interstitial at a natural break: daily question -> results -> home.
-# Daily ticket is far down Home (hero + 6 skill stations first); its title
-# is not tappable, the "Question of the day" stub is. Scroll until the
-# stub itself is visible, up to 12 swipes.
+# Interstitial at a natural break: exercise -> results -> home.
+# Enter through Practice (daily ticket is far down Home and its stub tap
+# proved flaky in runs 50051861069..50063830715): expand Vocabulary and
+# start All questions. This is the same tap-opens-exercise path a user takes.
 FOUND_DAILY=0
-for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
-  if tap_text "Question of the day"; then FOUND_DAILY=1; break; fi
-  adb shell input swipe 540 1700 540 800 400; sleep 2
-done
+if tap_text "Practice" || tap_xy 324 2240; then
+  sleep 3
+  adb shell input swipe 540 700 540 1800 400; sleep 2
+  if tap_text "Vocabulary"; then
+    sleep 2
+    if tap_text "All questions"; then FOUND_DAILY=1; fi
+  fi
+fi
 if [ "$FOUND_DAILY" -eq 1 ]; then
+  sleep 3
   shot 13_quiz_daily
   # Read-aloud (device voice): outcome must be played/interrupted/failed.
   if tap_text "Read aloud"; then
@@ -195,7 +200,7 @@ if [ "$FOUND_DAILY" -eq 1 ]; then
   sleep 3; shot 15_interstitial_shown
   close_ad
 else
-  echo "::error::daily question entry not found"; FAIL=1
+  echo "::error::practice exercise entry not found"; FAIL=1
 fi
 # Launcher icon.
 adb shell input keyevent KEYCODE_HOME; sleep 3
