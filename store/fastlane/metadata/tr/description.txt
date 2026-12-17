@@ -1,4 +1,6 @@
-IELTS Prep: Practice Test 2027, Arapça ve Türkçe konuşanlar için çevrimdışı bir IELTS pratik uygulamasıdır. Her sorunun İngilizce açıklamasının yanında Arapça açıklaması da vardır.
+IELTS Band Yolculuğu: Türkçe, Arapça ve Türkçe konuşanlar için çevrimdışı bir IELTS pratik uygulamasıdır. Her sorunun İngilizce açıklamasının yanında Arapça açıklaması da vardır.
+
+Bu uygulama neden farklı: düz bir soru listesi değil, bir dil yolculuğudur. Dinleme, Okuma, Yazma ve Konuşma istasyonlarından tek bir rotayı izlersiniz; Kelime ve Dilbilgisi desteği, hedef band, yolculuk ilerlemesi ve yanlış soru listesi vardır. Türkçe ve Arapça açıklamalar her cevabı basit kelimelerle anlamanıza yardım eder.
 
 Neler var:
 - 360 özgün IELTS tarzı soru: Kelime, Okuma, Dilbilgisi, Dinleme (transkript tabanlı, ses yok), Yazma ve Konuşma - her bölümde 60 soru.
@@ -8,7 +10,7 @@ Neler var:
 
 Ücretsiz plan: her bölümün %35'i açıktır (bölüm başına 60 sorudan 21'i). Bir bölümde 10 soru daha açmak için video izleyin. Pro her şeyi açar, reklamları kapatır; haftalık, aylık, yıllık veya tek seferlik ömür boyu olarak sunulur.
 
-Not: IELTS, British Council, IDP: IELTS Australia ve Cambridge English'in tescilli markasıdır; bu kuruluşlar uygulamayı onaylamaz ve uygulamayla bağlantılı değildir. Tüm sorular özgündür, resmi sınav içeriği değildir. Güncel sınav biçimini ielts.org adresinden doğrulayın. Dinleme görevleri yazılı transkript kullanır; kayıtlı ses dosyası yoktur. Cihazınızın sesi soruları sesli okuyabilir.
+Not: IELTS, British Council, IDP: IELTS Australia ve Cambridge English'in tescilli markasıdır; Bu bağımsız bir uygulamadır; marka sahipleri uygulamayı onaylamaz, desteklemez ve uygulamayla bağlantılı değildir. Tüm sorular özgündür, resmi sınav içeriği değildir. Güncel sınav biçimini ielts.org adresinden doğrulayın. Dinleme görevleri yazılı transkript kullanır; kayıtlı ses dosyası yoktur. Cihazınızın sesi soruları sesli okuyabilir.
 
 
 Kullanım Koşulları (EULA): https://roidnet.com/links/app-terms.html
