@@ -14,8 +14,8 @@ OUT=release-shots
 mkdir -p "$OUT"
 FAIL=0
 APK="${APK:-build/app/outputs/flutter-apk/app-release.apk}"
-shot() { adb exec-out screencap -p > "$OUT/$1.png" || true; echo "captured $1"; }
-log_has() { adb logcat -d 2>/dev/null | grep -q "$1"; }
+shot() { timeout 20 adb exec-out screencap -p > "$OUT/$1.png" || true; echo "captured $1"; }
+log_has() { timeout 15 adb logcat -d 2>/dev/null | grep -q "$1"; }
 wait_log() {
   local pat="$1" secs="$2" label="$3" i
   for i in $(seq 1 "$secs"); do
@@ -25,11 +25,12 @@ wait_log() {
   echo "::error::missing log '$pat' ($label)"; FAIL=1; return 1
 }
 dump_ui() {
-  adb shell rm -f /sdcard/ui.xml >/dev/null 2>&1
-  adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
-  adb pull /sdcard/ui.xml "$OUT/ui.xml" >/dev/null 2>&1
+  timeout 20 adb shell rm -f /sdcard/ui.xml >/dev/null 2>&1
+  timeout 30 adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+  timeout 20 adb pull /sdcard/ui.xml "$OUT/ui.xml" >/dev/null 2>&1
   [ -s "$OUT/ui.xml" ]
 }
+device_alive() { timeout 10 adb shell echo ok 2>/dev/null | grep -q ok; }
 tap_xy() { echo "tap xy $1 $2"; adb shell input tap "$1" "$2"; sleep 3; }
 tap_text() {
   local needle="$1" xy
@@ -64,6 +65,7 @@ adb install "$APK" || { echo "::error::install failed"; exit 1; }
 adb logcat -c || true
 adb shell am start -W -n "$PKG/.MainActivity" >/dev/null 2>&1 || true
 sleep 10
+if ! device_alive; then echo "::error::emulator died after launch"; exit 1; fi
 shot 01_onboarding
 dump_ui; cp "$OUT/ui.xml" "$OUT/ui_onboarding.xml" || true
 # Onboarding: Continue x3, then the last step button.
@@ -73,7 +75,7 @@ shot 02_disclaimer
 tap_text "I understand" || tap_xy 540 1500
 sleep 6
 shot 03_first_paywall
-adb logcat -d 2>/dev/null | grep -E 'Billing:|AdsInit:' | tail -20 || true
+timeout 20 adb logcat -d 2>/dev/null | grep -E 'Billing:|AdsInit:' | tail -20 || true
 # Close first paywall (X) -> discount offer; close that -> home.
 tap_xy 70 190
 shot 04_discount_offer
@@ -145,7 +147,7 @@ if tap_text "Question of the day"; then
   # Read-aloud (device voice): outcome must be played/interrupted/failed.
   if tap_text "Read aloud"; then
     wait_log "TTS: " 45 "read-aloud outcome" || true
-    adb logcat -d 2>/dev/null | grep 'TTS:' | tail -3 || true
+    timeout 20 adb logcat -d 2>/dev/null | grep 'TTS:' | tail -3 || true
     shot 13b_read_aloud
   else
     echo "::error::read aloud button not found"; FAIL=1
@@ -171,7 +173,7 @@ adb shell monkey -p com.google.android.apps.nexuslauncher -c android.intent.cate
 sleep 2
 adb shell input swipe 540 2000 540 800 400; sleep 3
 shot 16_launcher
-adb logcat -d > "$OUT/logcat.txt" 2>&1 || true
+timeout 30 adb logcat -d > "$OUT/logcat.txt" 2>&1 || true
 grep -E 'AdsInit:|Billing:' "$OUT/logcat.txt" | tail -40 || true
 if grep -q 'FATAL EXCEPTION' "$OUT/logcat.txt"; then echo "::error::FATAL EXCEPTION"; FAIL=1; fi
 ls -la "$OUT"
