@@ -164,7 +164,13 @@ sleep 3; shot 12_appopen_resume
 close_ad
 sleep 35
 # Interstitial at a natural break: daily question -> results -> home.
-if tap_text "Question of the day"; then
+# Daily card sits below the skill route; scroll it into view first.
+FOUND_DAILY=0
+for i in 1 2 3 4; do
+  if tap_text "Question of the day"; then FOUND_DAILY=1; break; fi
+  adb shell input swipe 540 1800 540 700 400; sleep 2
+done
+if [ "$FOUND_DAILY" -eq 1 ]; then
   shot 13_quiz_daily
   # Read-aloud (device voice): outcome must be played/interrupted/failed.
   if tap_text "Read aloud"; then
