@@ -203,7 +203,12 @@ if [ "$FOUND_DAILY" -eq 1 ]; then
   if grep -qi 'Explanation' "$OUT/ui_checked.xml"; then echo "OK: explanation shown immediately after answer"; else adb shell input swipe 540 1600 540 800 400; sleep 2; dump_ui; cp "$OUT/ui.xml" "$OUT/ui_checked.xml" || true; grep -qi 'Explanation' "$OUT/ui_checked.xml" && echo "OK: explanation shown after scroll" || { echo "::error::explanation not shown after answer"; FAIL=1; }; fi
   tap_text "Finish" || tap_text "Next" || tap_xy 540 2250
   sleep 3; shot 14_results
-  tap_text "Back to home" || tap_xy 540 2250
+  # Back-to-home button can sit below the fold; scroll until tappable.
+  # (Blind bottom tap hits the nav bar and bypasses the interstitial.)
+  for i in 1 2 3 4 5; do
+    if tap_text "Back to home"; then break; fi
+    adb shell input swipe 540 1700 540 800 400; sleep 2
+  done
   wait_log "AdsInit: interstitial shown" 45 "interstitial shown" || true
   sleep 3; shot 15_interstitial_shown
   close_ad
