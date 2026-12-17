@@ -80,6 +80,11 @@ class HomePage extends ConsumerWidget {
               firstSkill: skills.isEmpty ? null : skills.first,
             ),
             const SizedBox(height: 18),
+            // Daily habit first: the ticket (daily question / mock exam /
+            // missed queue) sat below all skill stations and the native
+            // ad, so returning learners rarely reached it.
+            _DailyTicket(all: all, progress: progress, pro: pro),
+            const SizedBox(height: 18),
             Text(context.tr('homeCategories'),
                 style: Theme.of(context).textTheme.titleLarge),
             const RouteLine(stops: 4),
@@ -89,8 +94,6 @@ class HomePage extends ConsumerWidget {
               const SizedBox(height: 12),
             ],
             const NativeAdTile(),
-            const SizedBox(height: 14),
-            _DailyTicket(all: all, progress: progress, pro: pro),
             const SizedBox(height: 18),
             Text(context.tr('baseTitle'),
                 style: Theme.of(context).textTheme.titleLarge),
