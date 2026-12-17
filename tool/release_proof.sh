@@ -168,21 +168,14 @@ tap_text "Continue to app" || true
 sleep 3
 tap_text "Journey" || tap_xy 113 2240
 sleep 35
-# Interstitial at a natural break: exercise -> results -> home.
-# Enter through Practice (daily ticket is far down Home and its stub tap
-# proved flaky in runs 50051861069..50063830715): expand Vocabulary and
-# start All questions. This is the same tap-opens-exercise path a user takes.
+# Interstitial at a natural break: daily (1 question) -> results -> home.
+# Practice All-questions is a 42-question session and never reaches
+# results in proof (run 50073774743); the daily ticket does. Scroll Home
+# until the stub is tappable (app-open dismissal is fixed now).
 FOUND_DAILY=0
-for attempt in 1 2 3; do
-  tap_text "Practice" || tap_xy 324 2240
-  sleep 3
-  adb shell input swipe 540 700 540 1800 400; sleep 2
-  shot 12c_practice_entry
-  if tap_text "Vocabulary"; then
-    sleep 2
-    if tap_text "All questions"; then FOUND_DAILY=1; break; fi
-  fi
-  tap_text "Journey" || tap_xy 113 2240; sleep 2
+for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
+  if tap_text "Question of the day"; then FOUND_DAILY=1; break; fi
+  adb shell input swipe 540 1700 540 800 400; sleep 2
 done
 if [ "$FOUND_DAILY" -eq 1 ]; then
   sleep 3
@@ -213,7 +206,7 @@ if [ "$FOUND_DAILY" -eq 1 ]; then
   sleep 3; shot 15_interstitial_shown
   close_ad
 else
-  echo "::error::practice exercise entry not found"; FAIL=1
+  echo "::error::daily question entry not found"; FAIL=1
 fi
 # Launcher icon.
 adb shell input keyevent KEYCODE_HOME; sleep 3
