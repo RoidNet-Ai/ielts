@@ -167,7 +167,13 @@ sleep 35
 # Daily card sits below the skill route; scroll it into view first.
 FOUND_DAILY=0
 for i in 1 2 3 4; do
-  if tap_text "Question of the day"; then FOUND_DAILY=1; break; fi
+  # Daily card sits below the skill route; scroll it into view first.
+FOUND_DAILY=0
+for i in 1 2 3 4; do
+  if tap_text "Today on your route"; then FOUND_DAILY=1; break; fi
+  adb shell input swipe 540 1800 540 700 400; sleep 2
+done
+if [ "$FOUND_DAILY" -eq 1 ]; then FOUND_DAILY=1; break; fi
   adb shell input swipe 540 1800 540 700 400; sleep 2
 done
 if [ "$FOUND_DAILY" -eq 1 ]; then
