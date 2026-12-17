@@ -38,9 +38,14 @@ tap_text() {
 import re,sys
 needle=sys.argv[1]
 xml=open('release-shots/ui.xml',encoding='utf8',errors='replace').read()
-for m in re.finditer(r'(?:text|content-desc)="([^"]*)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',xml):
-    if needle.lower() in m.group(1).lower():
-        print((int(m.group(2))+int(m.group(4)))//2,(int(m.group(3))+int(m.group(5)))//2); break
+for node in re.findall(r'<node [^>]*>',xml):
+    attrs=dict(re.findall(r'([\w-]+)="([^"]*)"',node))
+    label=(attrs.get('text','')+' '+attrs.get('content-desc','')).lower()
+    b=re.match(r'\[(\d+),(\d+)\]\[(\d+),(\d+)\]',attrs.get('bounds',''))
+    if needle.lower() in label and b:
+        x1,y1,x2,y2=map(int,b.groups())
+        if x2>x1 and y2>y1:
+            print((x1+x2)//2,(y1+y2)//2); break
 PY
 )
   if [ -z "$xy" ]; then echo "tap_text MISS: $needle"; return 1; fi
@@ -62,7 +67,7 @@ sleep 10
 shot 01_onboarding
 dump_ui; cp "$OUT/ui.xml" "$OUT/ui_onboarding.xml" || true
 # Onboarding: Continue x3, then the last step button.
-for i in 1 2 3 4; do tap_text "Continue" || tap_xy 900 2280; done
+for i in 1 2 3 4; do tap_text "Continue" || tap_xy 875 2230; done
 sleep 3
 shot 02_disclaimer
 tap_text "I understand" || tap_xy 540 1500
@@ -97,20 +102,20 @@ fi
 sleep 3
 shot 09_home_after_rewarded
 # Practice tab: native ad in list + locked counts.
-tap_text "Practice" || tap_xy 324 2280
+tap_text "Practice" || tap_xy 324 2240
 wait_log "AdsInit: native loaded" 90 "native loaded" || true
 adb shell input swipe 540 1800 540 700 400; sleep 2
 adb shell input swipe 540 1800 540 700 400; sleep 3
 shot 10_practice_native
 # Settings: WhatsApp button, no number as text.
-tap_text "Settings" || tap_xy 961 2280
+tap_text "Settings" || tap_xy 961 2240
 sleep 3
 adb shell input swipe 540 1800 540 600 400; sleep 2
 shot 11_settings
 dump_ui; cp "$OUT/ui.xml" "$OUT/ui_settings.xml" || true
 if grep -qE '905510185488|963933025098' "$OUT/ui_settings.xml"; then echo "::error::phone number shown as text"; FAIL=1; else echo "OK: no phone number as text"; fi
 # App-open on resume after a real background stay.
-tap_text "Home" || tap_xy 113 2280
+tap_text "Home" || tap_xy 113 2240
 sleep 35
 adb shell input keyevent KEYCODE_HOME; sleep 20
 adb shell am start -W -n "$PKG/.MainActivity" >/dev/null 2>&1 || true
