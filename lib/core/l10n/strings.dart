@@ -33,7 +33,7 @@ extension Tr on BuildContext {
       'close' => l.close,
       'comingSoon' => l.comingSoon,
       'contactWhatsapp' => l.contactWhatsapp,
-      'continue' => l.continue,
+      'continueBtn' => l.continueBtn,
       'correctAnswer' => l.correctAnswer,
       'ctaContinue' => l.ctaContinue,
       'ctaTrial' => l.ctaTrial,
