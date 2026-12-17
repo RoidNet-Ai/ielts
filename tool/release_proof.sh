@@ -161,7 +161,12 @@ adb shell input keyevent KEYCODE_HOME; sleep 20
 adb shell am start -W -n "$PKG/.MainActivity" >/dev/null 2>&1 || true
 wait_log "AdsInit: appopen shown" 60 "app-open shown on resume" || true
 sleep 3; shot 12_appopen_resume
-close_ad
+# App-open test creative dismisses via "Continue to app"; blind corner
+# taps here hit Home's stats icon and strand the run off-tab (runs
+# 50051861069..50067098774 all failed the next step for this reason).
+tap_text "Continue to app" || true
+sleep 3
+tap_text "Journey" || tap_xy 113 2240
 sleep 35
 # Interstitial at a natural break: exercise -> results -> home.
 # Enter through Practice (daily ticket is far down Home and its stub tap
