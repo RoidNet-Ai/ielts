@@ -89,7 +89,7 @@ shot 06_home_banner_above_nav
 dump_ui; cp "$OUT/ui.xml" "$OUT/ui_home.xml" || true
 if grep -q '21 of 60' "$OUT/ui_home.xml"; then echo "OK: free 21 of 60 visible"; else echo "WARN: free count text not found in UI dump"; fi
 # Rewarded entry on Home, visible before free quota ends.
-if tap_text "Watch a video"; then
+if tap_text "open +10 in this section"; then
   wait_log "AdsInit: rewarded shown" 60 "rewarded shown" || true
   sleep 3; shot 07_rewarded_shown
   wait_log "AdsInit: rewarded earned" 90 "rewarded earned (+10)" || true
