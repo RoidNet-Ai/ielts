@@ -71,9 +71,17 @@ adb shell settings put global animator_duration_scale 0 || true
 adb uninstall "$PKG" >/dev/null 2>&1 || true
 adb install "$APK" || { echo "::error::install failed"; exit 1; }
 adb logcat -c || true
-adb shell am start -W -n "$PKG/.MainActivity" >/dev/null 2>&1 || true
+# Stream logcat to a file so a device death still leaves evidence.
+(timeout 240 adb logcat > "$OUT/logcat-live.txt" 2>&1 &)
+timeout 30 adb shell am start -n "$PKG/.MainActivity" || true
 sleep 10
-if ! device_alive; then echo "::error::emulator died after launch"; exit 1; fi
+echo "app pid: $(timeout 10 adb shell pidof "$PKG" 2>/dev/null || echo none)"
+if ! device_alive; then
+  echo "::error::emulator died after launch"
+  echo "--- last logcat lines before death ---"
+  tail -n 120 "$OUT/logcat-live.txt" 2>/dev/null || true
+  exit 1
+fi
 shot 01_onboarding
 dump_ui; cp "$OUT/ui.xml" "$OUT/ui_onboarding.xml" || true
 # Onboarding: Continue x3, then the last step button.
