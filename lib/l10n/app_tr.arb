@@ -28,7 +28,7 @@
   "date_soon": "2 hafta içinde",
   "developedBy": "RoidNet tarafından geliştirildi",
   "disclaimerAccept": "Anladım",
-  "disclaimerBody": "IELTS Prep, RoidNet tarafından IELTS sınavı tarzında yazılmış özgün pratik soruları içerir. Bunlar resmi IELTS soruları DEĞİLDİR. IELTS; British Council, IDP: IELTS Australia ve Cambridge English kuruluşlarının tescilli markasıdır ve bu kuruluşlar bu uygulamayı desteklemez ve bu uygulamayla bağlantılı değildir. Sınav formatı ayrıntıları değişebilir; güvenmeden önce güncel formatı her zaman ielts.org adresinden doğrulayın. Buradaki dinleme görevleri transkript tabanlı okuma pratiğidir; bu uygulamada ses yoktur.",
+  "disclaimerBody": "IELTS Prep, RoidNet tarafından IELTS sınavı tarzında yazılmış özgün pratik soruları içerir. Bunlar resmi IELTS soruları DEĞİLDİR. IELTS; British Council, IDP: IELTS Australia ve Cambridge English kuruluşlarının tescilli markasıdır ve bu kuruluşlar bu uygulamayı desteklemez ve bu uygulamayla bağlantılı değildir. Sınav formatı ayrıntıları değişebilir; güvenmeden önce güncel formatı her zaman ielts.org adresinden doğrulayın. Dinleme görevleri yazılı transkript kullanır; kayıtlı ses dosyası yoktur. Cihazınızın sesi soruları sesli okuyabilir.",
   "disclaimerTitle": "Hakkında ve sorumluluk reddi",
   "done": "Bitti",
   "doneN": "{n} tamamlandı",
@@ -40,27 +40,27 @@
   "examStart": "Sınavı başlat",
   "examSubtitle": "Süreli, sona kadar geri bildirim yok. Ücretsiz plan açık sorularınızı kullanır.",
   "examSuffix": "sınavı",
-  "examTitle": "Sınav simülatörü",
+  "examTitle": "Deneme sınavı kapısı",
   "explanation": "Açıklama",
   "finishQuiz": "Bitir",
   "goalPlan": "Günde {n} soru çözerek {total} sorunun tamamını yaklaşık {days} günde bitirirsiniz.",
   "goalSub": "Küçük bir günlük alışkanlık, son dakika telaşından daha iyi sonuç verir.",
   "goalTitle": "Günlük hedef seçin",
-  "homeCategories": "Kategoriye göre çalış",
+  "homeCategories": "Beceri rotanız",
   "homeContinue": "Devam et",
   "homeDailyGoal": "Günlük hedef",
   "homeDailyProgress": "Bugün {done} / {goal}",
-  "homeGreeting": "IELTS bandınızı yükseltmeye hazır mısınız?",
+  "homeGreeting": "Dil yolculuğunuz",
   "homeOfBank": "{total} sorudan {done} tanesi yanıtlandı",
-  "homePassChance": "Geçme şansı tahmini",
-  "homePassChanceNeed": "Geçme şansınızı görmek için 20 soru yanıtlayın",
+  "homePassChance": "Band hazırlık tahmini",
+  "homePassChanceNeed": "Hazırlığınızı görmek için 20 soru yanıtlayın",
   "homePassChanceNote": "Doğruluk oranınıza ve soru bankasının ne kadarını bitirdiğinize göre hesaplanır. Bir tahmindir, kesin öngörü değildir.",
   "homeQuickBookmarks": "Yer imleri",
   "homeQuickDaily": "Günün sorusu",
   "homeQuickExam": "Sınav simülatörü",
   "homeQuickMissed": "Yanlış yapılanlar",
   "homeQuickSearch": "Ara",
-  "homeReadiness": "Hazırlık düzeyi",
+  "homeReadiness": "Yolculuk ilerlemesi",
   "homeStreak": "{n} günlük seri",
   "keepGoing": "Böyle devam edin",
   "langSystem": "Cihaz dili",
@@ -79,8 +79,8 @@
   "paywallB4": "Her şey çevrimdışı çalışır",
   "paywallLimitTitle": "Bu kısım ücretsiz planda kilitli",
   "paywallResultTitle": "Bir sonraki deneme sınavına hazır mısınız?",
-  "paywallSub": "Ücretsiz plan her bölümün %35'ini açar. Pro her şeyi açar ve reklamları kaldırır.",
-  "paywallTitle": "Sınavınız için her şeyin kilidini açın",
+  "paywallSub": "Ücretsiz plan her becerinin %35ini açar. Pro her istasyonu açar ve reklamları kaldırır.",
+  "paywallTitle": "Rotanın tamamını açın",
   "perMonth": "ayda {price}",
   "perWeek": "haftada {price}",
   "planLifetimeNote": "Tek ödeme, sonsuza dek sizin",
@@ -96,7 +96,7 @@
   "practiceMissed": "Daha önce yanlış yapılanlar",
   "practiceStart": "Pratiği başlat",
   "practiceTileSub": "{n} soru · {a}/{n} tamamlandı · {m} yanlış",
-  "practiceTitle": "Pratik",
+  "practiceTitle": "Beceri istasyonları",
   "practiceUnseen": "Yalnızca görülmeyenler",
   "pressBackAgain": "Çıkmak için tekrar geriye basın",
   "proActive": "Pro etkin",
@@ -107,7 +107,7 @@
   "questionsEnglishNote": "Sorular gerçek sınavdaki gibi İngilizcedir. Açıklamalar Türkçe olarak da mevcuttur.",
   "quitQuiz": "Oturum bitirilsin mi?",
   "quitQuizBody": "Bu oturumdaki ilerlemeniz kaybolacak.",
-  "readAloud": "Sesli oku (Pro)",
+  "readAloud": "Sesli oku",
   "reminderAt": "Her gün {t} saatinde",
   "reminderBody": "Bugün birkaç IELTS sorusu serinizi canlı tutar.",
   "reminderDenied": "Bildirimler engellendi. Hatırlatıcıları kullanmak için sistem ayarlarından izin verin.",
@@ -120,7 +120,7 @@
   "resultsBackHome": "Ana sayfaya dön",
   "resultsFailed": "Pratik yapmaya devam edin",
   "resultsNewSession": "Yeni oturum",
-  "resultsPassed": "Geçtiniz",
+  "resultsPassed": "İyi ilerleme",
   "resultsPct": "%{pct}",
   "resultsRetryMissed": "Yanlışları tekrar dene",
   "resultsReview": "Cevapları incele",
@@ -157,7 +157,7 @@
   "smartEmpty": "Henüz burada bir şey yok. Önce birkaç soru yanıtlayın.",
   "smartHard": "Zor sorular",
   "smartHardSub": "En sık yanlış yaptığınız sorular",
-  "smartModes": "Hızlı modlar",
+  "smartModes": "Rotada kısayollar",
   "smartRandom": "Rastgele 20",
   "smartRandomSub": "Her kategoriden karışık sorular",
   "smartSaved": "Kaydedilen sorular",
@@ -176,7 +176,7 @@
   "suffixMissed": "yanlış",
   "suffixNew": "yeni",
   "tabExam": "Sınav",
-  "tabHome": "Ana Sayfa",
+  "tabHome": "Yolculuk",
   "tabPractice": "Pratik",
   "tabReview": "Tekrar",
   "tabSettings": "Ayarlar",
@@ -188,18 +188,18 @@
   "translatedNote": "Uygulama ve açıklamalar Türkçeye çevrilmiştir. Sorular ve cevap seçenekleri gerçek sınavdaki gibi İngilizce kalır.",
   "version": "Sürüm {v}",
   "website": "Web sitesi",
-  "welcomeB1": "Özgün IELTS tarzı sorular, her birinin Türkçe açıklaması var",
-  "welcomeB2": "Band bazlı kelime listeleri",
-  "welcomeB3": "Süreli okuma ve transkript tabanlı dinleme görevleri",
+  "welcomeB1": "Dinleme, Okuma, Yazma ve Konuşma istasyonları",
+  "welcomeB2": "Temeliniz için kelime ve dilbilgisi",
+  "welcomeB3": "Özgün pratik soruları, açıklamalarıyla",
   "welcomeOffer": "Tek seferlik hoş geldin teklifi",
-  "welcomeSub": "Her soru için Türkçe açıklamalarla pratik yapın.",
-  "welcomeTitle": "IELTS bandınızı yükseltin",
+  "welcomeSub": "Dört beceri, tek rota. Kısa adımlar, net ilerleme, her soruda açıklama.",
+  "welcomeTitle": "Dil yolculuğunuza başlayın",
   "wrongAnswer": "Yanlış",
   "tagline": "Türkçe açıklamalı IELTS pratiği: band bazlı kelimeler, okuma, dinleme, dilbilgisi.",
   "cat_vocabulary": "Kelime Bilgisi",
   "cat_reading": "Okuma",
   "cat_grammar": "Dilbilgisi ve Kullanım",
-  "cat_listening": "Dinleme (Transkript)",
+  "cat_listening": "Dinleme",
   "cat_writing": "Yazma",
   "cat_speaking": "Konuşma",
   "bandTitle": "Band puanı hesaplayıcı",
@@ -220,7 +220,7 @@
   "rewardedThanks": "Tamam. +10 soru açıldı.",
   "rewardedFailed": "Video bitmedi. Hiçbir şey açılmadı. Tekrar dene.",
   "adLabel": "Reklam",
-  "discountTitle": "Size özel fiyat",
+  "discountTitle": "Yolculuğunuz için özel fiyat",
   "discountSub": "Aynı Pro, daha düşük fiyat. Bu teklifi bir kez görürsünüz.",
   "plan_pro_yearly_discount": "Yıllık - özel fiyat",
   "plan_pro_lifetime_discount": "Ömür boyu - özel fiyat",
@@ -242,5 +242,50 @@
   "roidnetDev": "Geliştirici: RoidNet",
   "roidnetContact": "WhatsApp ile bize ulaşın",
   "roidnetWebsite": "Web sitesi",
-  "roidnetVersion": "Sürüm"
+  "roidnetVersion": "Sürüm",
+  "journeySub": "Rotayı izleyin: dinleyin, okuyun, yazın, konuşun. Her seferinde küçük bir adım.",
+  "baseTitle": "Temelinizi kurun",
+  "dailyTicket": "Bugün rotanızda",
+  "freeOpenOf": "Ücretsiz açık: {total} sorudan {open} tanesi",
+  "@freeOpenOf": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      },
+      "open": {
+        "type": "String"
+      }
+    }
+  },
+  "independentNote": "Bağımsız pratik uygulaması. IELTS, British Council, IDP veya Cambridge English ile bağlantılı değildir.",
+  "readAloudFailed": "Cihazınız bunu sesli okuyamadı. Metni kendiniz okuyabilirsiniz.",
+  "targetBandLabel": "Hedef Band {band}",
+  "@targetBandLabel": {
+    "placeholders": {
+      "band": {
+        "type": "String"
+      }
+    }
+  },
+  "catSub_listening": "Transkript görevleri + cihaz sesi",
+  "catSub_reading": "Kısa metinler, net sorular",
+  "catSub_writing": "Görev 1 ve Görev 2, adım adım",
+  "catSub_speaking": "Bölüm 1-3, basit cevaplar",
+  "catSub_vocabulary": "Band bazlı kelimeler",
+  "catSub_grammar": "Basit kurallar, net örnekler",
+  "stationOpen": "İstasyonu aç",
+  "journeyDoneToday": "Bugün {done} / {goal} · {streak} günlük seri",
+  "@journeyDoneToday": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "goal": {
+        "type": "String"
+      },
+      "streak": {
+        "type": "String"
+      }
+    }
+  }
 }

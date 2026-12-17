@@ -6,6 +6,7 @@ import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/l10n/explanation_text.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/widgets/language_journey_art.dart';
 import '../../core/ads/fullscreen_ads.dart';
 import 'session.dart';
 
@@ -36,10 +37,10 @@ class ResultsPage extends ConsumerWidget {
               padding: const EdgeInsets.all(20),
               child: Column(
                 children: [
-                  Icon(
-                    passed ? Icons.emoji_events : Icons.refresh,
-                    size: 56,
-                    color: passed ? AppColors.correct(context) : AppColors.warning(context),
+                  BandRings(
+                    fraction: total == 0 ? 0 : correct / total,
+                    label: '$pct%',
+                    size: 132,
                   ),
                   const SizedBox(height: 8),
                   Text(

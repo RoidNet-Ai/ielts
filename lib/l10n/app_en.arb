@@ -28,7 +28,7 @@
   "date_soon": "Within 2 weeks",
   "developedBy": "Developed by RoidNet",
   "disclaimerAccept": "I understand",
-  "disclaimerBody": "IELTS Prep contains original practice questions written by RoidNet in the style of the IELTS test. They are NOT official IELTS questions. IELTS is a registered trademark of the British Council, IDP: IELTS Australia and Cambridge English, which do not endorse and are not affiliated with this app. Test format details change; always verify the current format at ielts.org before relying on them. Listening tasks here are transcript-based reading practice - this app has no audio.",
+  "disclaimerBody": "IELTS Prep contains original practice questions written by RoidNet in the style of the IELTS test. They are NOT official IELTS questions. IELTS is a registered trademark of the British Council, IDP: IELTS Australia and Cambridge English, which do not endorse and are not affiliated with this app. Test format details change; always verify the current format at ielts.org before relying on them. Listening tasks use written transcripts; there are no recorded audio files. Your device voice can read questions aloud.",
   "disclaimerTitle": "About & disclaimer",
   "done": "Done",
   "doneN": "{n} done",
@@ -61,7 +61,7 @@
   "examStart": "Start exam",
   "examSubtitle": "Timed, no feedback until the end. Free plan uses your open questions.",
   "examSuffix": "exam",
-  "examTitle": "Exam simulator",
+  "examTitle": "Mock exam gate",
   "explanation": "Explanation",
   "finishQuiz": "Finish",
   "goalPlan": "{n} questions a day covers all {total} questions in about {days} days.",
@@ -80,7 +80,7 @@
   },
   "goalSub": "A small daily habit beats a last-minute cram.",
   "goalTitle": "Pick a daily goal",
-  "homeCategories": "Study by category",
+  "homeCategories": "Your skill route",
   "homeContinue": "Continue",
   "homeDailyGoal": "Daily goal",
   "homeDailyProgress": "{done} / {goal} today",
@@ -94,7 +94,7 @@
       }
     }
   },
-  "homeGreeting": "Ready to raise your IELTS band?",
+  "homeGreeting": "Your language journey",
   "homeOfBank": "{done} of {total} questions answered",
   "@homeOfBank": {
     "placeholders": {
@@ -106,15 +106,15 @@
       }
     }
   },
-  "homePassChance": "Pass chance estimate",
-  "homePassChanceNeed": "Answer 20 questions to see your pass chance",
+  "homePassChance": "Band readiness estimate",
+  "homePassChanceNeed": "Answer 20 questions to see your band readiness",
   "homePassChanceNote": "Based on your accuracy and how much of the bank you covered. An estimate, not a prediction.",
   "homeQuickBookmarks": "Bookmarks",
   "homeQuickDaily": "Question of the day",
   "homeQuickExam": "Exam simulator",
   "homeQuickMissed": "Missed questions",
   "homeQuickSearch": "Search",
-  "homeReadiness": "Readiness",
+  "homeReadiness": "Journey progress",
   "homeStreak": "{n}-day streak",
   "@homeStreak": {
     "placeholders": {
@@ -140,8 +140,8 @@
   "paywallB4": "Everything works offline",
   "paywallLimitTitle": "This part is locked in the free plan",
   "paywallResultTitle": "Ready for the next mock exam?",
-  "paywallSub": "Free opens 35% of every section. Pro opens everything and removes ads.",
-  "paywallTitle": "Unlock everything for your test",
+  "paywallSub": "Free opens 35% of every skill. Pro opens every station and removes ads.",
+  "paywallTitle": "Open the whole route",
   "perMonth": "{price} per month",
   "@perMonth": {
     "placeholders": {
@@ -184,7 +184,7 @@
       }
     }
   },
-  "practiceTitle": "Practice",
+  "practiceTitle": "Skill stations",
   "practiceUnseen": "Unseen only",
   "pressBackAgain": "Press back again to exit",
   "proActive": "Pro is active",
@@ -212,7 +212,7 @@
   "questionsEnglishNote": "Questions are in English, like the real test. Explanations are available in Arabic.",
   "quitQuiz": "End session?",
   "quitQuizBody": "Your progress in this session will be lost.",
-  "readAloud": "Read aloud (Pro)",
+  "readAloud": "Read aloud",
   "reminderAt": "Every day at {t}",
   "@reminderAt": {
     "placeholders": {
@@ -232,7 +232,7 @@
   "resultsBackHome": "Back to home",
   "resultsFailed": "Keep practicing",
   "resultsNewSession": "New session",
-  "resultsPassed": "You passed",
+  "resultsPassed": "Good progress",
   "resultsPct": "{pct}%",
   "@resultsPct": {
     "placeholders": {
@@ -300,7 +300,7 @@
   "smartEmpty": "Nothing here yet. Answer some questions first.",
   "smartHard": "Hard questions",
   "smartHardSub": "Questions you get wrong most often",
-  "smartModes": "Quick modes",
+  "smartModes": "Shortcuts on the route",
   "smartRandom": "Random 20",
   "smartRandomSub": "Mixed questions from every category",
   "smartSaved": "Saved questions",
@@ -319,7 +319,7 @@
   "suffixMissed": "missed",
   "suffixNew": "new",
   "tabExam": "Exam",
-  "tabHome": "Home",
+  "tabHome": "Journey",
   "tabPractice": "Practice",
   "tabReview": "Review",
   "tabSettings": "Settings",
@@ -345,18 +345,18 @@
     }
   },
   "website": "Website",
-  "welcomeB1": "Original IELTS-style questions, every one explained in Arabic too",
-  "welcomeB2": "Vocabulary by band with Arabic meanings",
-  "welcomeB3": "Timed reading and transcript-based listening tasks",
+  "welcomeB1": "Listening, Reading, Writing and Speaking stations",
+  "welcomeB2": "Vocabulary and grammar to build your base",
+  "welcomeB3": "Original practice questions, explained in Arabic too",
   "welcomeOffer": "One-time welcome offer",
-  "welcomeSub": "Practice with Arabic explanations for every question.",
-  "welcomeTitle": "Raise your IELTS band",
+  "welcomeSub": "Four skills, one route. Short steps, clear progress, Arabic help on every question.",
+  "welcomeTitle": "Start your language journey",
   "wrongAnswer": "Incorrect",
   "tagline": "IELTS practice with Arabic explanations: vocabulary by band, reading, listening, grammar.",
   "cat_vocabulary": "Vocabulary",
   "cat_reading": "Reading",
   "cat_grammar": "Grammar & Use",
-  "cat_listening": "Listening (Transcript)",
+  "cat_listening": "Listening",
   "cat_writing": "Writing",
   "cat_speaking": "Speaking",
   "bandTitle": "Band score estimator",
@@ -394,7 +394,7 @@
   "rewardedThanks": "Done. +10 questions are open now.",
   "rewardedFailed": "The video did not finish. Nothing was opened. Try again.",
   "adLabel": "Ad",
-  "discountTitle": "A special price for you",
+  "discountTitle": "A special price for your journey",
   "discountSub": "Same Pro, lower price. You see this offer once.",
   "plan_pro_yearly_discount": "Yearly - special price",
   "plan_pro_lifetime_discount": "Lifetime - special price",
@@ -423,5 +423,50 @@
   "roidnetDev": "Developed by RoidNet",
   "roidnetContact": "Contact us on WhatsApp",
   "roidnetWebsite": "Website",
-  "roidnetVersion": "Version"
+  "roidnetVersion": "Version",
+  "journeySub": "Follow the route: listen, read, write, speak. One small step at a time.",
+  "baseTitle": "Build your base",
+  "dailyTicket": "Today on your route",
+  "freeOpenOf": "Free open: {open} of {total} questions",
+  "@freeOpenOf": {
+    "placeholders": {
+      "open": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "independentNote": "Independent practice app. Not affiliated with IELTS, the British Council, IDP or Cambridge English.",
+  "readAloudFailed": "Could not read this aloud on your device. You can still read the text.",
+  "targetBandLabel": "Target Band {band}",
+  "@targetBandLabel": {
+    "placeholders": {
+      "band": {
+        "type": "String"
+      }
+    }
+  },
+  "catSub_listening": "Transcript tasks + device voice reading",
+  "catSub_reading": "Short passages, clear questions",
+  "catSub_writing": "Task 1 and Task 2, step by step",
+  "catSub_speaking": "Parts 1 to 3, simple answers",
+  "catSub_vocabulary": "Words by band, Arabic meanings",
+  "catSub_grammar": "Simple rules, clear examples",
+  "stationOpen": "Open station",
+  "journeyDoneToday": "{done} / {goal} today · {streak}-day streak",
+  "@journeyDoneToday": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "goal": {
+        "type": "String"
+      },
+      "streak": {
+        "type": "String"
+      }
+    }
+  }
 }

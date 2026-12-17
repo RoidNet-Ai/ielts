@@ -28,7 +28,7 @@
   "date_soon": "خلال أسبوعين",
   "developedBy": "تطوير RoidNet",
   "disclaimerAccept": "فهمت",
-  "disclaimerBody": "يحتوي IELTS Prep على أسئلة تدريب أصلية كتبتها RoidNet بأسلوب اختبار IELTS. ليست أسئلة IELTS رسمية. IELTS علامة تجارية مسجلة للمجلس الثقافي البريطاني وIDP: IELTS Australia وCambridge English، وهي جهات لا تدعم هذا التطبيق ولا تنتسب إليه. تفاصيل صيغة الاختبار تتغير؛ تحقق دائما من الصيغة الحالية على ielts.org. مهام الاستماع هنا مبنية على نص مكتوب - لا يحتوي هذا التطبيق على تسجيلات صوتية.",
+  "disclaimerBody": "يحتوي IELTS Prep على أسئلة تدريب أصلية كتبتها RoidNet بأسلوب اختبار IELTS. ليست أسئلة IELTS رسمية. IELTS علامة تجارية مسجلة للمجلس الثقافي البريطاني وIDP: IELTS Australia وCambridge English، وهي جهات لا تدعم هذا التطبيق ولا تنتسب إليه. تفاصيل صيغة الاختبار تتغير؛ تحقق دائمًا من الصيغة الحالية على ielts.org. مهام الاستماع مبنية على نص مكتوب، ولا توجد تسجيلات صوتية. يمكن لصوت جهازك قراءة الأسئلة بصوت عالٍ.",
   "disclaimerTitle": "حول التطبيق وإخلاء المسؤولية",
   "done": "تم",
   "doneN": "أُنجز {n}",
@@ -40,27 +40,27 @@
   "examStart": "ابدأ الاختبار",
   "examSubtitle": "مؤقّت، بلا تصحيح حتى النهاية. الخطة المجانية تستخدم أسئلتك المفتوحة.",
   "examSuffix": "اختبار",
-  "examTitle": "محاكي الاختبار",
+  "examTitle": "بوابة الاختبار التجريبي",
   "explanation": "الشرح",
   "finishQuiz": "إنهاء",
   "goalPlan": "{n} سؤالاً يومياً تغطي كل الأسئلة وعددها {total} في نحو {days} يوماً.",
   "goalSub": "عادة يومية صغيرة أفضل من مذاكرة اللحظة الأخيرة.",
   "goalTitle": "اختر هدفاً يومياً",
-  "homeCategories": "الدراسة حسب القسم",
+  "homeCategories": "طريق المهارات",
   "homeContinue": "متابعة",
   "homeDailyGoal": "الهدف اليومي",
   "homeDailyProgress": "{done} / {goal} اليوم",
-  "homeGreeting": "مستعد لرفع درجتك في IELTS؟",
+  "homeGreeting": "رحلتك في اللغة",
   "homeOfBank": "أجبت عن {done} من {total} سؤالاً",
-  "homePassChance": "تقدير فرصة النجاح",
-  "homePassChanceNeed": "أجب عن 20 سؤالاً لترى فرصة نجاحك",
+  "homePassChance": "تقدير الجاهزية للدرجة",
+  "homePassChanceNeed": "أجب عن 20 سؤالًا لترى تقدير جاهزيتك",
   "homePassChanceNote": "يعتمد على دقتك ومقدار ما غطيته من بنك الأسئلة. تقدير وليس توقعاً.",
   "homeQuickBookmarks": "المحفوظة",
   "homeQuickDaily": "سؤال اليوم",
   "homeQuickExam": "محاكي الاختبار",
   "homeQuickMissed": "الأسئلة الخاطئة",
   "homeQuickSearch": "بحث",
-  "homeReadiness": "الجاهزية",
+  "homeReadiness": "تقدم الرحلة",
   "homeStreak": "سلسلة {n} يوماً",
   "keepGoing": "واصل",
   "langSystem": "لغة الجهاز",
@@ -79,8 +79,8 @@
   "paywallB4": "كل شيء يعمل دون اتصال",
   "paywallLimitTitle": "هذا الجزء مقفل في الخطة المجانية",
   "paywallResultTitle": "هل أنت جاهز للاختبار التجريبي التالي؟",
-  "paywallSub": "المجاني يفتح 35% من كل قسم. وPro يفتح كل شيء ويزيل الإعلانات.",
-  "paywallTitle": "افتح كل شيء لاختبارك",
+  "paywallSub": "المجاني يفتح 35% من كل مهارة. وPro يفتح كل المحطات ويزيل الإعلانات.",
+  "paywallTitle": "افتح الطريق كاملًا",
   "perMonth": "{price} شهرياً",
   "perWeek": "{price} أسبوعياً",
   "planLifetimeNote": "دفعة واحدة، وهو لك للأبد",
@@ -96,7 +96,7 @@
   "practiceMissed": "التي أخطأت فيها سابقاً",
   "practiceStart": "ابدأ التدريب",
   "practiceTileSub": "{n} سؤالاً  ·  أُنجز {a}/{n}  ·  {m} خاطئة",
-  "practiceTitle": "التدريب",
+  "practiceTitle": "محطات المهارات",
   "practiceUnseen": "غير المعروضة فقط",
   "pressBackAgain": "اضغط رجوع مرة أخرى للخروج",
   "proActive": "Pro مفعّل",
@@ -107,7 +107,7 @@
   "questionsEnglishNote": "الأسئلة بالإنجليزية كما في الاختبار الحقيقي. الشروح متوفرة بالعربية.",
   "quitQuiz": "إنهاء الجلسة؟",
   "quitQuizBody": "سيضيع تقدمك في هذه الجلسة.",
-  "readAloud": "قراءة بصوت عالٍ (Pro)",
+  "readAloud": "اقرأ بصوت عالٍ",
   "reminderAt": "كل يوم الساعة {t}",
   "reminderBody": "بضعة أسئلة IELTS اليوم تحافظ على سلسلتك.",
   "reminderDenied": "الإشعارات محظورة. اسمح بها من إعدادات النظام لاستخدام التذكيرات.",
@@ -120,7 +120,7 @@
   "resultsBackHome": "العودة إلى الرئيسية",
   "resultsFailed": "واصل التدريب",
   "resultsNewSession": "جلسة جديدة",
-  "resultsPassed": "لقد نجحت",
+  "resultsPassed": "تقدم جيد",
   "resultsPct": "{pct}%",
   "resultsRetryMissed": "أعد الخاطئة",
   "resultsReview": "مراجعة الإجابات",
@@ -157,7 +157,7 @@
   "smartEmpty": "لا شيء هنا بعد. أجب عن بعض الأسئلة أولاً.",
   "smartHard": "الأسئلة الصعبة",
   "smartHardSub": "الأسئلة التي تخطئ فيها أكثر",
-  "smartModes": "أوضاع سريعة",
+  "smartModes": "اختصارات على الطريق",
   "smartRandom": "عشوائي 20",
   "smartRandomSub": "أسئلة متنوعة من كل الأقسام",
   "smartSaved": "الأسئلة المحفوظة",
@@ -176,7 +176,7 @@
   "suffixMissed": "خاطئة",
   "suffixNew": "جديدة",
   "tabExam": "الاختبار",
-  "tabHome": "الرئيسية",
+  "tabHome": "رحلتي",
   "tabPractice": "التدريب",
   "tabReview": "المراجعة",
   "tabSettings": "الإعدادات",
@@ -188,18 +188,18 @@
   "translatedNote": "التطبيق والشروح مترجمة إلى العربية. الأسئلة والخيارات تبقى بالإنجليزية كما في الاختبار الحقيقي.",
   "version": "الإصدار {v}",
   "website": "الموقع",
-  "welcomeB1": "أسئلة أصلية بأسلوب IELTS مع شرح بالعربية لكل سؤال",
-  "welcomeB2": "مفردات حسب المستوى مع معانيها بالعربية",
-  "welcomeB3": "قراءة مؤقتة ومهام استماع مبنية على نص مكتوب",
+  "welcomeB1": "محطات الاستماع والقراءة والكتابة والتحدث",
+  "welcomeB2": "مفردات وقواعد لبناء أساسك",
+  "welcomeB3": "أسئلة تدريب أصلية مع شرح بالعربية",
   "welcomeOffer": "عرض ترحيبي لمرة واحدة",
-  "welcomeSub": "تدريب مع شرح بالعربية لكل سؤال.",
-  "welcomeTitle": "ارفع درجتك في IELTS",
+  "welcomeSub": "أربع مهارات في طريق واحد. خطوات قصيرة وتقدم واضح وشرح بالعربية لكل سؤال.",
+  "welcomeTitle": "ابدأ رحلتك في اللغة",
   "wrongAnswer": "خطأ",
   "tagline": "تدريب IELTS مع شروح بالعربية: مفردات حسب المستوى وقراءة واستماع وقواعد.",
   "cat_vocabulary": "المفردات",
   "cat_reading": "القراءة",
   "cat_grammar": "القواعد والاستخدام",
-  "cat_listening": "الاستماع (نص مكتوب)",
+  "cat_listening": "الاستماع",
   "cat_writing": "الكتابة",
   "cat_speaking": "التحدث",
   "bandTitle": "مقدّر درجة الباند",
@@ -220,7 +220,7 @@
   "rewardedThanks": "تم. فُتحت +10 أسئلة الآن.",
   "rewardedFailed": "لم يكتمل الفيديو. لم يُفتح شيء. حاول مرة أخرى.",
   "adLabel": "إعلان",
-  "discountTitle": "سعر خاص لك",
+  "discountTitle": "سعر خاص لرحلتك",
   "discountSub": "نفس Pro بسعر أقل. ترى هذا العرض مرة واحدة.",
   "plan_pro_yearly_discount": "سنوي - سعر خاص",
   "plan_pro_lifetime_discount": "مدى الحياة - سعر خاص",
@@ -242,5 +242,50 @@
   "roidnetDev": "تطوير RoidNet",
   "roidnetContact": "تواصل معنا عبر واتساب",
   "roidnetWebsite": "الموقع الإلكتروني",
-  "roidnetVersion": "الإصدار"
+  "roidnetVersion": "الإصدار",
+  "journeySub": "اتبع الطريق: استمع، اقرأ، اكتب، تحدث. خطوة صغيرة في كل مرة.",
+  "baseTitle": "ابنِ أساسك",
+  "dailyTicket": "اليوم على طريقك",
+  "freeOpenOf": "المفتوح مجانًا: {open} من {total} سؤال",
+  "@freeOpenOf": {
+    "placeholders": {
+      "open": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "independentNote": "تطبيق تدريب مستقل. لا ينتمي إلى IELTS أو المجلس الثقافي البريطاني أو IDP أو Cambridge English.",
+  "readAloudFailed": "لم يستطع جهازك قراءة هذا بصوت عالٍ. يمكنك قراءة النص بنفسك.",
+  "targetBandLabel": "الهدف Band {band}",
+  "@targetBandLabel": {
+    "placeholders": {
+      "band": {
+        "type": "String"
+      }
+    }
+  },
+  "catSub_listening": "مهام نص مكتوب + قراءة بصوت الجهاز",
+  "catSub_reading": "نصوص قصيرة وأسئلة واضحة",
+  "catSub_writing": "المهمة 1 والمهمة 2 خطوة بخطوة",
+  "catSub_speaking": "الأجزاء 1 إلى 3 وإجابات بسيطة",
+  "catSub_vocabulary": "كلمات حسب المستوى ومعانيها بالعربية",
+  "catSub_grammar": "قواعد بسيطة وأمثلة واضحة",
+  "stationOpen": "افتح المحطة",
+  "journeyDoneToday": "اليوم: {done} من {goal} · سلسلة {streak} يوم",
+  "@journeyDoneToday": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "goal": {
+        "type": "String"
+      },
+      "streak": {
+        "type": "String"
+      }
+    }
+  }
 }

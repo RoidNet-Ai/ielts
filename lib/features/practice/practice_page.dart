@@ -12,6 +12,8 @@ import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/config/app_config.dart';
+import '../../core/theme/app_theme.dart';
+import '../../core/widgets/language_journey_art.dart';
 import '../quiz/session.dart';
 
 /// Category list with per-category mode choice (all / unseen / missed).
@@ -26,11 +28,11 @@ class PracticePage extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+          const RouteLine(stops: 6),
           const _SmartModes(),
+          const NativeAdTile(),
           const SizedBox(height: 8),
           for (final c in cats) _PracticeTile(category: c),
-          const SizedBox(height: 8),
-          const NativeAdTile(),
         ],
       ),
     );
@@ -93,9 +95,24 @@ class _PracticeTile extends ConsumerWidget {
     final answered =
         questions.where((q) => progress.attempts.containsKey(q.id)).length;
 
+    final motif = switch (category.id) {
+      'listening' => SkillMotif.waves,
+      'reading' => SkillMotif.passage,
+      'writing' => SkillMotif.writing,
+      'speaking' => SkillMotif.speech,
+      'vocabulary' => SkillMotif.words,
+      _ => SkillMotif.grammar,
+    };
     return Card(
       child: ExpansionTile(
-        title: Text(context.cat(category.id, category.title)),
+        leading: SkillMotifArt(
+          motif: motif,
+          color: category.id == 'writing' || category.id == 'grammar'
+              ? AppColors.brick
+              : AppColors.ocean,
+        ),
+        title: Text(context.cat(category.id, category.title),
+            style: Theme.of(context).textTheme.titleMedium),
         subtitle: Text(
           pro
               ? context.tr('allOpenPro')
@@ -277,13 +294,27 @@ class _SmartModes extends ConsumerWidget {
         2;
 
     Widget tile(IconData icon, String title, String sub, VoidCallback onTap) {
-      return Card(
-        child: ListTile(
-          leading: Icon(icon, color: Theme.of(context).colorScheme.primary),
-          title: Text(title),
-          subtitle: Text(sub),
-          trailing: const Icon(Icons.chevron_right),
-          onTap: onTap,
+      return SizedBox(
+        width: 168,
+        child: Card(
+          child: InkWell(
+            borderRadius: BorderRadius.circular(24),
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsets.all(14),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(icon, color: AppColors.brick, size: 30),
+                  const SizedBox(height: 8),
+                  Text(title,
+                      style: Theme.of(context).textTheme.titleSmall),
+                  const SizedBox(height: 4),
+                  Text(sub, style: Theme.of(context).textTheme.bodySmall),
+                ],
+              ),
+            ),
+          ),
         ),
       );
     }
@@ -296,20 +327,25 @@ class _SmartModes extends ConsumerWidget {
           style: Theme.of(context).textTheme.titleMedium,
         ),
         const SizedBox(height: 8),
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
         tile(
           Icons.shuffle,
           context.tr('smartRandom'),
           context.tr('smartRandomSub'),
           () => _go(context, context.tr('smartRandom'), _take(all, 20)),
         ),
-        const SizedBox(height: 8),
+        const SizedBox(width: 10),
         tile(
           Icons.whatshot_outlined,
           context.tr('smartHard'),
           context.tr('smartHardSub'),
           () => _go(context, context.tr('smartHard'), hard()),
         ),
-        const SizedBox(height: 8),
+        const SizedBox(width: 10),
         tile(
           Icons.bookmark_outline,
           context.tr('smartSaved'),
@@ -321,7 +357,7 @@ class _SmartModes extends ConsumerWidget {
               ..shuffle()),
           ),
         ),
-        const SizedBox(height: 8),
+        const SizedBox(width: 10),
         tile(
           badge ? Icons.military_tech : Icons.bolt_outlined,
           context.tr('smartChallenge'),
@@ -335,7 +371,7 @@ class _SmartModes extends ConsumerWidget {
             timeLimitSec: 20 * AppConfig.examTimePerQuestionSec,
           ),
         ),
-        const SizedBox(height: 8),
+        const SizedBox(width: 10),
         tile(
           Icons.fact_check_outlined,
           context.tr('smartDiagnostic'),
@@ -346,6 +382,9 @@ class _SmartModes extends ConsumerWidget {
             _take(all, 30),
             mode: QuizMode.exam,
             timeLimitSec: 30 * AppConfig.examTimePerQuestionSec,
+          ),
+        ),
+            ],
           ),
         ),
         const SizedBox(height: 16),

@@ -261,6 +261,22 @@ extension Tr on BuildContext {
       'roidnetContact' => l.roidnetContact,
       'roidnetWebsite' => l.roidnetWebsite,
       'roidnetVersion' => l.roidnetVersion,
+      'journeySub' => l.journeySub,
+      'baseTitle' => l.baseTitle,
+      'dailyTicket' => l.dailyTicket,
+      'freeOpenOf' => l.freeOpenOf(a('open'), a('total')),
+      'independentNote' => l.independentNote,
+      'readAloudFailed' => l.readAloudFailed,
+      'targetBandLabel' => l.targetBandLabel(a('band')),
+      'catSub_listening' => l.catSub_listening,
+      'catSub_reading' => l.catSub_reading,
+      'catSub_writing' => l.catSub_writing,
+      'catSub_speaking' => l.catSub_speaking,
+      'catSub_vocabulary' => l.catSub_vocabulary,
+      'catSub_grammar' => l.catSub_grammar,
+      'stationOpen' => l.stationOpen,
+      'journeyDoneToday' =>
+          l.journeyDoneToday(a('done'), a('goal'), a('streak')),
       _ => key,
     };
   }

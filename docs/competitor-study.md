@@ -64,3 +64,16 @@ below the direct IELTS prep apps, while the free tier is larger:
 - Lifetime discount $34.99
 Product ids: pro_weekly, pro_monthly, pro_yearly, pro_yearly_discount,
 pro_lifetime, pro_lifetime_discount (qualified per store convention).
+
+## Distinct identity (2026-12-17)
+Owner flagged the six new apps looking like one template. This app now
+has its own language-journey identity, not a recolor: sky/ocean + light
+brick + white; an original speech-bubble globe icon (no official IELTS
+logo or artwork); home rebuilt as a route with four differently shaped
+skill stations (Listening sound waves, Reading passage lines, Writing
+ruled lines, Speaking speech bubbles), a daily boarding-pass ticket,
+band-score rings, and vocabulary/grammar base cards; journey
+onboarding and paywall; navigation renamed Journey/Practice/Exam/
+Review/Settings with globe/route/flight icons. Non-affiliation
+disclaimer is shown in onboarding flow, on Home, on the paywall, in
+Settings/About and in the store listing.

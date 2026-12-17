@@ -193,7 +193,8 @@ class _QuizPageState extends ConsumerState<QuizPage> {
           children: [
             LinearProgressIndicator(
               value: (_index + 1) / config.questions.length,
-              minHeight: 4,
+              minHeight: 8,
+              borderRadius: BorderRadius.circular(4),
             ),
             Expanded(
               child: ListView(
@@ -323,16 +324,34 @@ class _ChoiceTile extends StatelessWidget {
 
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
-      child: Material(
+      child: Semantics(
+        button: true,
+        label: 'Choice ${String.fromCharCode(65 + index)}',
+        child: Material(
         color: fill ?? Theme.of(context).colorScheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: const BorderRadius.only(
+          topLeft: Radius.circular(24),
+          topRight: Radius.circular(10),
+          bottomLeft: Radius.circular(10),
+          bottomRight: Radius.circular(24),
+        ),
         child: InkWell(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: const BorderRadius.only(
+            topLeft: Radius.circular(24),
+            topRight: Radius.circular(10),
+            bottomLeft: Radius.circular(10),
+            bottomRight: Radius.circular(24),
+          ),
           onTap: onTap,
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
             decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: const BorderRadius.only(
+                topLeft: Radius.circular(24),
+                topRight: Radius.circular(10),
+                bottomLeft: Radius.circular(10),
+                bottomRight: Radius.circular(24),
+              ),
               border: Border.all(
                 color: border ?? Theme.of(context).colorScheme.outlineVariant,
                 width: border != null ? 1.6 : 1,
@@ -340,7 +359,26 @@ class _ChoiceTile extends StatelessWidget {
             ),
             child: Row(
               children: [
-                Expanded(child: Text(text, textDirection: TextDirection.ltr)),
+                CircleAvatar(
+                  radius: 16,
+                  backgroundColor:
+                      Theme.of(context).colorScheme.primaryContainer,
+                  child: Text(
+                    String.fromCharCode(65 + index),
+                    style: TextStyle(
+                      fontWeight: FontWeight.bold,
+                      color: Theme.of(context).colorScheme.primary,
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Text(
+                    text,
+                    textDirection: TextDirection.ltr,
+                    style: Theme.of(context).textTheme.bodyLarge,
+                  ),
+                ),
                 if (icon != null) ...[
                   const SizedBox(width: 8),
                   Icon(icon,
@@ -350,6 +388,7 @@ class _ChoiceTile extends StatelessWidget {
               ],
             ),
           ),
+        ),
         ),
       ),
     );
