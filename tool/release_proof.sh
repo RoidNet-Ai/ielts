@@ -104,9 +104,10 @@ sleep 3
 shot 09_home_after_rewarded
 # Practice tab: native ad in list + locked counts.
 tap_text "Practice" || tap_xy 324 2240
-wait_log "AdsInit: native loaded" 90 "native loaded" || true
+sleep 3
 adb shell input swipe 540 1800 540 700 400; sleep 2
-adb shell input swipe 540 1800 540 700 400; sleep 3
+wait_log "AdsInit: native loaded" 60 "native loaded" || true
+sleep 3
 shot 10_practice_native
 # Locked entry: expand a station and open the Pro paywall, then close it.
 adb shell input swipe 540 700 540 1800 400; sleep 2
