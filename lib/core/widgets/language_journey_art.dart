@@ -290,10 +290,12 @@ class BandRings extends StatelessWidget {
     required this.fraction,
     required this.label,
     this.size = 118,
+    this.labelColor,
   });
   final double fraction;
   final String label;
   final double size;
+  final Color? labelColor;
 
   @override
   Widget build(BuildContext context) {
@@ -315,7 +317,7 @@ class BandRings extends StatelessWidget {
             label,
             textAlign: TextAlign.center,
             style: theme.textTheme.titleLarge?.copyWith(
-              color: theme.colorScheme.primary,
+              color: labelColor ?? theme.colorScheme.primary,
             ),
           ),
         ],

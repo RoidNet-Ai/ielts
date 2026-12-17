@@ -206,6 +206,7 @@ class _JourneyHero extends ConsumerWidget {
                 fraction: fraction,
                 label: '${(fraction * 100).round()}%',
                 size: 104,
+                labelColor: Colors.white,
               ),
               const SizedBox(width: 14),
               Expanded(

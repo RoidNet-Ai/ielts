@@ -274,7 +274,7 @@
   "catSub_vocabulary": "كلمات حسب المستوى ومعانيها بالعربية",
   "catSub_grammar": "قواعد بسيطة وأمثلة واضحة",
   "stationOpen": "افتح المحطة",
-  "journeyDoneToday": "{done} / {goal} اليوم · سلسلة {streak} يوم",
+  "journeyDoneToday": "اليوم: {done} من {goal} · سلسلة {streak} يوم",
   "@journeyDoneToday": {
     "placeholders": {
       "done": {

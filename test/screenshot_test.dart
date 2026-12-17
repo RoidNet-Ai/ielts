@@ -49,7 +49,23 @@ Future<void> _loadFonts() async {
 }
 
 ThemeData _withArabic(ThemeData t) => t.copyWith(
-    textTheme: t.textTheme.apply(fontFamilyFallback: const ['NotoNaskh']));
+      textTheme: t.textTheme.apply(
+        fontFamily: 'Roboto',
+        fontFamilyFallback: const ['NotoNaskh'],
+      ),
+      filledButtonTheme: FilledButtonThemeData(
+        style: t.filledButtonTheme.style?.copyWith(
+          textStyle: const WidgetStatePropertyAll(
+            TextStyle(
+              fontFamily: 'Roboto',
+              fontFamilyFallback: ['NotoNaskh'],
+              fontSize: 17,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+        ),
+      ),
+    );
 
 String _lang = 'en';
 Brightness _bright = Brightness.light;
