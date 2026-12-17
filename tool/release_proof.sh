@@ -201,7 +201,19 @@ if [ "$FOUND_DAILY" -eq 1 ]; then
   sleep 2; shot 13c_checked
   dump_ui; cp "$OUT/ui.xml" "$OUT/ui_checked.xml" || true
   if grep -qi 'Explanation' "$OUT/ui_checked.xml"; then echo "OK: explanation shown immediately after answer"; else adb shell input swipe 540 1600 540 800 400; sleep 2; dump_ui; cp "$OUT/ui.xml" "$OUT/ui_checked.xml" || true; grep -qi 'Explanation' "$OUT/ui_checked.xml" && echo "OK: explanation shown after scroll" || { echo "::error::explanation not shown after answer"; FAIL=1; }; fi
-  tap_text "Finish" || tap_text "Next" || tap_xy 540 2250
+  # All-questions set is long; answer through until results (Back to
+  # home appears), max 130 questions, then interstitial on leaving.
+  for q in $(seq 1 130); do
+    if tap_text "Finish"; then break; fi
+    dump_ui; cp "$OUT/ui.xml" "$OUT/ui_quiz.xml" || true
+    if grep -qi 'Back to home' "$OUT/ui_quiz.xml"; then break; fi
+    tap_text "Next" || tap_xy 540 2250
+    sleep 2
+    tap_text "Choice A" || adb shell input tap 540 1100
+    sleep 1
+    tap_text "Check" || tap_xy 540 2250
+    sleep 2
+  done
   sleep 3; shot 14_results
   # Back-to-home button can sit below the fold; scroll until tappable.
   # (Blind bottom tap hits the nav bar and bypasses the interstitial.)
