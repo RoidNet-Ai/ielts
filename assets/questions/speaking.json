@@ -15,6 +15,20 @@
    "sample": false
   },
   {
+   "id": "sp061",
+   "q": "Speaking criteria: which four are assessed?",
+   "choices": [
+    "Fluency and coherence, lexical resource, grammatical range and accuracy, pronunciation",
+    "Task achievement, coherence, lexical resource, grammar",
+    "Speed, accent, memory, handwriting",
+    "Vocabulary only, with no other marks"
+   ],
+   "answer": 0,
+   "explanation": "Speaking is marked on fluency and coherence, lexical resource, grammatical range and accuracy, and pronunciation, each equally weighted.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp002",
    "q": "Question: 'Do you enjoy cooking?' Which is the strongest Part 1 answer?",
    "choices": [
@@ -26,6 +40,20 @@
    "answer": 0,
    "explanation": "Direct answer + detail + personal reason. Arabic: جواب مباشر مع تفصيل",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp062",
+   "q": "Part 1: 'Do you like your hometown?' Which answer is strongest?",
+   "choices": [
+    "Yes.",
+    "Yes, I do. It is small but friendly, and I especially like the old market near the river.",
+    "My hometown is a place where I was born and it has houses and people and streets and shops and cars and trees.",
+    "I have memorised a paragraph about hometowns in general."
+   ],
+   "answer": 1,
+   "explanation": "Part 1 answers should be short but developed: answer, reason, detail. One word is too little; a memorised speech sounds unnatural.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -43,6 +71,20 @@
    "sample": false
   },
   {
+   "id": "sp063",
+   "q": "Part 2 cue card: 'Describe a journey you enjoyed.' Best opening?",
+   "choices": [
+    "Journeys are good and people travel a lot these days.",
+    "I will now answer the bullet points in order exactly.",
+    "I would like to talk about a train journey I took to the coast last spring.",
+    "A journey is when you go from one place to another place."
+   ],
+   "answer": 2,
+   "explanation": "A direct personal opening sets topic, time and place, helping fluency and coherence.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp004",
    "q": "The one minute of preparation before Part 2 is best used to:",
    "choices": [
@@ -54,6 +96,20 @@
    "answer": 0,
    "explanation": "Notes of key words keep the talk natural and on track. Arabic: كلمات مفتاحية",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp064",
+   "q": "Part 3: 'How will cities change in the future?' Strongest opening?",
+   "choices": [
+    "Cities change. Future cities. People cities work.",
+    "I do not know anything about cities at all.",
+    "In the past, my city was small and I lived there.",
+    "Cities will probably become denser, as more people move in for work, although green space may be protected better."
+   ],
+   "answer": 3,
+   "explanation": "Part 3 needs abstract discussion: prediction, reason and contrast, not only personal past stories.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -71,6 +127,20 @@
    "sample": false
   },
   {
+   "id": "sp065",
+   "q": "If you forget a word mid-answer, the best strategy is:",
+   "choices": [
+    "Paraphrase it in other words and keep speaking",
+    "Stop and stay silent until you remember",
+    "Repeat the last word many times",
+    "Switch to your first language"
+   ],
+   "answer": 0,
+   "explanation": "Paraphrasing when a word is missing shows lexical resource and protects fluency.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp006",
    "q": "Question: 'How has technology changed the way people work?' Which opening is strongest for Part 3?",
    "choices": [
@@ -82,6 +152,20 @@
    "answer": 0,
    "explanation": "A clear position plus an example beats vague fillers. Arabic: موقف واضح مع مثال",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp066",
+   "q": "Which answer develops a Part 1 question well? Q: 'Do you enjoy reading?'",
+   "choices": [
+    "Yes, reading.",
+    "Yes, particularly history books, because they help me understand how societies change.",
+    "Reading is reading and books are books for reading.",
+    "No. Next question please, examiner."
+   ],
+   "answer": 1,
+   "explanation": "Answer plus preference plus reason is the ideal Part 1 length and development.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -99,6 +183,20 @@
    "sample": false
   },
   {
+   "id": "sp067",
+   "q": "Pronunciation is assessed on:",
+   "choices": [
+    "Having a perfect British accent",
+    "Speaking as fast as possible",
+    "How easily the examiner can understand you, including stress and intonation",
+    "Sounding like a newsreader"
+   ],
+   "answer": 2,
+   "explanation": "Pronunciation means intelligibility: sounds, word stress, sentence stress and intonation. Accent itself is not penalised.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp008",
    "q": "Which is a good hesitation filler that sounds natural?",
    "choices": [
@@ -110,6 +208,20 @@
    "answer": 2,
    "explanation": "Buying time with a natural phrase keeps fluency marks safe. Arabic: عبارة كسب وقت طبيعية",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp068",
+   "q": "Which sentence shows good grammatical range in Speaking?",
+   "choices": [
+    "I time more, guitar learn would I properly.",
+    "Time time guitar guitar learn learn properly.",
+    "I will yesterday learn guitar if time more.",
+    "If I had more time, I would learn to play the guitar properly."
+   ],
+   "answer": 3,
+   "explanation": "Conditionals and complex sentences, used accurately, raise grammatical range.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -127,6 +239,20 @@
    "sample": false
   },
   {
+   "id": "sp069",
+   "q": "Part 2: you have 1 minute to prepare. Best use?",
+   "choices": [
+    "Write key words for each bullet point, not full sentences",
+    "Write a full essay to read aloud",
+    "Memorise an answer from the internet",
+    "Sit silently and think of nothing"
+   ],
+   "answer": 0,
+   "explanation": "Key words guide a natural talk; reading full sentences harms fluency and sounds memorised.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp010",
    "q": "Which answer best develops the Part 3 question 'Do young people read less than before?'",
    "choices": [
@@ -138,6 +264,20 @@
    "answer": 1,
    "explanation": "A developed Part 3 answer has a position, a reason and nuance. Arabic: موقف مع سبب ودقة",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp070",
+   "q": "Which phrase naturally buys thinking time?",
+   "choices": [
+    "Um um um um um um um.",
+    "That is a good question. Let me think for a moment.",
+    "I do not know, I do not know, I do not know.",
+    "Wait wait wait, stop the test please."
+   ],
+   "answer": 1,
+   "explanation": "Natural fillers protect fluency while you think; long silence or repetition harms it.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -155,6 +295,20 @@
    "sample": false
   },
   {
+   "id": "sp071",
+   "q": "Part 3: giving both sides is shown by:",
+   "choices": [
+    "Online work is good. Online work is good. Online work is good.",
+    "Work work online online flexible flexible teamwork.",
+    "On the one hand, online work is flexible; on the other hand, teamwork can suffer.",
+    "I work online and my office has chairs and desks."
+   ],
+   "answer": 2,
+   "explanation": "Balanced discussion with contrast linking is a Part 3 coherence skill.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp012",
    "q": "Which phrase is best for giving an opinion in Part 3?",
    "choices": [
@@ -166,6 +320,20 @@
    "answer": 3,
    "explanation": "'As far as I'm concerned' is a natural opinion marker. Arabic: عبارة رأي",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp072",
+   "q": "Word stress: in 'photograph' vs 'photography', what changes?",
+   "choices": [
+    "The meaning becomes opposite",
+    "The spelling doubles",
+    "Nothing changes at all",
+    "The stressed syllable moves"
+   ],
+   "answer": 3,
+   "explanation": "Stress shifts: PHOtograph, phoTOgraphy. Wrong stress can harm intelligibility.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -183,6 +351,20 @@
    "sample": false
   },
   {
+   "id": "sp073",
+   "q": "Which answer best extends a Part 2 talk about a person?",
+   "choices": [
+    "She influenced me because, when I failed an exam, she helped me plan a new study routine.",
+    "She is a person. She is nice. She is a person I know.",
+    "People are important in life for many people everywhere.",
+    "I will repeat her name ten times to fill the time."
+   ],
+   "answer": 0,
+   "explanation": "Specific anecdotes with reasons extend Part 2 naturally and show past tense range.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp014",
    "q": "Your grammar in the speaking test is assessed on:",
    "choices": [
@@ -194,6 +376,20 @@
    "answer": 3,
    "explanation": "Fluency, vocabulary, grammar range+accuracy and pronunciation are the four criteria. Arabic: اتساع ودقة",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp074",
+   "q": "Fluency and coherence are harmed most by:",
+   "choices": [
+    "Speaking at a natural pace with some pauses to think",
+    "Long pauses to search for basic words in every sentence",
+    "Using linking words appropriately",
+    "Correcting a mistake briefly and continuing"
+   ],
+   "answer": 1,
+   "explanation": "Hesitation for ideas is natural; constant searching for language breaks fluency.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -211,6 +407,20 @@
    "sample": false
   },
   {
+   "id": "sp075",
+   "q": "Which paraphrase helps if you forget 'refrigerator'?",
+   "choices": [
+    "The cold cold food food machine machine",
+    "I cannot continue this answer now",
+    "The machine that keeps food cold",
+    "Refrigerator refrigerator refrigerator"
+   ],
+   "answer": 2,
+   "explanation": "Describing a word you cannot recall is successful paraphrase, a lexical resource skill.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp016",
    "q": "If you realize mid-sentence that you made a grammar mistake, the best move is:",
    "choices": [
@@ -222,6 +432,20 @@
    "answer": 3,
    "explanation": "Natural self-correction is a sign of control, not weakness. Arabic: صحح نفسك بهدوء",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp076",
+   "q": "Part 1: 'What do you do?' for a student. Best answer?",
+   "choices": [
+    "Student.",
+    "I do many things every day in my life generally.",
+    "What do I do? What do I do? I do things.",
+    "I am studying engineering at university, and I hope to work in renewable energy."
+   ],
+   "answer": 3,
+   "explanation": "Present activity plus future hope gives range of tenses in a short answer.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -239,6 +463,20 @@
    "sample": false
   },
   {
+   "id": "sp077",
+   "q": "Intonation helps the examiner by:",
+   "choices": [
+    "Showing meaning, such as questions, lists and emphasis",
+    "Making every sentence sound the same",
+    "Replacing grammar completely",
+    "Hiding pronunciation errors"
+   ],
+   "answer": 0,
+   "explanation": "Rising and falling pitch signals questions, lists and important words.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp018",
    "q": "In Speaking Part 2, how much time do you get to prepare and to speak?",
    "choices": [
@@ -250,6 +488,20 @@
    "answer": 3,
    "explanation": "You receive a card, have one minute to prepare (you may make notes) and then speak for up to two minutes.",
    "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "sp078",
+   "q": "Which answer is best for Part 3? Q: 'Should children learn music at school?'",
+   "choices": [
+    "Music is music and school is school for children.",
+    "I think so, because music develops concentration, although schools must balance it with core subjects.",
+    "Yes. No. Maybe. I do not know.",
+    "When I was a child, I had a piano at home."
+   ],
+   "answer": 1,
+   "explanation": "Opinion, reason and concession make a developed Part 3 answer.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -267,6 +519,20 @@
    "sample": false
   },
   {
+   "id": "sp079",
+   "q": "Self-correction in Speaking is:",
+   "choices": [
+    "Always heavily penalised",
+    "Forbidden by examiners",
+    "Natural and acceptable if brief",
+    "A sign you must stop"
+   ],
+   "answer": 2,
+   "explanation": "Brief self-correction shows monitoring; examiners expect some. Do not restart whole answers.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp020",
    "q": "Which topics are used in Speaking Part 1?",
    "choices": [
@@ -278,6 +544,20 @@
    "answer": 1,
    "explanation": "Part 1 (4 to 5 minutes) has general questions about you and familiar topics. Abstract questions belong in Part 3.",
    "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "sp080",
+   "q": "Which linking phrase shows a result in Speaking?",
+   "choices": [
+    "For instance,",
+    "In contrast,",
+    "First of all,",
+    "As a result,"
+   ],
+   "answer": 3,
+   "explanation": "As a result / so / therefore show consequence in spoken discussion.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -295,6 +575,20 @@
    "sample": false
   },
   {
+   "id": "sp081",
+   "q": "Part 2: if the examiner stops you, it usually means:",
+   "choices": [
+    "You have spoken for the full time and should move on",
+    "Your answer was terrible",
+    "The test is cancelled",
+    "You must start again"
+   ],
+   "answer": 0,
+   "explanation": "Examiners stop Part 2 at two minutes for everyone; it is not a negative sign.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp022",
    "q": "How are IELTS results reported?",
    "choices": [
@@ -309,59 +603,129 @@
    "sample": false
   },
   {
-   "id": "sp023",
-   "q": "In Speaking Part 2, you speak for:",
+   "id": "sp082",
+   "q": "Lexical resource in Speaking includes:",
    "choices": [
-    "1 to 2 minutes",
-    "10 seconds",
-    "5 minutes",
-    "30 minutes"
+    "Only rare idioms in every sentence",
+    "Precise topic words, collocations and paraphrase",
+    "Memorised phrases for any topic",
+    "Repeating the examiner's words"
+   ],
+   "answer": 1,
+   "explanation": "Range plus precision matters; idioms help only when natural and accurate.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp023",
+   "q": "Part 2: what should you do if you finish speaking before 2 minutes?",
+   "choices": [
+    "Add an example, a feeling or a result to extend your talk",
+    "Repeat the same sentences",
+    "Stay silent until stopped",
+    "Ask for a new cue card"
    ],
    "answer": 0,
-   "explanation": "The best answer is: 1 to 2 minutes. Arabic: السبب: في الجزء الثاني تتحدث من دقيقة إلى دقيقتين.",
-   "source": "RoidNet original, IELTS-style",
+   "explanation": "Extending with example or feeling shows fluency better than repetition or silence.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp083",
+   "q": "Which sentence uses a collocation correctly?",
+   "choices": [
+    "I make regular exercise to stay healthy.",
+    "I do a regular exercise health stay.",
+    "I take regular exercise to stay healthy.",
+    "Exercise takes me regular healthy stay."
+   ],
+   "answer": 2,
+   "explanation": "Take exercise / do exercise are collocations; make exercise is not.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
    "id": "sp024",
-   "q": "Before Part 2, you get:",
+   "q": "Part 2 notes should contain:",
    "choices": [
-    "10 minutes to write an essay",
-    "1 minute to prepare and make notes",
-    "no time at all",
-    "a dictionary"
+    "A full essay",
+    "Key words and short phrases, not full sentences",
+    "Only your name",
+    "Memorised idioms list"
    ],
    "answer": 1,
-   "explanation": "The best answer is: 1 minute to prepare and make notes. Arabic: السبب: دقيقة واحدة للتحضير والملاحظات.",
-   "source": "RoidNet original, IELTS-style",
+   "explanation": "Key words support natural speech; full sentences invite reading.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp084",
+   "q": "Part 3 discussion differs from Part 1 because it is:",
+   "choices": [
+    "Only about your family",
+    "Shorter with one-word answers",
+    "A reading test",
+    "More abstract and about society, not only personal life"
+   ],
+   "answer": 3,
+   "explanation": "Part 3 extends the Part 2 topic into abstract, societal discussion.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
    "id": "sp025",
-   "q": "Speaking Part 3 questions are:",
+   "q": "Part 3 questions are linked to Part 2 by:",
    "choices": [
-    "only about your family",
-    "yes/no only",
-    "more abstract and about society in general",
-    "about spelling"
+    "The same personal story",
+    "Reading the cue card again",
+    "The same general topic, discussed more abstractly",
+    "Grammar exercises"
    ],
    "answer": 2,
-   "explanation": "The best answer is: more abstract and about society in general. Arabic: السبب: أسئلة الجزء الثالث أعم وأكثر تجريدًا.",
-   "source": "RoidNet original, IELTS-style",
+   "explanation": "Part 3 generalises the Part 2 topic into abstract discussion.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp085",
+   "q": "A good way to practise Speaking alone is:",
+   "choices": [
+    "Record yourself, listen for pauses and errors, then repeat",
+    "Read silently without speaking",
+    "Memorise one answer for all topics",
+    "Never listen to your recordings"
+   ],
+   "answer": 0,
+   "explanation": "Recording and reviewing builds fluency, pronunciation awareness and self-correction.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
    "id": "sp026",
-   "q": "If you do not understand a question, you should:",
+   "q": "If you do not understand a Part 3 question, you can:",
    "choices": [
-    "stay silent",
-    "answer a different question",
-    "leave the room",
-    "ask the examiner to repeat or explain it"
+    "Guess silently",
+    "Talk about a different topic",
+    "End the test",
+    "Ask the examiner to rephrase it politely"
    ],
    "answer": 3,
-   "explanation": "The best answer is: ask the examiner to repeat or explain it. Arabic: السبب: اطلب من الممتحن إعادة السؤال أو شرحه.",
-   "source": "RoidNet original, IELTS-style",
+   "explanation": "Asking for rephrasing is acceptable and protects relevance and coherence.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp086",
+   "q": "Which answer shows range of past tenses? Q: 'Describe a trip.'",
+   "choices": [
+    "Trip trip car car train train went went.",
+    "We had planned to drive, but the car broke down, so we took a train instead.",
+    "I go trip yesterday car train tomorrow.",
+    "A trip is a journey and journeys are trips."
+   ],
+   "answer": 1,
+   "explanation": "Past perfect, past simple and contrast in one answer show grammatical range.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -379,6 +743,20 @@
    "sample": false
   },
   {
+   "id": "sp087",
+   "q": "If a Part 3 topic is unfamiliar, best approach?",
+   "choices": [
+    "Stay silent for a minute",
+    "Invent detailed false statistics",
+    "Say so briefly, then give a general opinion with a reason",
+    "Ask to change the topic"
+   ],
+   "answer": 2,
+   "explanation": "Brief honesty plus a general reasoned opinion keeps fluency and coherence.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp028",
    "q": "Which answer develops the idea best? Q: 'Do you like your city?'",
    "choices": [
@@ -390,6 +768,20 @@
    "answer": 1,
    "explanation": "The best answer is: Yes, it is lively and has good transport, although traffic can be slow at peak times.. Arabic: السبب: جواب مباشر مع سبب وتفصيل.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp088",
+   "q": "Which phrase introduces an example naturally?",
+   "choices": [
+    "Example example city buses night night.",
+    "I will give example example example now.",
+    "For example is a phrase that means example.",
+    "For example, in my city, buses now run all night."
+   ],
+   "answer": 3,
+   "explanation": "For example / for instance plus a specific case develops the point.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -407,6 +799,20 @@
    "sample": false
   },
   {
+   "id": "sp089",
+   "q": "Speaking Part 1 topics are usually:",
+   "choices": [
+    "Familiar: home, work, studies, interests and daily life",
+    "Advanced physics only",
+    "Your medical history",
+    "Political elections in detail"
+   ],
+   "answer": 0,
+   "explanation": "Part 1 is familiar personal topics to warm up.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp030",
    "q": "Pronunciation is judged on:",
    "choices": [
@@ -418,6 +824,20 @@
    "answer": 3,
    "explanation": "The best answer is: how clearly the examiner can understand you. Arabic: السبب: النطق يُقيّم بوضوح فهم الممتحن لك.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp090",
+   "q": "Which answer best compares past and present?",
+   "choices": [
+    "Past letters present messages people people.",
+    "In the past, people wrote letters, whereas today they send messages instantly.",
+    "Letters are paper and messages are phones today.",
+    "I wrote a letter once and it was a letter."
+   ],
+   "answer": 1,
+   "explanation": "Whereas / while structures compare time periods, a Part 3 skill.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -435,17 +855,45 @@
    "sample": false
   },
   {
-   "id": "sp032",
-   "q": "Part 1 topics are usually about:",
+   "id": "sp091",
+   "q": "Pronunciation practice: minimal pairs like 'ship/sheep' help with:",
    "choices": [
-    "world politics",
-    "your life, home, work or studies and interests",
-    "advanced science",
-    "history dates"
+    "Memorising grammar rules",
+    "Writing faster",
+    "Distinguishing similar vowel sounds",
+    "Learning idioms"
    ],
-   "answer": 1,
-   "explanation": "The best answer is: your life, home, work or studies and interests. Arabic: السبب: الجزء الأول عن حياتك واهتماماتك.",
-   "source": "RoidNet original, IELTS-style",
+   "answer": 2,
+   "explanation": "Minimal pairs train sound contrasts that affect meaning and intelligibility.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp032",
+   "q": "Part 1 answer about your job should include:",
+   "choices": [
+    "What you do, where, and one detail or feeling",
+    "Your whole life story",
+    "Only your job title",
+    "A memorised speech"
+   ],
+   "answer": 0,
+   "explanation": "Short developed answers suit Part 1: job, place, detail.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp092",
+   "q": "Which opening is strongest for Part 2 'Describe a skill you want to learn'?",
+   "choices": [
+    "Skills are things people learn in life generally.",
+    "I want learn skill skill public speaking career.",
+    "This cue card is about a skill, so I will talk now.",
+    "A skill I have always wanted to learn is public speaking, because it would help my career."
+   ],
+   "answer": 3,
+   "explanation": "Topic, skill and reason in the opening guide a coherent two-minute talk.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -463,17 +911,45 @@
    "sample": false
   },
   {
-   "id": "sp034",
-   "q": "Which phrase buys thinking time naturally?",
+   "id": "sp093",
+   "q": "Grammatical accuracy means:",
    "choices": [
-    "Errr... ummm... (long silence)",
-    "I don't know, next question.",
-    "What?",
-    "That's an interesting question; let me think."
+    "Sentences are mostly error-free and meaning stays clear",
+    "Never making any mistake at all",
+    "Using only simple sentences",
+    "Speaking without verbs"
    ],
-   "answer": 3,
-   "explanation": "The best answer is: That's an interesting question; let me think.. Arabic: السبب: عبارة طبيعية لكسب وقت للتفكير.",
-   "source": "RoidNet original, IELTS-style",
+   "answer": 0,
+   "explanation": "Higher bands still contain slips; frequent errors that block meaning lower the score.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp034",
+   "q": "Which phrase naturally shows you are considering a Part 3 question?",
+   "choices": [
+    "Um um um um um.",
+    "Question question question think think.",
+    "I have not thought about that before, but I suppose...",
+    "I refuse to consider that question today."
+   ],
+   "answer": 2,
+   "explanation": "Honest thinking phrases keep fluency while you form an abstract opinion.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp094",
+   "q": "Which answer extends Part 1 well? Q: 'Do you like cooking?'",
+   "choices": [
+    "Yes cooking.",
+    "Yes, especially simple dishes from my country, because cooking helps me relax after work.",
+    "Cooking is cooking food in a kitchen with food.",
+    "No, and I refuse to discuss cooking today."
+   ],
+   "answer": 1,
+   "explanation": "Preference, detail and reason extend Part 1 to the right length.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -491,6 +967,20 @@
    "sample": false
   },
   {
+   "id": "sp095",
+   "q": "A natural way to disagree politely in Part 3 is:",
+   "choices": [
+    "You are completely wrong and stupid.",
+    "No no no, that is false false false.",
+    "I see your point, but I would argue that costs matter more.",
+    "I disagree because I disagree with disagreeing."
+   ],
+   "answer": 2,
+   "explanation": "Polite concession plus counter-argument suits academic discussion.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp036",
    "q": "Which is a good way to compare in Part 3?",
    "choices": [
@@ -502,6 +992,20 @@
    "answer": 1,
    "explanation": "The best answer is: In the past people wrote letters, whereas today they send messages instantly.. Arabic: السبب: مقارنة واضحة بتركيب جيد.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp096",
+   "q": "Which sentence shows future range?",
+   "choices": [
+    "Next year degree finish work start hope I.",
+    "I finish degree yesterday next year work.",
+    "Degree degree work work year year hope.",
+    "By next year, I will have finished my degree and hope to start work."
+   ],
+   "answer": 3,
+   "explanation": "Future perfect plus hope shows tense range for plans.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -519,17 +1023,45 @@
    "sample": false
   },
   {
-   "id": "sp038",
-   "q": "Memorised answers are risky because:",
+   "id": "sp097",
+   "q": "Eye contact and a friendly tone in Speaking:",
    "choices": [
-    "they are always perfect",
-    "examiners reward them",
-    "they improve pronunciation",
-    "they may not match the question and sound unnatural"
+    "Help communication but are not separately marked",
+    "Give extra band points directly",
+    "Replace pronunciation marks",
+    "Are forbidden in the test"
    ],
-   "answer": 3,
-   "explanation": "The best answer is: they may not match the question and sound unnatural. Arabic: السبب: الأجوبة المحفوظة قد لا تناسب السؤال وتبدو غير طبيعية.",
-   "source": "RoidNet original, IELTS-style",
+   "answer": 0,
+   "explanation": "Criteria are language-based; natural communication supports fluency but is not a separate mark. No band is promised.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp038",
+   "q": "Memorised Speaking answers are risky because:",
+   "choices": [
+    "Examiners reward memorisation",
+    "They guarantee fluency marks",
+    "They may not match the question and sound unnatural",
+    "They improve pronunciation always"
+   ],
+   "answer": 2,
+   "explanation": "Examiners listen for natural, relevant language, not reproduced scripts.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp098",
+   "q": "Which paraphrase avoids repeating 'important'?",
+   "choices": [
+    "It is important important important for children.",
+    "It plays a vital role in children's development.",
+    "Important children development important role important.",
+    "It is a thing that is a thing for children."
+   ],
+   "answer": 1,
+   "explanation": "Vital role is a precise paraphrase showing lexical range.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -547,6 +1079,20 @@
    "sample": false
   },
   {
+   "id": "sp099",
+   "q": "Part 2 bullet points should be:",
+   "choices": [
+    "Ignored completely",
+    "Read aloud word for word",
+    "Covered in order as a guide, with detail on each",
+    "Answered with one word each"
+   ],
+   "answer": 2,
+   "explanation": "Bullets structure the talk; detail on each point fills two minutes coherently.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp040",
    "q": "Which sentence uses a conditional well?",
    "choices": [
@@ -561,17 +1107,45 @@
    "sample": false
   },
   {
-   "id": "sp041",
-   "q": "Speaking test length is about:",
+   "id": "sp100",
+   "q": "Which answer is best for Part 3? Q: 'Will robots replace teachers?'",
    "choices": [
-    "5 minutes",
-    "30 minutes",
-    "11 to 14 minutes",
-    "1 hour"
+    "Robots robots teachers teachers replace replace.",
+    "Yes. Robots. Teachers. Finished.",
+    "My teacher was kind and I liked school very much.",
+    "Probably not entirely, because teachers motivate and understand emotions, though robots may help with routine practice."
    ],
-   "answer": 2,
-   "explanation": "The best answer is: 11 to 14 minutes. Arabic: السبب: اختبار المحادثة نحو 11 إلى 14 دقيقة.",
-   "source": "RoidNet original, IELTS-style",
+   "answer": 3,
+   "explanation": "Qualified prediction with reasons and concession is strong Part 3 discussion.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp041",
+   "q": "How are the three Speaking parts ordered?",
+   "choices": [
+    "Part 1 familiar topics, Part 2 long turn, Part 3 abstract discussion",
+    "Part 1 essay, Part 2 reading, Part 3 listening",
+    "Part 1 debate, Part 2 silence, Part 3 song",
+    "Part 1 grammar test, Part 2 spelling, Part 3 writing"
+   ],
+   "answer": 0,
+   "explanation": "Knowing the format helps timing and answer length in each part.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
+   "id": "sp101",
+   "q": "Sentence stress helps meaning by:",
+   "choices": [
+    "Highlighting the most important words",
+    "Making all words equally loud",
+    "Removing grammar",
+    "Speeding up speech"
+   ],
+   "answer": 0,
+   "explanation": "Stressing key words guides the listener to new information.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -589,6 +1163,20 @@
    "sample": false
   },
   {
+   "id": "sp102",
+   "q": "Which phrase shows opinion with a reason?",
+   "choices": [
+    "Uniforms uniforms useful useful clothes clothes.",
+    "I believe uniforms are useful because they reduce pressure to buy fashionable clothes.",
+    "I believe because because uniforms are uniforms.",
+    "Opinion opinion uniforms pressure clothes fashion."
+   ],
+   "answer": 1,
+   "explanation": "Opinion plus because-reason is the basic developed answer pattern.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp043",
    "q": "If the examiner stops you in Part 2, it usually means:",
    "choices": [
@@ -600,6 +1188,20 @@
    "answer": 0,
    "explanation": "The best answer is: you have spoken enough and time is up. Arabic: السبب: إيقافك يعني أن الوقت انتهى وتحدثت بما يكفي.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp103",
+   "q": "If the examiner asks you to repeat, you should:",
+   "choices": [
+    "Panic and stop the test",
+    "Shout the same words",
+    "Repeat or rephrase calmly and continue",
+    "Refuse and leave"
+   ],
+   "answer": 2,
+   "explanation": "Rephrasing calmly shows communication skill and protects fluency.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -617,6 +1219,20 @@
    "sample": false
   },
   {
+   "id": "sp104",
+   "q": "Which vocabulary is precise for Part 3 environment topic?",
+   "choices": [
+    "Bad air, sun power and tree cutting stuff",
+    "Environment environment green green nature nature",
+    "Things that make the planet sad and bad",
+    "Carbon emissions, renewable energy and deforestation"
+   ],
+   "answer": 3,
+   "explanation": "Topic-specific precise vocabulary raises lexical resource.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp045",
    "q": "Which answer is best? Q: 'How do you usually travel to work?'",
    "choices": [
@@ -628,6 +1244,20 @@
    "answer": 2,
    "explanation": "The best answer is: I usually take the bus because it is cheap, though it can be crowded in the morning.. Arabic: السبب: جواب واضح مع سبب وتفصيل.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp105",
+   "q": "A two-minute Part 2 talk needs:",
+   "choices": [
+    "A beginning, developed details and a closing feeling or result",
+    "One sentence repeated slowly",
+    "Only the bullet points read aloud",
+    "A list of unrelated words"
+   ],
+   "answer": 0,
+   "explanation": "Structure plus detail plus closing makes a coherent long turn.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -645,6 +1275,20 @@
    "sample": false
   },
   {
+   "id": "sp106",
+   "q": "Which answer shows coherence with referencing?",
+   "choices": [
+    "City grown traffic council solve problems growth this.",
+    "My city has grown quickly. This growth has created traffic problems, which the council is trying to solve.",
+    "My city my city my city traffic traffic traffic.",
+    "Growth is growth and problems are problems in cities."
+   ],
+   "answer": 1,
+   "explanation": "This growth / which reference links sentences without repetition.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp047",
    "q": "If you cannot remember a word, you can:",
    "choices": [
@@ -656,6 +1300,20 @@
    "answer": 0,
    "explanation": "The best answer is: describe it in other words and continue. Arabic: السبب: صِف الكلمة بكلمات أخرى وتابع.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp107",
+   "q": "Speaking faster than natural usually:",
+   "choices": [
+    "Raises fluency marks automatically",
+    "Impresses examiners most",
+    "Harms clarity and pronunciation",
+    "Replaces vocabulary"
+   ],
+   "answer": 2,
+   "explanation": "Fluency is smooth, natural pace, not speed. Rushing harms intelligibility.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -673,6 +1331,20 @@
    "sample": false
   },
   {
+   "id": "sp108",
+   "q": "Which conditional is accurate?",
+   "choices": [
+    "If I live near sea yesterday, I swim tomorrow morning.",
+    "If lived I sea near, swim would morning every.",
+    "I would swim if I will live near the sea yesterday.",
+    "If I lived near the sea, I would swim every morning."
+   ],
+   "answer": 3,
+   "explanation": "Second conditional accuracy shows grammatical range in Speaking.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp049",
    "q": "Which phrase introduces your opinion politely?",
    "choices": [
@@ -684,6 +1356,20 @@
    "answer": 2,
    "explanation": "The best answer is: In my view,. Arabic: السبب: In my view تقدم رأيك بأدب.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp109",
+   "q": "Part 1: 'How do you travel to work?' Best answer?",
+   "choices": [
+    "I usually take the metro because it is faster than driving in rush hour.",
+    "Metro.",
+    "Travel work travel work metro metro fast fast.",
+    "I travel by travelling to work by travel."
+   ],
+   "answer": 0,
+   "explanation": "Habit, transport and reason with comparison extend the answer well.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -701,6 +1387,20 @@
    "sample": false
   },
   {
+   "id": "sp110",
+   "q": "Idioms in Speaking help only when:",
+   "choices": [
+    "You use one in every sentence",
+    "They are natural, accurate and fit the topic",
+    "They are memorised for any question",
+    "They replace clear meaning"
+   ],
+   "answer": 1,
+   "explanation": "Forced idioms harm lexical precision; natural ones can help.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp051",
    "q": "A band 7 speaker can:",
    "choices": [
@@ -712,6 +1412,20 @@
    "answer": 0,
    "explanation": "The best answer is: speak at length with some hesitation and a range of language. Arabic: السبب: متحدث الدرجة 7 يتكلم مطولًا بلغة متنوعة مع بعض التردد.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp111",
+   "q": "Which closing fits Part 2 'Describe a book you enjoyed'?",
+   "choices": [
+    "Book book friendship friendship recommend recommend.",
+    "That is the book and books are made of pages.",
+    "Overall, it changed how I think about friendship, so I often recommend it to others.",
+    "I will now stop talking because time is time."
+   ],
+   "answer": 2,
+   "explanation": "A closing feeling/result rounds off the long turn coherently.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -729,6 +1443,20 @@
    "sample": false
   },
   {
+   "id": "sp112",
+   "q": "Listening to the examiner's question carefully matters because:",
+   "choices": [
+    "You can copy their vocabulary for marks",
+    "Examiners trick every candidate",
+    "Part 1 has no questions",
+    "Answering the actual question shows coherence"
+   ],
+   "answer": 3,
+   "explanation": "Relevant answers are coherent answers; memorised off-topic talk is penalised.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp053",
    "q": "Which is natural small talk before the test starts?",
    "choices": [
@@ -740,6 +1468,20 @@
    "answer": 2,
    "explanation": "The best answer is: Answering the examiner's greeting politely and briefly. Arabic: السبب: رد التحية بأدب وباختصار.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp113",
+   "q": "Which sentence uses present perfect well?",
+   "choices": [
+    "I have lived in this city since 2020, and I have made many friends here.",
+    "I live in this city since 2020 yesterday friends made.",
+    "I have live city since 2020 and friends many here.",
+    "Since 2020 I am live city friends have make."
+   ],
+   "answer": 0,
+   "explanation": "Present perfect with since shows tense range for life experience.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -757,6 +1499,20 @@
    "sample": false
   },
   {
+   "id": "sp114",
+   "q": "A good Part 3 answer length is:",
+   "choices": [
+    "One word",
+    "Several sentences: opinion, reason, example or contrast",
+    "A ten-minute lecture",
+    "Only a personal story"
+   ],
+   "answer": 1,
+   "explanation": "Part 3 answers are longer and more developed than Part 1, but still conversational.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp055",
    "q": "To extend an answer, add:",
    "choices": [
@@ -768,6 +1524,20 @@
    "answer": 0,
    "explanation": "The best answer is: a reason, an example or a comparison. Arabic: السبب: أضف سببًا أو مثالًا أو مقارنة.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp115",
+   "q": "Which phrase contrasts ideas in Speaking?",
+   "choices": [
+    "Whereas whereas messaging calls people people.",
+    "Messaging calls younger older prefer prefer.",
+    "Whereas younger people prefer messaging, older people often prefer calls.",
+    "I prefer messaging and my phone is black."
+   ],
+   "answer": 2,
+   "explanation": "Whereas/while contrast structures suit Part 3 discussion.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -785,6 +1555,20 @@
    "sample": false
   },
   {
+   "id": "sp116",
+   "q": "Practising with a timer helps Part 2 by:",
+   "choices": [
+    "Making you speak unnaturally fast",
+    "Replacing vocabulary practice",
+    "Removing the need for notes",
+    "Teaching you how much detail fits two minutes"
+   ],
+   "answer": 3,
+   "explanation": "Timing practice builds fluency and structure for the long turn.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp057",
    "q": "Practising with a partner helps because:",
    "choices": [
@@ -796,6 +1580,20 @@
    "answer": 2,
    "explanation": "The best answer is: you get used to real questions and timing. Arabic: السبب: التدريب مع شريك يعودك على الأسئلة والتوقيت.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp117",
+   "q": "Which answer best handles 'Do you prefer tea or coffee?'",
+   "choices": [
+    "I prefer tea in the morning, although I enjoy coffee when I am studying late.",
+    "Tea coffee tea coffee prefer prefer.",
+    "Yes.",
+    "Drinks are drinks and people drink drinks daily."
+   ],
+   "answer": 0,
+   "explanation": "Preference plus contrast and context is a developed Part 1 answer.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   },
   {
@@ -813,6 +1611,20 @@
    "sample": false
   },
   {
+   "id": "sp118",
+   "q": "Final advice: before the Speaking test, you should:",
+   "choices": [
+    "Memorise answers for every topic",
+    "Warm up by speaking English aloud and relax; no answer guarantees a band",
+    "Stay silent all morning",
+    "Promise yourself a specific band"
+   ],
+   "answer": 1,
+   "explanation": "Warm-up helps fluency; memorised answers and band promises do not. Performance on the day decides.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp059",
    "q": "Good intonation means:",
    "choices": [
@@ -827,6 +1639,20 @@
    "sample": false
   },
   {
+   "id": "sp119",
+   "q": "Which answer best shows a range of vocabulary for work topic?",
+   "choices": [
+    "My job is a job and I work at work with people.",
+    "Work work team team clients clients countries.",
+    "My job involves coordinating a small team and dealing with clients from different countries.",
+    "I do things and stuff at the place where I work."
+   ],
+   "answer": 2,
+   "explanation": "Precise verbs (coordinating, dealing with) show lexical resource for work topics.",
+   "source": "Original, IELTS speaking criteria practice",
+   "sample": false
+  },
+  {
    "id": "sp060",
    "q": "At the end of the speaking test, you should:",
    "choices": [
@@ -838,6 +1664,20 @@
    "answer": 1,
    "explanation": "The best answer is: thank the examiner politely and leave when told. Arabic: السبب: اشكر الممتحن بأدب وغادر عند الطلب.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "sp120",
+   "q": "Part 3: 'Is it better to live in a city or the countryside?' Strongest approach?",
+   "choices": [
+    "City countryside city countryside better better.",
+    "I live in a city and my house has three rooms.",
+    "One is always best for every person in the world.",
+    "It depends on lifestyle: cities offer opportunities, whereas the countryside offers space and quiet."
+   ],
+   "answer": 3,
+   "explanation": "It depends plus balanced contrast is a mature Part 3 approach.",
+   "source": "Original, IELTS speaking criteria practice",
    "sample": false
   }
  ]

@@ -24,7 +24,7 @@ Sources checked 2026-12-17 (public store/review summaries):
 
 ## Gaps and how this app beats each one
 1. Everything locked / results behind paywall -> free tier opens 35%
-   of every section (21 of 60 per section, 126 questions), counts and
+   of every section (21 of 120 per section, 252 questions), counts and
    locks are visible before starting, results are never locked.
 2. Excessive ads covering content/navigation -> banner collapses on
    no-fill and sits above a slim bottom bar; interstitial only at a
@@ -42,7 +42,7 @@ Sources checked 2026-12-17 (public store/review summaries):
    and are shown on the paywall before purchase, with renewal terms
    in plain language; the discount offer shows real discount
    products, not a fake strikethrough.
-6. No Arabic help -> Arabic explanation on every one of the 360
+6. No Arabic help -> Arabic explanation on every one of the 720
    questions; full Arabic UI (RTL) and Turkish UI.
 7. Listening with broken audio -> honest transcript-based listening
    practice, labelled as such in the app and the listing; no fake
@@ -52,7 +52,7 @@ Sources checked 2026-12-17 (public store/review summaries):
    leftovers.
 
 ## Pricing decision (best value, not cheapest blindly)
-Content today: 360 original questions (60 per section x 6), Arabic
+Content today: 720 original questions (120 per section x 6), Arabic
 explanations for all, offline, mock exams, band calculator. That is
 smaller than the big AI platforms, so prices sit below them and
 below the direct IELTS prep apps, while the free tier is larger:
@@ -77,3 +77,51 @@ onboarding and paywall; navigation renamed Journey/Practice/Exam/
 Review/Settings with globe/route/flight icons. Non-affiliation
 disclaimer is shown in onboarding flow, on Home, on the paywall, in
 Settings/About and in the store listing.
+
+## Expansion study (2026-12-17, fresh check)
+Search terms learners use: IELTS listening/reading/writing/speaking
+practice, IELTS Arabic explanation (شرح IELTS بالعربية), band 7 writing,
+speaking cue card, true false not given, mock test offline.
+Fresh competitor/review signals checked 2026-12-17:
+- IELTS Test Pro (Play): complaints about unintended subscription
+  charges with poor support, missing/broken answer data in reading
+  tests, small hard-to-read passage text on phones.
+- IELTS Prep App: premium lost after reinstall/account disconnect,
+  rewarded-ad close button not working, no in-app cancel path.
+- Magoosh IELTS Prep & Practice: almost everything locked, videos not
+  working, confusing UI, high price ($109/month).
+- AI speaking/writing apps: scores capped at the same band, criteria
+  described as far from real IELTS, automatic withdrawals, listening
+  promised in the name but missing in the app.
+- Arabic-first rivals (web/apps): Arabic explanation of every question
+  type, evidence highlighting in reading, listening moment replay,
+  writing/speaking correction by the four criteria, Arabic-speaker
+  error focus (articles, prepositions, word order). These set the bar
+  for explanation quality, not for copied content.
+Gaps this expansion closes, with evidence in the bank:
+1. Thin bank (360) -> 720 original questions, 120 per section, free
+   42 per section (252 total); new items interleaved so free users see
+   the new practice too, not only locked rows.
+2. Repeated strategy facts -> 25 near-duplicate items replaced in
+   place; exact-duplicate question text is now zero (validated).
+3. Writing/Speaking as trivia -> criteria-based model-answer practice:
+   Writing task achievement/response, coherence and cohesion, lexical
+   resource, grammatical range and accuracy; Speaking fluency and
+   coherence, lexical resource, grammatical range and accuracy,
+   pronunciation. Explanations name the criterion and why weaker
+   options lose marks. No band score is promised.
+4. Reading/Listening depth -> 15 new original passages (main idea,
+   detail, True/False/Not Given, inference, vocabulary in context)
+   and 15 new original transcripts with IELTS-style correction
+   distractors (first detail changed). Listening stays honest:
+   transcripts plus device-voice read-aloud, no recorded audio claim.
+5. Arabic-speaker errors -> grammar bank targets articles,
+   prepositions, uncountable nouns (information/advice/furniture),
+   subject-verb traps and tense choice; vocabulary teaches
+   collocations and paraphrase in context, not isolated synonyms only.
+6. Explanation coverage honesty -> Arabic explanation for 720/720;
+   Turkish for 536/720, stated exactly in listing/review notes
+   (previously overstated). Answer slots balanced per section and
+   longest-answer bias held at 45% by an automated guard.
+Pricing unchanged: content doubled while prices stay below direct
+rivals, improving best-value position without a price rise.

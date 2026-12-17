@@ -15,6 +15,20 @@
    "sample": false
   },
   {
+   "id": "wr061",
+   "q": "Writing criteria: which set is assessed in both Task 1 and Task 2?",
+   "choices": [
+    "Task achievement/response, coherence and cohesion, lexical resource, grammatical range and accuracy",
+    "Spelling only, handwriting, speed, memory",
+    "Ideas only, with no language marks",
+    "Pronunciation, fluency, vocabulary, grammar"
+   ],
+   "answer": 0,
+   "explanation": "Writing is marked on four equal criteria: task achievement or response, coherence and cohesion, lexical resource, and grammatical range and accuracy. Pronunciation belongs to Speaking.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr002",
    "q": "Which sentence is the best Task 1 overview for a chart showing rising car ownership and falling bus use from 2000 to 2020?",
    "choices": [
@@ -26,6 +40,20 @@
    "answer": 1,
    "explanation": "A good overview captures both trends in one sentence, no data, no opinion. Arabic: نظرة عامة تجمع الاتجاهين",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr062",
+   "q": "Task 1 Academic: a chart shows bus use falling from 40% to 25% while car use rises from 30% to 55%. Which overview is best?",
+   "choices": [
+    "Overall, buses are better than cars for the environment.",
+    "Overall, car use overtook bus use over the period, with the two trends moving in opposite directions.",
+    "In 2000, bus use was 40% and car use was 30% exactly.",
+    "The chart is interesting and has many numbers in it."
+   ],
+   "answer": 1,
+   "explanation": "A good overview summarises the main trend without data or opinion: opposite directions and overtaking. Task Achievement needs this overview.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -43,6 +71,20 @@
    "sample": false
   },
   {
+   "id": "wr063",
+   "q": "Task 2: 'Some people think children should start school at age 4. Others think age 7 is better. Discuss both views and give your opinion.' What must the essay include?",
+   "choices": [
+    "Only your opinion, with no other view",
+    "Only the view you agree with",
+    "Both views, developed, plus your own clear opinion",
+    "A story about your own childhood only"
+   ],
+   "answer": 2,
+   "explanation": "Task Response: a discuss-both-views essay fails the task if one view or your opinion is missing.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr004",
    "q": "Which is a thesis statement for the question 'Some say university should be free. To what extent do you agree?'",
    "choices": [
@@ -54,6 +96,20 @@
    "answer": 1,
    "explanation": "A thesis answers the question directly and previews the reasoning. Arabic: أطروحة واضحة",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr064",
+   "q": "Which sentence best paraphrases 'Many people believe that exercise is important for health'?",
+   "choices": [
+    "Many people believe that exercise is important for health.",
+    "Exercise is important for health, many people believe it.",
+    "People many believe exercise important health.",
+    "It is widely believed that physical activity plays a key role in staying healthy."
+   ],
+   "answer": 3,
+   "explanation": "Paraphrasing changes structure and words: widely believed, physical activity, key role. Copying the question shows no lexical range.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -71,6 +127,20 @@
    "sample": false
   },
   {
+   "id": "wr065",
+   "q": "Which body paragraph opening is strongest for an essay on traffic?",
+   "choices": [
+    "One major cause of urban congestion is the rising number of private cars.",
+    "Traffic is a thing that exists in cities everywhere today.",
+    "I will now write about traffic in this paragraph here.",
+    "Cars, buses, trains and bikes are all vehicles people use."
+   ],
+   "answer": 0,
+   "explanation": "A clear topic sentence states the paragraph idea directly, helping coherence. The others are vague or announce writing instead of ideas.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr006",
    "q": "Which linking phrase best introduces a contrasting idea in a Task 2 body paragraph?",
    "choices": [
@@ -82,6 +152,20 @@
    "answer": 3,
    "explanation": "'On the other hand' signals contrast; the others add, illustrate or close. Arabic: رابط تباين",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr066",
+   "q": "Task 1 process diagram: which sentence is most suitable?",
+   "choices": [
+    "I think coffee tastes wonderful in the morning.",
+    "First, the harvested coffee beans are dried in the sun for several days.",
+    "You should dry the beans because I like coffee.",
+    "Coffee is the best drink in the whole world today."
+   ],
+   "answer": 1,
+   "explanation": "Process descriptions use passive voice and sequencers (first, then, finally), with no opinion.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -99,6 +183,20 @@
    "sample": false
   },
   {
+   "id": "wr067",
+   "q": "Which sentence shows the best lexical resource for Task 2?",
+   "choices": [
+    "Governments should do good things for buses and stuff.",
+    "The government must make transport cheap and nice for people.",
+    "Governments should invest in affordable public transport to reduce congestion.",
+    "Transport is a big problem and governments know this well."
+   ],
+   "answer": 2,
+   "explanation": "Precise collocations (invest in, affordable public transport, reduce congestion) raise lexical resource more than simple repeated words.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr008",
    "q": "A body paragraph in Task 2 should ideally contain:",
    "choices": [
@@ -110,6 +208,20 @@
    "answer": 2,
    "explanation": "One idea per paragraph, developed: point, explanation, example. Arabic: فكرة واحدة مطورة",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr068",
+   "q": "A Task 2 conclusion should NOT:",
+   "choices": [
+    "restate your position",
+    "summarise main points briefly",
+    "end with a final thought on the topic",
+    "introduce a completely new argument"
+   ],
+   "answer": 3,
+   "explanation": "New arguments in the conclusion harm coherence because they are not developed. Restate position and main points.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -127,6 +239,20 @@
    "sample": false
   },
   {
+   "id": "wr069",
+   "q": "General Training Task 1: you write to a friend about a party. Which opening fits?",
+   "choices": [
+    "Hi Sara, thanks so much for inviting me to your party last week.",
+    "Dear Sir, I am writing to inform you of my attendance.",
+    "To whom it may concern, the party was enjoyable.",
+    "I hereby confirm receipt of your invitation letter."
+   ],
+   "answer": 0,
+   "explanation": "Register must match the reader: informal for a friend, formal for a manager or stranger. This is Task Achievement.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr010",
    "q": "In the General Training Task 1 letter, the correct register for a letter to your manager is:",
    "choices": [
@@ -138,6 +264,20 @@
    "answer": 3,
    "explanation": "A manager you know calls for semi-formal tone: polite, no slang. Arabic: أسلوب شبه رسمي",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr070",
+   "q": "Which linking phrase shows a result?",
+   "choices": [
+    "Nevertheless",
+    "Consequently",
+    "For instance",
+    "In contrast"
+   ],
+   "answer": 1,
+   "explanation": "Consequently and therefore show result. Nevertheless and in contrast show contrast; for instance gives an example.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -155,6 +295,20 @@
    "sample": false
   },
   {
+   "id": "wr071",
+   "q": "Task 1 data: sales rose from 10 to 12, then jumped to 40. Which description is best?",
+   "choices": [
+    "Sales rose dramatically at first, before falling to 40.",
+    "Sales stayed exactly the same at 10, 12 and 40.",
+    "Sales rose slightly at first, before increasing dramatically to 40.",
+    "Sales were interesting and numbers changed a lot."
+   ],
+   "answer": 2,
+   "explanation": "Accurate data selection and precise trend language (slightly, dramatically) are central to Task Achievement and lexical resource.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr012",
    "q": "The conclusion of a Task 2 essay should:",
    "choices": [
@@ -166,6 +320,20 @@
    "answer": 3,
    "explanation": "Conclusions close the argument; new ideas belong in body paragraphs. Arabic: خاتمة تلخص",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr072",
+   "q": "Which sentence has a grammatical range suitable for a higher band?",
+   "choices": [
+    "Online courses are flexible. They need discipline. It is hard.",
+    "Online courses flexible but discipline strong need students.",
+    "Because online courses, students discipline and flexible.",
+    "Although online courses are flexible, they require strong self-discipline."
+   ],
+   "answer": 3,
+   "explanation": "A mix of complex and simple sentences, mostly error-free, raises grammatical range and accuracy.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -183,6 +351,20 @@
    "sample": false
   },
   {
+   "id": "wr073",
+   "q": "What is the best way to support an idea in Task 2?",
+   "choices": [
+    "Explain why it is true and give a specific example",
+    "Repeat the idea in louder words",
+    "Add three unrelated ideas",
+    "Quote a famous person without explanation"
+   ],
+   "answer": 0,
+   "explanation": "Developed ideas (explanation plus example) are what Task Response rewards, not lists of points.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr014",
    "q": "A Task 1 report on a process diagram should mainly use:",
    "choices": [
@@ -194,6 +376,20 @@
    "answer": 2,
    "explanation": "Processes are described impersonally: 'the beans are roasted, then ground'. Arabic: مبني للمجهول",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr074",
+   "q": "Task 2 introduction: which is strongest for 'University education should be free'?",
+   "choices": [
+    "University education should be free. This essay will discuss it.",
+    "Whether higher education should be funded by the state is widely debated; I believe it should be free.",
+    "In my opinion, I think that free university is a good thing.",
+    "Education is important and universities exist in many countries."
+   ],
+   "answer": 1,
+   "explanation": "Paraphrase plus a clear position in the introduction shows task response and lexical range from the start.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -211,6 +407,20 @@
    "sample": false
   },
   {
+   "id": "wr075",
+   "q": "Which phrase correctly compares two figures?",
+   "choices": [
+    "Two times more many students chose science than art.",
+    "Students chose science twice than art students did.",
+    "Twice as many students chose science as chose art.",
+    "Science students were double more than art."
+   ],
+   "answer": 2,
+   "explanation": "'Twice as many... as...' is the accurate comparison structure for countable nouns.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr016",
    "q": "Which is the best topic sentence for a paragraph about the disadvantages of remote work?",
    "choices": [
@@ -222,6 +432,20 @@
    "answer": 0,
    "explanation": "A topic sentence states the paragraph's controlling idea clearly. Arabic: جملة افتتاحية للفقرة",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr076",
+   "q": "Coherence and cohesion mainly assess:",
+   "choices": [
+    "How many rare words you know",
+    "How fast you write",
+    "How neat your handwriting is",
+    "How logically ideas are organised and linked"
+   ],
+   "answer": 3,
+   "explanation": "Coherence is logical organisation and paragraphing; cohesion is linking words and referencing used naturally.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -239,6 +463,20 @@
    "sample": false
   },
   {
+   "id": "wr077",
+   "q": "Which sentence uses referencing well to avoid repetition?",
+   "choices": [
+    "This trend is likely to continue, as it reflects changing work patterns.",
+    "The trend trend is likely to continue because the trend is a trend.",
+    "It it it reflects patterns patterns of work work today.",
+    "This this trend trend continues continues in work."
+   ],
+   "answer": 0,
+   "explanation": "Referencing words like this, it and such link ideas without repeating nouns, a cohesion skill.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr018",
    "q": "What do you do in IELTS Academic Writing Task 1?",
    "choices": [
@@ -250,6 +488,20 @@
    "answer": 2,
    "explanation": "Academic Task 1 asks you to describe visual information. A letter is the General Training Task 1.",
    "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "wr078",
+   "q": "Task 1 map: two maps show a village in 1990 and today. What should the overview do?",
+   "choices": [
+    "Describe every building in street order only",
+    "Summarise the main changes, such as growth and new facilities",
+    "Give your opinion on village life",
+    "Explain why you like maps"
+   ],
+   "answer": 1,
+   "explanation": "Map overviews summarise main changes first; details follow in body paragraphs.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -267,6 +519,20 @@
    "sample": false
   },
   {
+   "id": "wr079",
+   "q": "Which is the best thesis for 'To what extent do you agree that homework is unnecessary'?",
+   "choices": [
+    "Homework is a topic that many people talk about often.",
+    "Some agree and some disagree about homework today.",
+    "I largely disagree, because homework consolidates learning when it is set in moderation.",
+    "This essay is about homework and schools and children."
+   ],
+   "answer": 2,
+   "explanation": "A thesis answers 'to what extent' with a clear, qualified position that the essay then defends.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr020",
    "q": "What is asked in IELTS Writing Task 2?",
    "choices": [
@@ -278,6 +544,20 @@
    "answer": 0,
    "explanation": "Task 2 gives a point of view, argument or problem to discuss, in at least 250 words, in both Academic and General Training.",
    "source": "IELTS Guide for Test Takers and IELTS test format pages, ielts.org; RoidNet original wording",
+   "sample": false
+  },
+  {
+   "id": "wr080",
+   "q": "Lexical resource is harmed most by:",
+   "choices": [
+    "Using common words accurately",
+    "Paraphrasing the question",
+    "Using collocations correctly",
+    "Using memorised phrases that do not fit the topic"
+   ],
+   "answer": 3,
+   "explanation": "Memorised chunks used off-topic show weak lexical control. Accurate common words beat wrong rare words.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -295,6 +575,20 @@
    "sample": false
   },
   {
+   "id": "wr081",
+   "q": "Which sentence uses formal academic style for a Task 2 essay on advertising?",
+   "choices": [
+    "It is argued that advertising influences children's eating habits.",
+    "Ads make kids want junk food all the time, you know.",
+    "I reckon adverts are bad for children, to be honest.",
+    "Children love ads and sweets and stuff like that."
+   ],
+   "answer": 0,
+   "explanation": "Formal academic style avoids contractions, slang and personal chat. 'It is argued that' is suitable.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr022",
    "q": "In Writing Task 2, the introduction should:",
    "choices": [
@@ -306,6 +600,20 @@
    "answer": 0,
    "explanation": "The best answer is: paraphrase the question and give your position. Arabic: السبب: المقدمة تعيد صياغة السؤال وتوضح موقفك.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr082",
+   "q": "Task 1 letter (General Training): you complain to a hotel manager. Which closing fits?",
+   "choices": [
+    "See you soon, love,",
+    "I look forward to your reply. Yours faithfully,",
+    "Cheers mate, bye for now,",
+    "Thanks a lot, best wishes to your family,"
+   ],
+   "answer": 1,
+   "explanation": "Formal letters close with Yours faithfully/sincerely. Informal closings harm register and task achievement.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -323,6 +631,20 @@
    "sample": false
   },
   {
+   "id": "wr083",
+   "q": "How should data be grouped in Task 1?",
+   "choices": [
+    "List every number in chart order",
+    "Write only the largest number",
+    "Group similar trends together and compare them",
+    "Repeat the overview with data"
+   ],
+   "answer": 2,
+   "explanation": "Selecting and grouping key features, not listing everything, is a core Task Achievement skill.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr024",
    "q": "Each body paragraph should start with:",
    "choices": [
@@ -334,6 +656,20 @@
    "answer": 2,
    "explanation": "The best answer is: a clear topic sentence. Arabic: السبب: جملة موضوع واضحة في بداية كل فقرة.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr084",
+   "q": "Which word describes a very small change?",
+   "choices": [
+    "Dramatic",
+    "Sharp",
+    "Enormous",
+    "Marginal"
+   ],
+   "answer": 3,
+   "explanation": "A marginal change is very small. Dramatic and sharp describe large or fast changes.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -351,6 +687,20 @@
    "sample": false
   },
   {
+   "id": "wr085",
+   "q": "Which sentence correctly uses the passive for a process?",
+   "choices": [
+    "The mixture is heated to 100 degrees and then cooled slowly.",
+    "They heat the mixture and I cool it slowly myself.",
+    "Heating mixture 100 degrees cooling slowly then.",
+    "The mixture heats itself because I want it to."
+   ],
+   "answer": 0,
+   "explanation": "Processes focus on stages, not people, so passive present simple is standard.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr026",
    "q": "Which linking word gives a result?",
    "choices": [
@@ -362,6 +712,20 @@
    "answer": 0,
    "explanation": "The best answer is: Therefore. Arabic: السبب: Therefore تفيد النتيجة.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr086",
+   "q": "A paragraph with three unrelated ideas mainly harms:",
+   "choices": [
+    "Pronunciation",
+    "Coherence and cohesion",
+    "Listening accuracy",
+    "Handwriting speed"
+   ],
+   "answer": 1,
+   "explanation": "One main idea per paragraph keeps writing coherent. Mixed ideas confuse the reader.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -379,31 +743,73 @@
    "sample": false
   },
   {
-   "id": "wr028",
-   "q": "The minimum word count for Task 1 is:",
+   "id": "wr087",
+   "q": "Which example best supports 'Public transport reduces pollution'?",
    "choices": [
-    "100 words",
-    "200 words",
-    "150 words",
-    "250 words"
+    "Pollution is bad and everyone knows it is bad.",
+    "My uncle owns a car and drives it every day.",
+    "When a city expanded its metro, car journeys in the centre fell by a fifth.",
+    "Buses are vehicles with seats and windows and doors."
    ],
    "answer": 2,
-   "explanation": "The best answer is: 150 words. Arabic: السبب: الحد الأدنى للمهمة الأولى 150 كلمة.",
-   "source": "RoidNet original, IELTS-style",
+   "explanation": "A specific, relevant example develops the idea. General repetition does not.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr028",
+   "q": "Task 1: which sentence best describes a fall from 60% to 30%?",
+   "choices": [
+    "The proportion doubled, rising from 60% to 30%.",
+    "The proportion stayed at 60% and 30% together.",
+    "The proportion was interesting at 60% to 30%.",
+    "The proportion halved, falling from 60% to 30% over the period."
+   ],
+   "answer": 3,
+   "explanation": "Halved is precise when a figure falls to half. Accurate trend language supports Task Achievement.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr088",
+   "q": "Task 2: if the question has two parts, what should you do?",
+   "choices": [
+    "Answer only the easier part",
+    "Merge them into one vague point",
+    "Ignore the second part if time is short",
+    "Answer both parts clearly"
+   ],
+   "answer": 3,
+   "explanation": "Task Response requires all parts of the question to be addressed.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
    "id": "wr029",
-   "q": "The minimum word count for Task 2 is:",
+   "q": "Task 2: which plan is strongest before writing?",
    "choices": [
-    "150 words",
-    "200 words",
-    "300 words",
-    "250 words"
+    "Decide your position, note two main ideas with examples, then write",
+    "Write immediately with no position",
+    "Copy the question as the plan",
+    "List twenty ideas with no examples"
    ],
-   "answer": 3,
-   "explanation": "The best answer is: 250 words. Arabic: السبب: الحد الأدنى للمهمة الثانية 250 كلمة.",
-   "source": "RoidNet original, IELTS-style",
+   "answer": 0,
+   "explanation": "Planning position and developed ideas prevents repetition and off-topic writing.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr089",
+   "q": "Which sentence shows good paraphrasing of 'a lot of people think'?",
+   "choices": [
+    "It is commonly held that",
+    "A lot of people think that",
+    "Many many people think think",
+    "People people a lot think"
+   ],
+   "answer": 0,
+   "explanation": "Academic paraphrases like 'it is commonly held that' show lexical range.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -421,17 +827,45 @@
    "sample": false
   },
   {
-   "id": "wr031",
-   "q": "A strong conclusion should:",
+   "id": "wr090",
+   "q": "What does grammatical range mean?",
    "choices": [
-    "add a brand new idea",
-    "restate your position and main points briefly",
-    "ask the examiner a question",
-    "repeat the introduction exactly"
+    "Writing only very long sentences",
+    "Using a variety of sentence structures accurately",
+    "Avoiding all complex sentences",
+    "Using past tense only"
    ],
    "answer": 1,
-   "explanation": "The best answer is: restate your position and main points briefly. Arabic: السبب: الخاتمة تعيد موقفك ونقاطك الرئيسية باختصار.",
-   "source": "RoidNet original, IELTS-style",
+   "explanation": "Range means simple, compound and complex sentences used flexibly, with accuracy.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr031",
+   "q": "Which sentence best links a paragraph back to the question?",
+   "choices": [
+    "Anyway, transport is a topic I like very much.",
+    "This shows that free transport can reduce both costs and pollution.",
+    "Next, I will write another paragraph about things.",
+    "Pollution, costs, transport, cities, people, buses."
+   ],
+   "answer": 1,
+   "explanation": "A link sentence ties the paragraph idea to the essay question, improving coherence.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr091",
+   "q": "Task 1: 'The figure remained stable at 20%' means:",
+   "choices": [
+    "It rose quickly to 20%",
+    "It fell to zero",
+    "It did not change, staying at 20%",
+    "It changed every year"
+   ],
+   "answer": 2,
+   "explanation": "Remained stable means stayed the same. Precise trend verbs matter.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -449,6 +883,20 @@
    "sample": false
   },
   {
+   "id": "wr092",
+   "q": "Which introduction word order is correct?",
+   "choices": [
+    "This essay discuss will both views before opinion my.",
+    "Discuss this essay both views will before my opinion.",
+    "My opinion before views both discuss essay this will.",
+    "This essay will discuss both views before giving my opinion."
+   ],
+   "answer": 3,
+   "explanation": "Clear word order supports grammatical accuracy from the first sentence.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr033",
    "q": "To support a main idea, you should give:",
    "choices": [
@@ -463,17 +911,45 @@
    "sample": false
   },
   {
-   "id": "wr034",
-   "q": "In a process diagram (Task 1), use mainly:",
+   "id": "wr093",
+   "q": "In Task 2, a balanced opinion is shown by:",
    "choices": [
-    "the passive voice and sequence words",
-    "your opinions",
-    "future plans only",
-    "questions"
+    "Acknowledging the other side while keeping your position clear",
+    "Changing position in every paragraph",
+    "Refusing to give any opinion",
+    "Copying both sides without comment"
    ],
    "answer": 0,
-   "explanation": "The best answer is: the passive voice and sequence words. Arabic: السبب: في وصف العمليات استخدم المبني للمجهول وكلمات التسلسل.",
-   "source": "RoidNet original, IELTS-style",
+   "explanation": "You can concede a point and still hold a clear position; inconsistency harms task response.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr034",
+   "q": "Task 1 process: which sequencer shows the final stage?",
+   "choices": [
+    "Finally,",
+    "Firstly,",
+    "Meanwhile,",
+    "For example,"
+   ],
+   "answer": 0,
+   "explanation": "Finally marks the last stage; firstly opens, meanwhile shows simultaneity.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr094",
+   "q": "Which collocation with 'threat' is correct academic English?",
+   "choices": [
+    "Make a threat to pose",
+    "Pose a threat",
+    "Do a threat",
+    "Give a pose threat"
+   ],
+   "answer": 1,
+   "explanation": "We say pose a threat/risk/challenge. Collocation accuracy is lexical resource.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -491,6 +967,20 @@
    "sample": false
   },
   {
+   "id": "wr095",
+   "q": "Task 1 table with many categories: best first step?",
+   "choices": [
+    "Copy the table into sentences row by row",
+    "Write your opinion on the topic",
+    "Find the highest, lowest and overall pattern for the overview",
+    "Start with the smallest number"
+   ],
+   "answer": 2,
+   "explanation": "Overview first: highest, lowest and overall pattern, then grouped details.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr036",
    "q": "Which word describes a small increase?",
    "choices": [
@@ -502,6 +992,20 @@
    "answer": 2,
    "explanation": "The best answer is: a slight rise. Arabic: السبب: slight rise تعني ارتفاعًا بسيطًا.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr096",
+   "q": "Which sentence uses a conditional well in Task 2?",
+   "choices": [
+    "If governments invest more yesterday, air improves tomorrow.",
+    "If cycling, governments air improve would city.",
+    "Governments would if cycling invested air city more.",
+    "If governments invested more in cycling, city air would improve."
+   ],
+   "answer": 3,
+   "explanation": "Second conditional (if + past, would + verb) is a higher-band structure when accurate.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -519,6 +1023,20 @@
    "sample": false
   },
   {
+   "id": "wr097",
+   "q": "Spelling errors in Writing:",
+   "choices": [
+    "Can lower lexical resource if they are frequent or unclear",
+    "Never matter at all",
+    "Always make the essay fail",
+    "Only matter in Task 1"
+   ],
+   "answer": 0,
+   "explanation": "Occasional slips are fine; frequent spelling errors that strain meaning lower lexical resource.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr038",
    "q": "'The figure remained stable' means it:",
    "choices": [
@@ -530,6 +1048,20 @@
    "answer": 0,
    "explanation": "The best answer is: did not change much. Arabic: السبب: remained stable تعني بقي ثابتًا تقريبًا.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr098",
+   "q": "Which phrase introduces a concession?",
+   "choices": [
+    "Firstly,",
+    "Admittedly,",
+    "In conclusion,",
+    "For example,"
+   ],
+   "answer": 1,
+   "explanation": "Admittedly concedes a point before returning to your argument, a coherence device.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -547,31 +1079,73 @@
    "sample": false
   },
   {
-   "id": "wr040",
-   "q": "A 'discuss both views' essay must:",
+   "id": "wr099",
+   "q": "Task 2 body paragraph structure: best order?",
    "choices": [
-    "cover one view only",
-    "avoid an opinion",
-    "cover both views and give your opinion",
-    "list statistics only"
+    "Example, conclusion, topic sentence, introduction",
+    "Linking word, statistic, new topic, opinion",
+    "Topic sentence, explanation, example, link back to the question",
+    "Opinion, unrelated story, question, title"
    ],
    "answer": 2,
-   "explanation": "The best answer is: cover both views and give your opinion. Arabic: السبب: ناقش الرأيين وأعطِ رأيك.",
-   "source": "RoidNet original, IELTS-style",
+   "explanation": "Topic sentence to explanation to example to link is a clear, coherent paragraph plan.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr040",
+   "q": "Which thesis fits 'Discuss both views' about zoos?",
+   "choices": [
+    "Zoos are places with animals and people visit them.",
+    "While zoos protect some species, I believe animals generally belong in natural habitats.",
+    "This essay will discuss zoos and animals and people.",
+    "I like zoos and I also do not like zoos at all."
+   ],
+   "answer": 1,
+   "explanation": "Both views acknowledged plus a clear opinion is the required task response.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr100",
+   "q": "Which overview fits a process with 6 stages?",
+   "choices": [
+    "Overall, I like this process very much indeed.",
+    "First, the beans are harvested by workers in fields.",
+    "The process is interesting and has stages in it.",
+    "Overall, the process consists of six main stages, from harvesting to packaging."
+   ],
+   "answer": 3,
+   "explanation": "Process overviews state the number of stages and start/end points, without details.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
    "id": "wr041",
-   "q": "Good time management in Writing is about:",
+   "q": "What is the best use of the first 5 minutes of Task 2?",
    "choices": [
-    "60 minutes for Task 1",
-    "10 minutes for both",
-    "writing Task 2 first always",
-    "20 minutes for Task 1 and 40 for Task 2"
+    "Write the conclusion first",
+    "Memorise an introduction",
+    "Analyse the question, decide your position and plan ideas",
+    "Count words in the question"
    ],
-   "answer": 3,
-   "explanation": "The best answer is: 20 minutes for Task 1 and 40 for Task 2. Arabic: السبب: نحو 20 دقيقة للمهمة الأولى و40 للثانية.",
-   "source": "RoidNet original, IELTS-style",
+   "answer": 2,
+   "explanation": "Analysing and planning first prevents answering the wrong question.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr101",
+   "q": "What is a safe time plan for Writing?",
+   "choices": [
+    "About 20 minutes for Task 1 and 40 for Task 2, including checking",
+    "50 minutes for Task 1 and 10 for Task 2",
+    "Write Task 2 only and skip Task 1",
+    "Spend all time planning, write at the end"
+   ],
+   "answer": 0,
+   "explanation": "Task 2 carries more weight, so give it about twice the time, and leave checking time.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -589,17 +1163,45 @@
    "sample": false
   },
   {
-   "id": "wr043",
-   "q": "Which is the best overview sentence?",
+   "id": "wr102",
+   "q": "Which sentence best describes a peak in data?",
    "choices": [
-    "Sales were 20 in 2000 and 30 in 2001 and 40 in 2002.",
-    "Overall, sales rose in both countries, but growth was faster in the first.",
-    "I think sales are interesting.",
-    "The chart is a bar chart with two countries."
+    "Unemployment was a mountain in 2009 at 12%.",
+    "Unemployment peaked at 12% in 2009 before falling steadily.",
+    "Unemployment peaked down to 12% and rose after.",
+    "Unemployment did a peak thing in the year 2009."
    ],
    "answer": 1,
-   "explanation": "The best answer is: Overall, sales rose in both countries, but growth was faster in the first.. Arabic: السبب: النظرة العامة تلخص الاتجاه الرئيسي بدون أرقام.",
-   "source": "RoidNet original, IELTS-style",
+   "explanation": "Peaked at + figure + time is precise Task 1 language.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr043",
+   "q": "Which overview fits a chart where all categories rose, one fastest?",
+   "choices": [
+    "Overall, all categories increased, with online sales growing by far the fastest.",
+    "Overall, online sales are the best category to buy.",
+    "In 2010, online sales were 5% and shops were 40%.",
+    "The chart has categories and years and percentages."
+   ],
+   "answer": 0,
+   "explanation": "Overviews summarise the overall pattern and the standout trend, without data.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr103",
+   "q": "Memorised introductions that ignore the question harm:",
+   "choices": [
+    "Pronunciation",
+    "Listening",
+    "Task response",
+    "Reading speed"
+   ],
+   "answer": 2,
+   "explanation": "Examiners reward answering the actual question, not reproduced text.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -617,6 +1219,20 @@
    "sample": false
   },
   {
+   "id": "wr104",
+   "q": "Which word is a suitable synonym for 'important' in an essay?",
+   "choices": [
+    "Bigly",
+    "Importanter",
+    "Thingy",
+    "Crucial"
+   ],
+   "answer": 3,
+   "explanation": "Crucial, vital and significant are academic synonyms; invented forms harm accuracy.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr045",
    "q": "A sentence with a range of structures is:",
    "choices": [
@@ -628,6 +1244,20 @@
    "answer": 3,
    "explanation": "The best answer is: Although prices rose, demand remained high because incomes grew.. Arabic: السبب: جملة مركبة تظهر تنوع التراكيب.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr105",
+   "q": "General Training letter: which sentence makes a polite request?",
+   "choices": [
+    "Could you please send me a replacement as soon as possible?",
+    "Send me a new one now, I demand it.",
+    "You must to send replacement quickly please.",
+    "I want new thing, give me it today please."
+   ],
+   "answer": 0,
+   "explanation": "Polite modal requests suit formal and semi-formal letters.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -645,6 +1275,20 @@
    "sample": false
   },
   {
+   "id": "wr106",
+   "q": "Coherence is improved by:",
+   "choices": [
+    "Starting every sentence with 'And'",
+    "Ordering ideas from general to specific within a paragraph",
+    "Using a linking word in every sentence",
+    "Writing one sentence per paragraph always"
+   ],
+   "answer": 1,
+   "explanation": "Logical progression matters more than mechanical linking words in every sentence.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr047",
    "q": "In General Training Task 1, you write:",
    "choices": [
@@ -656,6 +1300,20 @@
    "answer": 1,
    "explanation": "The best answer is: a letter. Arabic: السبب: في التدريب العام المهمة الأولى رسالة.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr107",
+   "q": "Which sentence compares data accurately?",
+   "choices": [
+    "Spending on health was more higher then education years.",
+    "Health spending higher education both years was.",
+    "Spending on health was higher than spending on education in both years.",
+    "Spending health education higher was in years both."
+   ],
+   "answer": 2,
+   "explanation": "Accurate comparative structure with a clear time reference describes data well.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -673,6 +1331,20 @@
    "sample": false
   },
   {
+   "id": "wr108",
+   "q": "Task 2: 'Some people say...' in the introduction should be:",
+   "choices": [
+    "Copied exactly to save time",
+    "Removed completely",
+    "Turned into a question",
+    "Paraphrased, not copied word for word"
+   ],
+   "answer": 3,
+   "explanation": "Paraphrasing the prompt shows lexical resource; copying shows none.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr049",
    "q": "Which phrase introduces an example?",
    "choices": [
@@ -684,6 +1356,20 @@
    "answer": 3,
    "explanation": "The best answer is: For instance. Arabic: السبب: For instance تقدم مثالًا.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr109",
+   "q": "Which ending is best for a Task 2 essay?",
+   "choices": [
+    "In conclusion, while both views have merit, I believe free education benefits society most.",
+    "In conclusion, that is all I have to say about this topic.",
+    "So yeah, free education is good and that is the end.",
+    "Finally, a new idea: space travel should also be free."
+   ],
+   "answer": 0,
+   "explanation": "A strong conclusion restates a clear position and summarises, without slang or new ideas.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -701,6 +1387,20 @@
    "sample": false
   },
   {
+   "id": "wr110",
+   "q": "What does 'lexical resource' include besides vocabulary size?",
+   "choices": [
+    "Handwriting and speed",
+    "Collocation, paraphrase and spelling accuracy",
+    "Memorised essays",
+    "Number of paragraphs"
+   ],
+   "answer": 1,
+   "explanation": "Lexical resource is range plus precision: collocations, paraphrase and spelling.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr051",
    "q": "To compare two figures, you can write:",
    "choices": [
@@ -712,6 +1412,20 @@
    "answer": 1,
    "explanation": "The best answer is: twice as high as. Arabic: السبب: twice as high as للمقارنة الدقيقة.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr111",
+   "q": "Task 1: which sentence selects data well?",
+   "choices": [
+    "In 2010 it was 15, in 2011 it was 16, in 2012 it was 17.",
+    "Internet is useful and many people like it very much.",
+    "In contrast, only 15% of rural homes had internet access, compared with 70% in cities.",
+    "The chart shows percentages and years and places."
+   ],
+   "answer": 2,
+   "explanation": "Selecting a clear contrast with supporting figures beats listing every number.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -729,17 +1443,45 @@
    "sample": false
   },
   {
-   "id": "wr053",
-   "q": "In Task 2, memorised essays are risky because:",
+   "id": "wr112",
+   "q": "Which structure shows grammatical range in Task 1?",
    "choices": [
-    "examiners love them",
-    "they are always too short",
-    "they use good grammar",
-    "they may not answer the actual question"
+    "Prices rose. Prices stable. Prices 2010. Prices then.",
+    "Rising prices sharp 2010 stable then prices.",
+    "Prices having rise sharp and stable remain then.",
+    "Having risen sharply in 2010, prices then remained stable."
    ],
    "answer": 3,
-   "explanation": "The best answer is: they may not answer the actual question. Arabic: السبب: المقالات المحفوظة قد لا تجيب عن السؤال الفعلي.",
-   "source": "RoidNet original, IELTS-style",
+   "explanation": "Participle clauses and varied structures, used accurately, raise grammatical range.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr053",
+   "q": "Why is copying a model essay dangerous?",
+   "choices": [
+    "Examiners love copied essays",
+    "It may not answer your question and shows no real language ability",
+    "It guarantees a high band",
+    "It is faster than planning"
+   ],
+   "answer": 1,
+   "explanation": "Memorised or copied text that misses the question loses task response marks. No band is guaranteed.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr113",
+   "q": "A Task 2 essay that is far below 250 words will:",
+   "choices": [
+    "Lose marks because ideas cannot be fully developed",
+    "Gain marks for being short",
+    "Be marked only on spelling",
+    "Automatically pass"
+   ],
+   "answer": 0,
+   "explanation": "Under-length answers cannot develop ideas fully and lose task response marks. No band is promised by length alone.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -757,6 +1499,20 @@
    "sample": false
   },
   {
+   "id": "wr114",
+   "q": "Which phrase is best for giving your opinion formally?",
+   "choices": [
+    "I reckon,",
+    "In my view,",
+    "You know,",
+    "Honestly guys,"
+   ],
+   "answer": 1,
+   "explanation": "In my view / I believe are formal opinion phrases for Task 2.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr055",
    "q": "Paragraphs help the reader by:",
    "choices": [
@@ -768,6 +1524,20 @@
    "answer": 1,
    "explanation": "The best answer is: grouping related ideas together. Arabic: السبب: الفقرات تجمع الأفكار المرتبطة.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr115",
+   "q": "Task 1 letter to a manager about noise: best tone?",
+   "choices": [
+    "Angry and threatening",
+    "Joking and informal",
+    "Polite but clear about the problem and requested action",
+    "Vague with no request"
+   ],
+   "answer": 2,
+   "explanation": "Tone and purpose must match: polite, clear problem, clear request.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -785,6 +1555,20 @@
    "sample": false
   },
   {
+   "id": "wr116",
+   "q": "Which sentence links ideas with a relative clause?",
+   "choices": [
+    "Cities invest parks healthier residents tend have.",
+    "Cities, parks, residents, healthier, tend, invest.",
+    "That cities invest in parks residents healthier tend.",
+    "Cities that invest in parks tend to have healthier residents."
+   ],
+   "answer": 3,
+   "explanation": "Relative clauses (that/which/who) add grammatical range when accurate.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr057",
    "q": "Data in Task 1 should be:",
    "choices": [
@@ -799,17 +1583,45 @@
    "sample": false
   },
   {
-   "id": "wr058",
-   "q": "If you finish early, you should:",
+   "id": "wr117",
+   "q": "What should you do in the last minutes of Writing?",
    "choices": [
-    "check grammar, spelling and word count",
-    "add a new paragraph with new ideas",
-    "leave immediately",
-    "rewrite everything"
+    "Check verb forms, articles, spelling and word count",
+    "Add a new body paragraph",
+    "Rewrite the whole essay",
+    "Copy the question again"
    ],
    "answer": 0,
-   "explanation": "The best answer is: check grammar, spelling and word count. Arabic: السبب: راجع القواعد والإملاء وعدد الكلمات.",
-   "source": "RoidNet original, IELTS-style",
+   "explanation": "Checking catches slips in grammar and spelling that affect accuracy criteria.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr058",
+   "q": "Checking your Writing should focus first on:",
+   "choices": [
+    "Adding more linking words everywhere",
+    "Making sentences longer",
+    "Verb forms, subject-verb agreement and spelling",
+    "Changing your opinion"
+   ],
+   "answer": 2,
+   "explanation": "Accuracy slips in verbs and spelling affect grammar and lexical criteria.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
+   "id": "wr118",
+   "q": "Which overview is best for a table comparing 4 countries' spending?",
+   "choices": [
+    "Overall, spending is a very important topic for countries.",
+    "Overall, Country A spent the most in both years, while Country D consistently spent the least.",
+    "Country A spent 10, Country B spent 9, Country C spent 8.",
+    "I think Country A is the best country in the table."
+   ],
+   "answer": 1,
+   "explanation": "Overviews compare extremes and overall pattern without listing all data or opinions.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   },
   {
@@ -827,6 +1639,20 @@
    "sample": false
   },
   {
+   "id": "wr119",
+   "q": "A strong Task 2 argument needs:",
+   "choices": [
+    "Only strong feelings",
+    "Many linking words with no ideas",
+    "A clear claim, reasoning and evidence or example",
+    "A famous quote only"
+   ],
+   "answer": 2,
+   "explanation": "Claim plus reasoning plus support is the core of task response development.",
+   "source": "Original, IELTS writing criteria practice",
+   "sample": false
+  },
+  {
    "id": "wr060",
    "q": "A band 7 essay shows:",
    "choices": [
@@ -838,6 +1664,20 @@
    "answer": 2,
    "explanation": "The best answer is: clear ideas, good organisation and varied language with some errors. Arabic: السبب: الدرجة 7: أفكار واضحة وتنظيم جيد ولغة متنوعة مع بعض الأخطاء.",
    "source": "RoidNet original, IELTS-style",
+   "sample": false
+  },
+  {
+   "id": "wr120",
+   "q": "Which sentence avoids repetition of 'good'?",
+   "choices": [
+    "Exercise is good and good for good health and good mood.",
+    "Good exercise is good because good health is good.",
+    "Exercise good good good for body mind health good.",
+    "Regular exercise has numerous benefits for both body and mind."
+   ],
+   "answer": 3,
+   "explanation": "Varied precise vocabulary (numerous benefits) shows lexical resource better than repeating good.",
+   "source": "Original, IELTS writing criteria practice",
    "sample": false
   }
  ]

@@ -15,6 +15,20 @@
    "sample": false
   },
   {
+   "id": "v061",
+   "q": "The new policy had a significant _____ on small businesses.",
+   "choices": [
+    "impact",
+    "affect",
+    "effected",
+    "impression"
+   ],
+   "answer": 0,
+   "explanation": "'Have an impact on' is the natural collocation. 'Affect' is a verb, so it cannot follow 'a significant'.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v002",
    "q": "Choose the word closest in meaning to METICULOUS:",
    "choices": [
@@ -26,6 +40,20 @@
    "answer": 2,
    "explanation": "Meticulous means showing great attention to detail. Arabic: دقيق جدا",
    "source": "Original, IELTS band 7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v062",
+   "q": "Researchers need to _____ more data before they can draw firm conclusions.",
+   "choices": [
+    "collecting",
+    "gather",
+    "gathers",
+    "gathered"
+   ],
+   "answer": 1,
+   "explanation": "After 'need to' use the base verb 'gather'. The other forms do not fit after 'to'.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -43,6 +71,20 @@
    "sample": false
   },
   {
+   "id": "v063",
+   "q": "In the essay, 'a wide range of' is closest in meaning to:",
+   "choices": [
+    "a long distance from",
+    "a small number of",
+    "many different kinds of",
+    "the highest level of"
+   ],
+   "answer": 2,
+   "explanation": "'A wide range of' means many different kinds. It is about variety, not distance or number alone.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v004",
    "q": "Choose the word closest in meaning to PRAGMATIC:",
    "choices": [
@@ -54,6 +96,20 @@
    "answer": 3,
    "explanation": "Pragmatic means dealing with problems in a practical way. Arabic: عملي / واقعي",
    "source": "Original, IELTS band 7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v064",
+   "q": "The price of housing has risen _____ over the last decade.",
+   "choices": [
+    "sharp",
+    "sharpen",
+    "sharpness",
+    "sharply"
+   ],
+   "answer": 3,
+   "explanation": "An adverb modifies the verb 'has risen', so 'sharply' is correct. 'Sharp' is an adjective.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -71,6 +127,20 @@
    "sample": false
   },
   {
+   "id": "v065",
+   "q": "Which phrase best paraphrases 'children who grow up in cities'?",
+   "choices": [
+    "young people raised in urban areas",
+    "kids who stand up in towns",
+    "children who visit cities",
+    "adults born in villages"
+   ],
+   "answer": 0,
+   "explanation": "Paraphrasing changes words but keeps meaning: grow up = raised, cities = urban areas.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v006",
    "q": "Choose the OPPOSITE of RELUCTANT:",
    "choices": [
@@ -82,6 +152,20 @@
    "answer": 3,
    "explanation": "Reluctant means unwilling; the opposite is eager. Arabic: متردد - متحمس",
    "source": "Original, IELTS band 6 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v066",
+   "q": "The government plans to _____ stricter rules on advertising to children.",
+   "choices": [
+    "introducing",
+    "introduce",
+    "introduction",
+    "introduced"
+   ],
+   "answer": 1,
+   "explanation": "After 'plans to' use the base verb 'introduce', meaning to start using something new.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -99,6 +183,20 @@
    "sample": false
   },
   {
+   "id": "v067",
+   "q": "'Approximately 40 percent' means:",
+   "choices": [
+    "exactly 40 percent",
+    "more than 40 percent",
+    "about 40 percent",
+    "less than 40 percent"
+   ],
+   "answer": 2,
+   "explanation": "'Approximately' means about, not exactly. In Task 1, do not turn an approximate figure into an exact one.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v008",
    "q": "Choose the word closest in meaning to CONTROVERSIAL:",
    "choices": [
@@ -110,6 +208,20 @@
    "answer": 3,
    "explanation": "Controversial means causing public disagreement. Arabic: مثير للجدل",
    "source": "Original, IELTS band 6 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v068",
+   "q": "Students must meet the _____ for the course before they enrol.",
+   "choices": [
+    "requires",
+    "required",
+    "requiring",
+    "requirements"
+   ],
+   "answer": 3,
+   "explanation": "After 'the' and before 'for', a plural noun is needed: 'requirements' (conditions you must satisfy).",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -127,6 +239,20 @@
    "sample": false
   },
   {
+   "id": "v069",
+   "q": "Which word collocates with 'make': make a _____",
+   "choices": [
+    "decision",
+    "homework",
+    "research",
+    "knowledge"
+   ],
+   "answer": 0,
+   "explanation": "English says 'make a decision' but 'do homework' and 'do research'. Collocations must be learned as pairs.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v010",
    "q": "Choose the word closest in meaning to FEASIBLE:",
    "choices": [
@@ -138,6 +264,20 @@
    "answer": 1,
    "explanation": "Feasible means possible and practical to do. Arabic: ممكن التنفيذ",
    "source": "Original, IELTS band 7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v070",
+   "q": "The study found a strong _____ between sleep and memory.",
+   "choices": [
+    "chain of shops",
+    "link",
+    "missing part",
+    "official letter"
+   ],
+   "answer": 1,
+   "explanation": "A 'link between' two things is a connection. This is common academic vocabulary for cause and relation.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -155,6 +295,20 @@
    "sample": false
   },
   {
+   "id": "v071",
+   "q": "To 'take into account' means to:",
+   "choices": [
+    "count money",
+    "open a bank account",
+    "consider",
+    "ignore completely"
+   ],
+   "answer": 2,
+   "explanation": "'Take into account' is a phrase meaning consider. Do not translate it word by word.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v012",
    "q": "Choose the word closest in meaning to RESILIENT:",
    "choices": [
@@ -166,6 +320,20 @@
    "answer": 3,
    "explanation": "Resilient means able to withstand or recover from difficulty. Arabic: مرن / قادر على التعافي",
    "source": "Original, IELTS band 7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v072",
+   "q": "Air pollution is a _____ problem in many large cities.",
+   "choices": [
+    "seriously",
+    "seriousness",
+    "series",
+    "serious"
+   ],
+   "answer": 3,
+   "explanation": "An adjective describes the noun 'problem', so 'serious' fits. 'Seriously' is an adverb.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -183,6 +351,20 @@
    "sample": false
   },
   {
+   "id": "v073",
+   "q": "The number of visitors declined _____ in winter.",
+   "choices": [
+    "gradually",
+    "gradual",
+    "graduate",
+    "graduation"
+   ],
+   "answer": 0,
+   "explanation": "'Gradually' means slowly, step by step, and modifies the verb 'declined'.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v014",
    "q": "Choose the word closest in meaning to COMPREHENSIVE:",
    "choices": [
@@ -194,6 +376,20 @@
    "answer": 3,
    "explanation": "Comprehensive means covering everything thoroughly. Arabic: شامل",
    "source": "Original, IELTS band 6 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v074",
+   "q": "Which is the best paraphrase of 'a large number of people'?",
+   "choices": [
+    "a big size of people",
+    "many people",
+    "people with large numbers",
+    "the largest person"
+   ],
+   "answer": 1,
+   "explanation": "Paraphrase keeps the idea simple: a large number of = many. Size words do not work here.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -211,6 +407,20 @@
    "sample": false
   },
   {
+   "id": "v075",
+   "q": "Companies often _____ money in new technology to stay competitive.",
+   "choices": [
+    "spend to",
+    "investing",
+    "invest",
+    "investment"
+   ],
+   "answer": 2,
+   "explanation": "'Invest money in' is the collocation. 'Investment' is a noun and cannot be the verb here.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v016",
    "q": "Choose the word closest in meaning to SUBSEQUENT:",
    "choices": [
@@ -222,6 +432,20 @@
    "answer": 3,
    "explanation": "Subsequent means coming after something in time. Arabic: لاحق / تال",
    "source": "Original, IELTS band 7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v076",
+   "q": "'In contrast' is used to show:",
+   "choices": [
+    "a result",
+    "an example",
+    "a similar idea",
+    "a difference"
+   ],
+   "answer": 3,
+   "explanation": "'In contrast' introduces an opposite or different point. 'Therefore' shows result and 'for example' gives an example.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -239,6 +463,20 @@
    "sample": false
   },
   {
+   "id": "v077",
+   "q": "The report highlights the _____ of early education.",
+   "choices": [
+    "importance",
+    "important",
+    "importantly",
+    "import"
+   ],
+   "answer": 0,
+   "explanation": "After 'the' and before 'of', use the noun 'importance'.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v018",
    "q": "Choose the word closest in meaning to PHENOMENON:",
    "choices": [
@@ -250,6 +488,20 @@
    "answer": 2,
    "explanation": "A phenomenon is a fact or event that can be observed. Arabic: ظاهرة",
    "source": "Original, IELTS band 6 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v078",
+   "q": "People in rural areas often have less _____ to hospitals.",
+   "choices": [
+    "accessible",
+    "access",
+    "accessing",
+    "accessed"
+   ],
+   "answer": 1,
+   "explanation": "'Have access to' means be able to reach or use something. The noun 'access' fits after 'less'.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -267,6 +519,20 @@
    "sample": false
   },
   {
+   "id": "v079",
+   "q": "Which verb goes with 'a conclusion': _____ a conclusion",
+   "choices": [
+    "make up",
+    "do",
+    "reach",
+    "take off"
+   ],
+   "answer": 2,
+   "explanation": "We 'reach' or 'draw' a conclusion. 'Do a conclusion' is not natural English.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v020",
    "q": "Choose the word closest in meaning to UNDERMINE:",
    "choices": [
@@ -278,6 +544,20 @@
    "answer": 1,
    "explanation": "To undermine is to weaken gradually. Arabic: يقوض / يضعف",
    "source": "Original, IELTS band 7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v080",
+   "q": "The new road will _____ journey times for commuters.",
+   "choices": [
+    "reduction",
+    "reduced",
+    "reducing",
+    "reduce"
+   ],
+   "answer": 3,
+   "explanation": "After 'will' use the base verb 'reduce', meaning make smaller.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -295,6 +575,20 @@
    "sample": false
   },
   {
+   "id": "v081",
+   "q": "'On the other hand' is closest in use to:",
+   "choices": [
+    "however",
+    "for instance",
+    "as a result",
+    "in addition"
+   ],
+   "answer": 0,
+   "explanation": "Both 'on the other hand' and 'however' introduce a contrasting point.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v022",
    "q": "Choose the word closest in meaning to CRUCIAL:",
    "choices": [
@@ -306,6 +600,20 @@
    "answer": 0,
    "explanation": "Crucial means decisive or very important. Arabic: حاسم / بالغ الأهمية",
    "source": "Original, IELTS band 6 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v082",
+   "q": "Exercise can improve both physical and _____ health.",
+   "choices": [
+    "mentally",
+    "mental",
+    "mentality",
+    "mention"
+   ],
+   "answer": 1,
+   "explanation": "An adjective pairs with 'physical': physical and mental health. 'Mentally' is an adverb.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -323,6 +631,20 @@
    "sample": false
   },
   {
+   "id": "v083",
+   "q": "The survey was carried _____ in three countries.",
+   "choices": [
+    "on with",
+    "up to",
+    "out",
+    "off from"
+   ],
+   "answer": 2,
+   "explanation": "'Carry out' means do or complete a task, such as a survey or research.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v024",
    "q": "Choose the word closest in meaning to IMPLICIT:",
    "choices": [
@@ -334,6 +656,20 @@
    "answer": 2,
    "explanation": "Implicit means implied though not plainly expressed. Arabic: ضمني",
    "source": "Original, IELTS band 8 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v084",
+   "q": "A 'beneficial' change is one that is:",
+   "choices": [
+    "harmful and costly",
+    "sudden and strange",
+    "small and hidden",
+    "helpful and good"
+   ],
+   "answer": 3,
+   "explanation": "'Beneficial' comes from benefit: it helps. Its opposite in meaning here is harmful.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -351,6 +687,20 @@
    "sample": false
   },
   {
+   "id": "v085",
+   "q": "The city aims to _____ traffic congestion by improving buses.",
+   "choices": [
+    "tackle",
+    "tackled",
+    "tackling",
+    "tackles"
+   ],
+   "answer": 0,
+   "explanation": "After 'aims to' use the base verb. 'Tackle a problem' means deal with it.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v026",
    "q": "Choose the word closest in meaning to ADVERSE:",
    "choices": [
@@ -362,6 +712,20 @@
    "answer": 2,
    "explanation": "Adverse means harmful or unfavorable, as in adverse effects. Arabic: ضار / معاكس",
    "source": "Original, IELTS band 7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v086",
+   "q": "Which phrase means 'because of this'?",
+   "choices": [
+    "in spite of this",
+    "as a result",
+    "on the contrary",
+    "for example"
+   ],
+   "answer": 1,
+   "explanation": "'As a result' shows a result or consequence. 'In spite of' shows contrast with an obstacle.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -379,6 +743,20 @@
    "sample": false
   },
   {
+   "id": "v087",
+   "q": "Online learning offers greater _____ for working parents.",
+   "choices": [
+    "flexible",
+    "flexibly",
+    "flexibility",
+    "flex"
+   ],
+   "answer": 2,
+   "explanation": "After 'greater' a noun is needed: 'flexibility', the ability to change times or plans easily.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v028",
    "q": "Choose the word closest in meaning to COHERENT:",
    "choices": [
@@ -393,17 +771,45 @@
    "sample": false
   },
   {
-   "id": "v029",
-   "q": "Choose the OPPOSITE of SCARCE resources:",
+   "id": "v088",
+   "q": "The data _____ that younger workers change jobs more often.",
    "choices": [
-    "shared",
-    "depleted",
-    "plentiful",
-    "hidden"
+    "suggests to",
+    "suggestion",
+    "suggesting",
+    "suggest"
    ],
-   "answer": 2,
-   "explanation": "Scarce means few; plentiful means many. Arabic: نادر - وافر",
-   "source": "Original, IELTS band 6 vocabulary",
+   "answer": 3,
+   "explanation": "'Data' is treated as plural in much academic writing, and 'suggest that' introduces a finding.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
+   "id": "v029",
+   "q": "Choose the word closest in meaning to RELIABLE:",
+   "choices": [
+    "very expensive",
+    "able to be trusted",
+    "hard to find",
+    "quick to change"
+   ],
+   "answer": 1,
+   "explanation": "Reliable means trustworthy and consistent, for people, machines and information.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
+   "id": "v089",
+   "q": "To 'run out of' time means to:",
+   "choices": [
+    "have no time left",
+    "run outside quickly",
+    "save extra time",
+    "measure time exactly"
+   ],
+   "answer": 0,
+   "explanation": "'Run out of' means finish the supply of something. It is common in Speaking.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -421,6 +827,20 @@
    "sample": false
   },
   {
+   "id": "v090",
+   "q": "The essay discusses the advantages and _____ of tourism.",
+   "choices": [
+    "disadvantageous",
+    "disadvantages",
+    "disadvantaged",
+    "disadvantage"
+   ],
+   "answer": 1,
+   "explanation": "Parallel structure: advantages and disadvantages, both plural nouns.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v031",
    "q": "Choose the word closest in meaning to DIVERSE:",
    "choices": [
@@ -432,6 +852,20 @@
    "answer": 1,
    "explanation": "Diverse means showing a great deal of variety. Arabic: متنوع",
    "source": "Original, IELTS band 6 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v091",
+   "q": "Which word means 'happening every year'?",
+   "choices": [
+    "manual",
+    "annualy",
+    "annual",
+    "anniversary"
+   ],
+   "answer": 2,
+   "explanation": "'Annual' means yearly, as in annual income or an annual report.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -449,6 +883,20 @@
    "sample": false
   },
   {
+   "id": "v092",
+   "q": "Parents should _____ their children to read every day.",
+   "choices": [
+    "encouragement",
+    "encouraging",
+    "encourages",
+    "encourage"
+   ],
+   "answer": 3,
+   "explanation": "'Encourage someone to do something' is the pattern. After 'should' use the base verb.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v033",
    "q": "Choose the word closest in meaning to SCRUTINIZE:",
    "choices": [
@@ -460,6 +908,20 @@
    "answer": 0,
    "explanation": "To scrutinize is to inspect closely. Arabic: يدقق / يفحص بعناية",
    "source": "Original, IELTS band 7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v093",
+   "q": "'Due to' is closest in meaning to:",
+   "choices": [
+    "because of",
+    "in spite of",
+    "instead of",
+    "apart from"
+   ],
+   "answer": 0,
+   "explanation": "'Due to' gives a reason: due to rain = because of rain.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -477,6 +939,20 @@
    "sample": false
   },
   {
+   "id": "v094",
+   "q": "The new library is _____ in the centre of the town.",
+   "choices": [
+    "locating",
+    "located",
+    "location",
+    "locate"
+   ],
+   "answer": 1,
+   "explanation": "'Be located' means be situated in a place. The passive form is needed here.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v035",
    "q": "Choose the OPPOSITE of GENUINE:",
    "choices": [
@@ -488,6 +964,20 @@
    "answer": 3,
    "explanation": "Genuine means authentic; the opposite is fake. Arabic: أصلي - مزيف",
    "source": "Original, IELTS band 6 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v095",
+   "q": "Which collocation is correct?",
+   "choices": [
+    "strong traffic",
+    "big traffic",
+    "heavy traffic",
+    "hard traffic"
+   ],
+   "answer": 2,
+   "explanation": "Traffic is 'heavy' when there is a lot of it. Learn adjectives with their nouns.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -505,17 +995,45 @@
    "sample": false
   },
   {
-   "id": "v037",
-   "q": "Choose the word closest in meaning to INEVITABLE:",
+   "id": "v096",
+   "q": "Students who revise regularly tend to _____ better in exams.",
    "choices": [
-    "certain to happen",
-    "easy to avoid",
-    "hard to notice",
-    "quick to finish"
+    "performance",
+    "performing",
+    "performed",
+    "perform"
+   ],
+   "answer": 3,
+   "explanation": "After 'tend to' use the base verb 'perform', meaning do or achieve.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
+   "id": "v037",
+   "q": "Choose the word closest in meaning to GRADUAL:",
+   "choices": [
+    "happening slowly over time",
+    "sudden and complete",
+    "very important",
+    "easy to measure"
    ],
    "answer": 0,
-   "explanation": "Inevitable means certain to happen. Arabic: حتمي، لا يمكن تجنبه",
-   "source": "Original, IELTS band 6-7 vocabulary",
+   "explanation": "Gradual change happens step by step, the opposite of sudden.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
+   "id": "v097",
+   "q": "'Nevertheless' is used to show:",
+   "choices": [
+    "contrast despite something",
+    "a clear example",
+    "the final result",
+    "a list of items"
+   ],
+   "answer": 0,
+   "explanation": "'Nevertheless' means in spite of that. It links two ideas that seem to oppose each other.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -533,6 +1051,20 @@
    "sample": false
   },
   {
+   "id": "v098",
+   "q": "The company has a _____ of 500 employees.",
+   "choices": [
+    "workplace",
+    "workforce",
+    "workshop",
+    "homework"
+   ],
+   "answer": 1,
+   "explanation": "'Workforce' means all the people who work for a company or in a country.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v039",
    "q": "Choose the word closest in meaning to DECLINE:",
    "choices": [
@@ -544,6 +1076,20 @@
    "answer": 2,
    "explanation": "Decline means to become less or worse. Arabic: ينخفض أو يتراجع",
    "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v099",
+   "q": "Which phrase paraphrases 'in the future' in a formal essay?",
+   "choices": [
+    "after tomorrow morning",
+    "next week only",
+    "in the years ahead",
+    "at the weekend"
+   ],
+   "answer": 2,
+   "explanation": "'In the years ahead' is a formal paraphrase for the future in Task 2 conclusions.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -561,6 +1107,20 @@
    "sample": false
   },
   {
+   "id": "v100",
+   "q": "Smoking can _____ serious damage to the lungs.",
+   "choices": [
+    "make to",
+    "do with",
+    "bring up",
+    "cause"
+   ],
+   "answer": 3,
+   "explanation": "'Cause damage' is the collocation. 'Do damage' exists, but 'cause serious damage' is the natural academic pair here.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v041",
    "q": "Choose the word closest in meaning to CONSEQUENCE:",
    "choices": [
@@ -572,6 +1132,20 @@
    "answer": 0,
    "explanation": "Consequence means a result of an action. Arabic: نتيجة أو عاقبة",
    "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v101",
+   "q": "The results were _____ with earlier studies.",
+   "choices": [
+    "consistent",
+    "consist",
+    "consistency",
+    "consistently"
+   ],
+   "answer": 0,
+   "explanation": "'Be consistent with' means agree with or match. An adjective follows 'were'.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -589,6 +1163,20 @@
    "sample": false
   },
   {
+   "id": "v102",
+   "q": "To 'keep up with' technology means to:",
+   "choices": [
+    "hold it above your head",
+    "stay at the same level as it changes",
+    "stop using it completely",
+    "buy the most expensive model"
+   ],
+   "answer": 1,
+   "explanation": "'Keep up with' means move or learn as fast as something changes.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v043",
    "q": "Choose the word closest in meaning to FACTOR:",
    "choices": [
@@ -600,6 +1188,20 @@
    "answer": 2,
    "explanation": "Factor means one thing that affects a result. Arabic: عامل مؤثر",
    "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v103",
+   "q": "Which noun means 'the money a person earns from work'?",
+   "choices": [
+    "outcome",
+    "invention",
+    "income",
+    "increase"
+   ],
+   "answer": 2,
+   "explanation": "'Income' is money received, usually from work. 'Outcome' is a result.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -617,6 +1219,20 @@
    "sample": false
   },
   {
+   "id": "v104",
+   "q": "The government should _____ action to reduce air pollution.",
+   "choices": [
+    "make",
+    "do up",
+    "give off",
+    "take"
+   ],
+   "answer": 3,
+   "explanation": "'Take action' is the fixed collocation, like take steps or take measures.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v045",
    "q": "Choose the word closest in meaning to IMPACT:",
    "choices": [
@@ -628,6 +1244,20 @@
    "answer": 0,
    "explanation": "Impact means a strong effect. Arabic: تأثير قوي",
    "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v105",
+   "q": "'In terms of' is used to:",
+   "choices": [
+    "talk about one aspect of a topic",
+    "end an essay quickly",
+    "give a personal story",
+    "list prices only"
+   ],
+   "answer": 0,
+   "explanation": "'In terms of cost/health/time' focuses on one aspect. It is useful in Task 2 body paragraphs.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -645,6 +1275,20 @@
    "sample": false
   },
   {
+   "id": "v106",
+   "q": "Children need a _____ diet with fruit, vegetables and protein.",
+   "choices": [
+    "balance",
+    "balanced",
+    "balancing",
+    "balances"
+   ],
+   "answer": 1,
+   "explanation": "An adjective describes 'diet': a balanced diet contains the right mix of foods.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v047",
    "q": "Choose the word closest in meaning to MAJOR:",
    "choices": [
@@ -656,6 +1300,20 @@
    "answer": 2,
    "explanation": "Major means large or important. Arabic: رئيسي أو كبير",
    "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v107",
+   "q": "The lecture was so _____ that several students fell asleep.",
+   "choices": [
+    "dully",
+    "dullness",
+    "dull",
+    "dullard"
+   ],
+   "answer": 2,
+   "explanation": "'Dull' means boring. After 'so' and before 'that', an adjective is needed.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -673,6 +1331,20 @@
    "sample": false
   },
   {
+   "id": "v108",
+   "q": "Which verb collocates with 'a risk': _____ a risk",
+   "choices": [
+    "make",
+    "do",
+    "give",
+    "take"
+   ],
+   "answer": 3,
+   "explanation": "English says 'take a risk', not make or do a risk.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v049",
    "q": "Choose the word closest in meaning to PREVIOUS:",
    "choices": [
@@ -684,6 +1356,20 @@
    "answer": 0,
    "explanation": "Previous means happening before. Arabic: سابق",
    "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v109",
+   "q": "Urbanisation refers to:",
+   "choices": [
+    "more people living in cities",
+    "farms becoming larger",
+    "people leaving all towns",
+    "building only factories"
+   ],
+   "answer": 0,
+   "explanation": "'Urbanisation' is the growth of cities as people move to live in them.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -701,6 +1387,20 @@
    "sample": false
   },
   {
+   "id": "v110",
+   "q": "The findings _____ light on how children learn languages.",
+   "choices": [
+    "throw away",
+    "shed",
+    "switch off",
+    "take off"
+   ],
+   "answer": 1,
+   "explanation": "'Shed light on' means help explain something that was not clear.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v051",
    "q": "Choose the word closest in meaning to RESOURCE:",
    "choices": [
@@ -712,6 +1412,20 @@
    "answer": 2,
    "explanation": "Resource means something useful that can be used. Arabic: مورد مفيد",
    "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v111",
+   "q": "A 'long-term' solution is one that:",
+   "choices": [
+    "takes one day only",
+    "is very expensive",
+    "works over a long period",
+    "needs no planning"
+   ],
+   "answer": 2,
+   "explanation": "'Long-term' contrasts with short-term. Hyphenated adjectives come before nouns.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -729,6 +1443,20 @@
    "sample": false
   },
   {
+   "id": "v112",
+   "q": "The museum offers free _____ to students on Fridays.",
+   "choices": [
+    "admit",
+    "admitted",
+    "admitting",
+    "admission"
+   ],
+   "answer": 3,
+   "explanation": "'Admission' is the noun for entry to a place, and also for accepting something is true.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v053",
    "q": "Choose the word closest in meaning to SPECIFIC:",
    "choices": [
@@ -740,6 +1468,20 @@
    "answer": 0,
    "explanation": "Specific means clearly defined and exact. Arabic: محدد ودقيق",
    "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v113",
+   "q": "Which phrase is the best paraphrase of 'a lot of money' in Task 2?",
+   "choices": [
+    "a large amount of money",
+    "many moneys",
+    "a big number of money",
+    "lots of coins only"
+   ],
+   "answer": 0,
+   "explanation": "Money is uncountable, so use 'amount of money', not number of money.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -757,6 +1499,20 @@
    "sample": false
   },
   {
+   "id": "v114",
+   "q": "Regular exercise helps people _____ stress.",
+   "choices": [
+    "cope to",
+    "cope with",
+    "coping with",
+    "copes with"
+   ],
+   "answer": 1,
+   "explanation": "'Cope with' means deal successfully with a difficulty. After 'helps people' use the base verb.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v055",
    "q": "Choose the word closest in meaning to SUFFICIENT:",
    "choices": [
@@ -768,6 +1524,20 @@
    "answer": 2,
    "explanation": "Sufficient means enough. Arabic: كافٍ",
    "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v115",
+   "q": "The city has seen a _____ in the number of cyclists.",
+   "choices": [
+    "raise",
+    "rising up",
+    "rise",
+    "arise"
+   ],
+   "answer": 2,
+   "explanation": "A noun follows 'a': a rise in numbers. 'Raise' is usually a verb meaning lift or increase something.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -785,6 +1555,20 @@
    "sample": false
   },
   {
+   "id": "v116",
+   "q": "'As well as' is closest in meaning to:",
+   "choices": [
+    "instead of",
+    "because of",
+    "in contrast to",
+    "in addition to"
+   ],
+   "answer": 3,
+   "explanation": "'As well as' adds information, like 'in addition to'.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v057",
    "q": "Choose the word closest in meaning to BENEFIT:",
    "choices": [
@@ -796,6 +1580,20 @@
    "answer": 0,
    "explanation": "Benefit means an advantage or good result. Arabic: فائدة أو ميزة",
    "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v117",
+   "q": "The new treatment is _____ for most patients.",
+   "choices": [
+    "effective",
+    "effectively",
+    "effect",
+    "affect"
+   ],
+   "answer": 0,
+   "explanation": "An adjective follows 'is': effective means it works well. 'Affect' is a verb.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   },
   {
@@ -813,6 +1611,20 @@
    "sample": false
   },
   {
+   "id": "v118",
+   "q": "Workers may _____ from home two days a week.",
+   "choices": [
+    "working",
+    "work",
+    "works",
+    "worked"
+   ],
+   "answer": 1,
+   "explanation": "After 'may' use the base verb. 'Work from home' is the natural phrase.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v059",
    "q": "Choose the word closest in meaning to ENVIRONMENT:",
    "choices": [
@@ -827,6 +1639,20 @@
    "sample": false
   },
   {
+   "id": "v119",
+   "q": "Which word means 'not enough'?",
+   "choices": [
+    "efficient",
+    "sufficient",
+    "insufficient",
+    "significant"
+   ],
+   "answer": 2,
+   "explanation": "'Insufficient' means not enough. The prefix in- makes sufficient negative.",
+   "source": "Original, IELTS vocabulary in context",
+   "sample": false
+  },
+  {
    "id": "v060",
    "q": "Choose the word closest in meaning to EVIDENCE:",
    "choices": [
@@ -838,6 +1664,20 @@
    "answer": 3,
    "explanation": "Evidence means facts that show something is true. Arabic: دليل أو أدلة",
    "source": "Original, IELTS band 6-7 vocabulary",
+   "sample": false
+  },
+  {
+   "id": "v120",
+   "q": "The essay should present a _____ argument with reasons and examples.",
+   "choices": [
+    "convinced",
+    "convince",
+    "convincingly",
+    "convincing"
+   ],
+   "answer": 3,
+   "explanation": "An adjective describes 'argument': convincing means it makes the reader believe it.",
+   "source": "Original, IELTS vocabulary in context",
    "sample": false
   }
  ]

@@ -1,13 +1,14 @@
 # ielts (com.roidnet.ielts)
 
-IELTS Prep: Practice Test 2027 — offline IELTS-style practice for Arabic
+IELTS Band Journey: Arabic — offline IELTS-style practice for Arabic
 and Turkish speakers, with an Arabic explanation on every question.
+Identity: رحلة الباند بالعربي (band journey in Arabic).
 
-- Content: 360 original questions, 60 per section (Vocabulary, Reading,
+- Content: 720 original questions, 120 per section (Vocabulary, Reading,
   Grammar, Listening transcript, Writing, Speaking). Not official IELTS
   questions; disclaimer in app and listing (IELTS is a trademark of the
   British Council / IDP / Cambridge English, not affiliated).
-- Free tier: 35% of every section open (21 of 60), capped at 100 per
+- Free tier: 35% of every section open (42 of 120), capped at 100 per
   section; rewarded ad opens +10 in a section; Pro opens all and turns ads off.
   Fail-closed gating; paywall once after onboarding, closing it shows
   the discount offer, closing that goes home.
@@ -22,8 +23,11 @@ and Turkish speakers, with an Arabic explanation on every question.
   builds use Google test units via ADMOB_TEST_ADS=true and must be
   rebuilt with real IDs before store submission.
 - Locales: en, ar, tr via ARB (lib/l10n/app_*.arb). Questions stay in
-  English; Arabic explanations cover all 360, Turkish covers the
-  original bank.
+  English; Arabic explanations cover all 720; Turkish explanations cover 536
+  of 720 (all new items plus part of the original bank). Writing and
+  Speaking items teach the four assessment criteria with model-answer
+  choices; Reading uses 15 original passages and Listening 15 original
+  transcripts in the expansion bank (tools/content_expand4.py).
 - CI: ci.yml (analyze/test/build), release_proof.yml (release APK on
   emulator + optional Telegram send with old-APK cleanup),
   store_state.yml (RevenueCat/Play/ASC inspect or apply products),

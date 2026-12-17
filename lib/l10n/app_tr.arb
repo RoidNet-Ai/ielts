@@ -1,6 +1,6 @@
 {
   "@@locale": "tr",
-  "appName": "IELTS Prep",
+  "appName": "IELTS Band Yolculuğu",
   "back": "Geri",
   "bookmark": "Yer imlerine ekle",
   "bookmarked": "Yer imlerinde",
@@ -28,7 +28,7 @@
   "date_soon": "2 hafta içinde",
   "developedBy": "RoidNet tarafından geliştirildi",
   "disclaimerAccept": "Anladım",
-  "disclaimerBody": "IELTS Prep, RoidNet tarafından IELTS sınavı tarzında yazılmış özgün pratik soruları içerir. Bunlar resmi IELTS soruları DEĞİLDİR. IELTS; British Council, IDP: IELTS Australia ve Cambridge English kuruluşlarının tescilli markasıdır ve bu kuruluşlar bu uygulamayı desteklemez ve bu uygulamayla bağlantılı değildir. Sınav formatı ayrıntıları değişebilir; güvenmeden önce güncel formatı her zaman ielts.org adresinden doğrulayın. Dinleme görevleri yazılı transkript kullanır; kayıtlı ses dosyası yoktur. Cihazınızın sesi soruları sesli okuyabilir.",
+  "disclaimerBody": "IELTS Band Yolculuğu, RoidNet tarafından IELTS sınavı tarzında yazılmış özgün pratik soruları içerir. Bunlar resmi IELTS soruları DEĞİLDİR. IELTS; British Council, IDP: IELTS Australia ve Cambridge English kuruluşlarının tescilli markasıdır ve bu kuruluşlar bu uygulamayı desteklemez ve bu uygulamayla bağlantılı değildir. Sınav formatı ayrıntıları değişebilir; güvenmeden önce güncel formatı her zaman ielts.org adresinden doğrulayın. Dinleme görevleri yazılı transkript kullanır; kayıtlı ses dosyası yoktur. Cihazınızın sesi soruları sesli okuyabilir.",
   "disclaimerTitle": "Hakkında ve sorumluluk reddi",
   "done": "Bitti",
   "doneN": "{n} tamamlandı",

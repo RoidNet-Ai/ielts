@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appName": "IELTS Prep",
+  "appName": "IELTS Band Journey",
   "back": "Back",
   "bookmark": "Bookmark",
   "bookmarked": "Bookmarked",
@@ -28,7 +28,7 @@
   "date_soon": "Within 2 weeks",
   "developedBy": "Developed by RoidNet",
   "disclaimerAccept": "I understand",
-  "disclaimerBody": "IELTS Prep contains original practice questions written by RoidNet in the style of the IELTS test. They are NOT official IELTS questions. IELTS is a registered trademark of the British Council, IDP: IELTS Australia and Cambridge English, which do not endorse and are not affiliated with this app. Test format details change; always verify the current format at ielts.org before relying on them. Listening tasks use written transcripts; there are no recorded audio files. Your device voice can read questions aloud.",
+  "disclaimerBody": "IELTS Band Journey contains original practice questions written by RoidNet in the style of the IELTS test. They are NOT official IELTS questions. IELTS is a registered trademark of the British Council, IDP: IELTS Australia and Cambridge English, which do not endorse and are not affiliated with this app. Test format details change; always verify the current format at ielts.org before relying on them. Listening tasks use written transcripts; there are no recorded audio files. Your device voice can read questions aloud.",
   "disclaimerTitle": "About & disclaimer",
   "done": "Done",
   "doneN": "{n} done",
