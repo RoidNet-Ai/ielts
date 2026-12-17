@@ -61,7 +61,7 @@ jobs:
         env:
           ADMOB_APP_ID_ANDROID: ca-app-pub-3940256099942544~3347511713
         run: |
-          flutter build apk --release --target-platform android-arm64,android-x64 --no-pub --dart-define=ADMOB_TEST_ADS=true
+          flutter build apk --release --target-platform android-arm64,android-x64 --no-pub --dart-define=ADMOB_TEST_ADS=true || { sleep 45; flutter build apk --release --target-platform android-arm64,android-x64 --no-pub --dart-define=ADMOB_TEST_ADS=true; }
           ls -la build/app/outputs/flutter-apk/
       - name: APK contents check (icon inside)
         run: |
