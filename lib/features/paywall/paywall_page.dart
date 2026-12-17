@@ -6,6 +6,7 @@ import 'package:purchases_flutter/purchases_flutter.dart';
 import '../../core/billing/billing.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/state/app_state.dart';
+import '../../core/widgets/language_journey_art.dart';
 
 /// Where the paywall was opened from. Only used to pick the headline.
 enum PaywallSource { onboarding, limit, settings }
@@ -134,6 +135,9 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
           child: ListView(
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
             children: [
+              const Center(child: SpeechGlobe(size: 150)),
+              const RouteLine(stops: 4),
+              const SizedBox(height: 8),
               if (widget.args.discount)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 8),
@@ -238,6 +242,10 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                     : () => ref.read(billingProvider.notifier).restore(),
                 child: Text(context.tr('restorePurchases')),
               ),
+              const SizedBox(height: 10),
+              Text(context.tr('independentNote'),
+                  style: theme.textTheme.bodySmall),
+              const SizedBox(height: 6),
               Text(
                 sel != null &&
                         _kind(sel) != BillingConfig.lifetime &&
@@ -278,12 +286,22 @@ class _PlanCard extends StatelessWidget {
       child: Material(
         color: selected ? cs.primaryContainer : cs.surfaceContainerHighest,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: const BorderRadius.only(
+            topLeft: Radius.circular(26),
+            topRight: Radius.circular(10),
+            bottomLeft: Radius.circular(10),
+            bottomRight: Radius.circular(26),
+          ),
           side: BorderSide(
               color: selected ? cs.primary : Colors.transparent, width: 2),
         ),
         child: InkWell(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: const BorderRadius.only(
+            topLeft: Radius.circular(26),
+            topRight: Radius.circular(10),
+            bottomLeft: Radius.circular(10),
+            bottomRight: Radius.circular(26),
+          ),
           onTap: onTap,
           child: Padding(
             padding: const EdgeInsets.all(14),

@@ -18,3 +18,12 @@
 -dontwarn com.google.android.gms.ads.**
 -keep class com.revenuecat.** { *; }
 -dontwarn com.revenuecat.**
+
+# Native-ad factory + UMP reflective surfaces (release proof: native
+# test ads failed with Internal error without these keeps).
+-keep class io.flutter.plugins.googlemobileads.** { *; }
+-keep class com.google.android.gms.** { *; }
+-dontwarn com.google.android.gms.**
+-keep class com.google.android.ump.** { *; }
+-dontwarn com.google.android.ump.**
+-keep class com.roidnet.ielts.ListTileNativeAdFactory { *; }

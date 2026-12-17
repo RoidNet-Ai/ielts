@@ -16,7 +16,7 @@ Australia and Cambridge English, which do not endorse and are not
 affiliated with this app. All questions are original, written by
 RoidNet in the style of the test; they are NOT official IELTS
 questions. Listening tasks are transcript-based reading practice;
-the app contains no audio recordings.
+there are no recorded audio files; the device voice can read open questions aloud (free and Pro).
 
 Free tier and paid content:
 Free opens 35% of every section (21 of 60 questions per section,

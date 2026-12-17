@@ -1,0 +1,35 @@
+name: Store screenshots (identity)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Generate screenshots
+        env:
+          STORE_SHOTS: '1'
+        run: flutter test test/screenshot_test.dart --update-goldens
+      - name: Copy into store layout
+        run: |
+          for lang in en ar; do
+            dest="store/fastlane/metadata/android/$([ $lang = en ] && echo en-US || echo ar)/images/phoneScreenshots"
+            mkdir -p "$dest"
+            cp test/screenshots/$lang/*.png "$dest"/
+          done
+          ls -la test/screenshots/en store/fastlane/metadata/android/en-US/images/phoneScreenshots
+      - uses: actions/upload-artifact@v4
+        with:
+          name: store-screenshots
+          path: |
+            test/screenshots/
+            store/fastlane/metadata/android/en-US/images/phoneScreenshots/
+            store/fastlane/metadata/android/ar/images/phoneScreenshots/

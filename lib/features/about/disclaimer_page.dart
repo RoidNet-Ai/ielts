@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/l10n/strings.dart';
 import '../../core/state/app_state.dart';
+import '../../core/widgets/language_journey_art.dart';
 
 class DisclaimerPage extends ConsumerWidget {
   const DisclaimerPage({super.key});
@@ -18,8 +19,7 @@ class DisclaimerPage extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(20),
         children: [
-          Icon(Icons.verified_user_outlined,
-              size: 48, color: Theme.of(context).colorScheme.primary),
+          const Center(child: SpeechGlobe(size: 150)),
           const SizedBox(height: 16),
           Text(context.tr('disclaimerBody'),
               style: Theme.of(context).textTheme.bodyLarge),

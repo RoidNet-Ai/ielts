@@ -6,6 +6,7 @@ import '../../core/config/app_config.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/state/app_state.dart';
+import '../../core/widgets/language_journey_art.dart';
 
 /// Four short steps: welcome and language, target band, test date,
 /// daily goal with a plan preview. The paywall follows the disclaimer.
@@ -48,7 +49,16 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
           children: [
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
-              child: LinearProgressIndicator(value: (_step + 1) / _steps),
+              child: Column(
+                children: [
+                  LinearProgressIndicator(
+                    value: (_step + 1) / _steps,
+                    minHeight: 8,
+                    borderRadius: BorderRadius.circular(4),
+                  ),
+                  const RouteLine(stops: 4),
+                ],
+              ),
             ),
             Expanded(
               child: ListView(
@@ -93,8 +103,7 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const SizedBox(height: 8),
-        Icon(Icons.school, size: 64, color: theme.colorScheme.primary),
+        const Center(child: SpeechGlobe(size: 190)),
         const SizedBox(height: 16),
         Text(context.tr('welcomeTitle'), style: theme.textTheme.headlineSmall),
         const SizedBox(height: 8),
@@ -146,7 +155,15 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
             style: theme.textTheme.headlineSmall),
         const SizedBox(height: 8),
         Text(context.tr('targetBandSub'), style: theme.textTheme.bodyMedium),
-        const SizedBox(height: 20),
+        const SizedBox(height: 12),
+        Center(
+          child: BandRings(
+            fraction: (double.tryParse(_klass.replaceAll('+', '')) ?? 7) / 9,
+            label: 'Band $_klass',
+            size: 132,
+          ),
+        ),
+        const SizedBox(height: 16),
         RadioGroup<String>(
           groupValue: _klass,
           onChanged: (v) => setState(() => _klass = v ?? '7.0'),
@@ -183,7 +200,9 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
         Text(context.tr('dateTitle'), style: theme.textTheme.headlineSmall),
         const SizedBox(height: 8),
         Text(context.tr('dateSub'), style: theme.textTheme.bodyMedium),
-        const SizedBox(height: 16),
+        const SizedBox(height: 8),
+        const RouteLine(stops: 4),
+        const SizedBox(height: 8),
         RadioGroup<String>(
           groupValue: _window,
           onChanged: (v) => setState(() => _window = v ?? 'month'),
@@ -213,7 +232,9 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
         Text(context.tr('goalTitle'), style: theme.textTheme.headlineSmall),
         const SizedBox(height: 8),
         Text(context.tr('goalSub'), style: theme.textTheme.bodyMedium),
-        const SizedBox(height: 16),
+        const SizedBox(height: 8),
+        const Center(child: SpeechGlobe(size: 120)),
+        const SizedBox(height: 8),
         Wrap(
           spacing: 8,
           children: [

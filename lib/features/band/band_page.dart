@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/l10n/strings.dart';
+import '../../core/widgets/language_journey_art.dart';
 
 /// Overall IELTS band: average of the four section bands, rounded to the
 /// nearest half band; .25 rounds up to .5 and .75 rounds up to the next
@@ -57,6 +58,12 @@ class _BandPageState extends State<BandPage> {
               padding: const EdgeInsets.all(16),
               child: Column(
                 children: [
+                  BandRings(
+                    fraction: band / 9,
+                    label: band.toStringAsFixed(1),
+                    size: 150,
+                  ),
+                  const SizedBox(height: 8),
                   Text(band.toStringAsFixed(1),
                       style: theme.textTheme.displaySmall
                           ?.copyWith(fontWeight: FontWeight.w700)),

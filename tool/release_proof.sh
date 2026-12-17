@@ -87,7 +87,8 @@ wait_log "AdsInit: banner loaded" 90 "banner loaded" || true
 sleep 3
 shot 06_home_banner_above_nav
 dump_ui; cp "$OUT/ui.xml" "$OUT/ui_home.xml" || true
-if grep -q '21 of 60' "$OUT/ui_home.xml"; then echo "OK: free 21 of 60 visible"; else echo "WARN: free count text not found in UI dump"; fi
+if grep -q 'Free open:' "$OUT/ui_home.xml"; then echo "OK: free open count visible"; else echo "::error::free open count not found in UI dump"; FAIL=1; fi
+if grep -qi 'skill route' "$OUT/ui_home.xml"; then echo "OK: skill route home"; else echo "WARN: skill route heading below fold"; fi
 # Rewarded entry on Home, visible before free quota ends.
 if tap_text "open +10 in this section"; then
   wait_log "AdsInit: rewarded shown" 60 "rewarded shown" || true
@@ -107,6 +108,19 @@ wait_log "AdsInit: native loaded" 90 "native loaded" || true
 adb shell input swipe 540 1800 540 700 400; sleep 2
 adb shell input swipe 540 1800 540 700 400; sleep 3
 shot 10_practice_native
+# Locked entry: expand a station and open the Pro paywall, then close it.
+adb shell input swipe 540 700 540 1800 400; sleep 2
+if tap_text "Listening"; then
+  sleep 2
+  adb shell input swipe 540 1800 540 900 400; sleep 2
+  if tap_text "Open all with Pro"; then
+    sleep 3; shot 10b_locked_paywall
+    tap_xy 70 190
+    sleep 3; shot 10c_after_locked_paywall
+  else
+    echo "WARN: locked Pro entry not found"
+  fi
+fi
 # Settings: WhatsApp button, no number as text.
 tap_text "Settings" || tap_xy 961 2240
 sleep 3
@@ -115,7 +129,7 @@ shot 11_settings
 dump_ui; cp "$OUT/ui.xml" "$OUT/ui_settings.xml" || true
 if grep -qE '905510185488|963933025098' "$OUT/ui_settings.xml"; then echo "::error::phone number shown as text"; FAIL=1; else echo "OK: no phone number as text"; fi
 # App-open on resume after a real background stay.
-tap_text "Home" || tap_xy 113 2240
+tap_text "Journey" || tap_xy 113 2240
 sleep 35
 adb shell input keyevent KEYCODE_HOME; sleep 20
 adb shell am start -W -n "$PKG/.MainActivity" >/dev/null 2>&1 || true
@@ -126,11 +140,21 @@ sleep 35
 # Interstitial at a natural break: daily question -> results -> home.
 if tap_text "Question of the day"; then
   shot 13_quiz_daily
-  adb shell input tap 540 900; sleep 2
-  tap_text "Check" || tap_xy 540 2227
-  tap_text "Finish" || tap_text "Next" || tap_xy 540 2227
+  # Read-aloud (device voice): outcome must be played/interrupted/failed.
+  if tap_text "Read aloud"; then
+    wait_log "TTS: " 45 "read-aloud outcome" || true
+    adb logcat -d 2>/dev/null | grep 'TTS:' | tail -3 || true
+    shot 13b_read_aloud
+  else
+    echo "::error::read aloud button not found"; FAIL=1
+  fi
+  tap_text "Choice A" || adb shell input tap 540 1100
+  sleep 2
+  tap_text "Check" || tap_xy 540 2250
+  sleep 2; shot 13c_checked
+  tap_text "Finish" || tap_text "Next" || tap_xy 540 2250
   sleep 3; shot 14_results
-  tap_text "Back to home" || tap_xy 540 1000
+  tap_text "Back to home" || tap_xy 540 2250
   wait_log "AdsInit: interstitial shown" 45 "interstitial shown" || true
   sleep 3; shot 15_interstitial_shown
   close_ad

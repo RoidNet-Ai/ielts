@@ -15,6 +15,7 @@ import 'package:ielts/features/stats/stats_page.dart';
 import 'package:ielts/features/practice/practice_page.dart';
 import 'package:ielts/features/search/search_page.dart';
 import 'package:ielts/features/settings/settings_page.dart';
+import 'package:ielts/features/onboarding/onboarding_page.dart';
 import 'package:ielts/core/models/question.dart';
 import 'package:ielts/core/data/question_repository.dart';
 import 'package:ielts/core/state/app_state.dart';
@@ -119,7 +120,7 @@ void main() {
         'themeCode': 'system',
         'dailyGoal': 20,
         'onboarded': true,
-        'targetClass': 'Vocabulary',
+        'targetClass': '7.0',
         'endorsements': <String>[],
         'disclaimerAccepted': true,
         'lastCategory': 'vocabulary',
@@ -200,18 +201,8 @@ void main() {
       await _pumpScreen(tester, const SettingsPage(), prefs);
       await shot('10_settings');
 
-      final dq = general.skip(7).take(5).toList();
-      await _pumpScreen(
-          tester,
-          QuizPage(
-              config: QuizConfig(
-                  title: 'Vocabulary',
-                  questions: dq,
-                  mode: QuizMode.practice,
-                  categoryId: 'daily')),
-          prefs);
-      await answered(dq, 'daily', true);
-      await shot('11_daily');
+      await _pumpScreen(tester, const OnboardingPage(), prefs);
+      await shot('11_onboarding');
     }
   }, skip: Platform.environment['STORE_SHOTS'] != '1');
 }
