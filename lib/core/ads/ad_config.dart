@@ -1,15 +1,16 @@
 import 'package:flutter/foundation.dart';
 
-/// AdMob identifiers. Real unit IDs are supplied at build time with
-/// --dart-define (ADMOB_BANNER_ANDROID, ADMOB_INTERSTITIAL_ANDROID,
-/// ADMOB_REWARDED_ANDROID, ADMOB_APPOPEN_ANDROID, ADMOB_NATIVE_ANDROID
-/// and the _IOS twins), matching the app record on the AdMob account.
+/// AdMob identifiers. The real ielts unit IDs are pinned below as
+/// --dart-define default values (ADMOB_BANNER_ANDROID,
+/// ADMOB_INTERSTITIAL_ANDROID, ADMOB_REWARDED_ANDROID,
+/// ADMOB_APPOPEN_ANDROID, ADMOB_NATIVE_ANDROID and the _IOS twins),
+/// matching the app record on the AdMob account (pinned 2026-12-18),
+/// so a plain release build serves real ads with no defines.
 ///
-/// Until the ielts AdMob app/units exist (creation via API is blocked
-/// with 403 PERMISSION_DENIED on this account, verified 2026-12-17),
-/// a build may pass ADMOB_TEST_ADS=true to use Google's public test
-/// units so every format can be proven on an emulator. A store build
-/// must pass the real IDs and must not pass ADMOB_TEST_ADS.
+/// Proof builds only (release_proof.yml) may still pass
+/// ADMOB_TEST_ADS=true to use Google's public test units so every
+/// format can be proven on an emulator; the test flag wins over the
+/// pinned IDs. A store build must not pass ADMOB_TEST_ADS.
 class AdConfig {
   AdConfig._();
 
@@ -24,23 +25,53 @@ class AdConfig {
           );
 
   static const String _bannerAndroid =
-      String.fromEnvironment('ADMOB_BANNER_ANDROID');
-  static const String _bannerIos = String.fromEnvironment('ADMOB_BANNER_IOS');
+      String.fromEnvironment(
+        'ADMOB_BANNER_ANDROID',
+        defaultValue: 'ca-app-pub-1953373847953177/2735786925',
+      );
+  static const String _bannerIos = String.fromEnvironment(
+    'ADMOB_BANNER_IOS',
+    defaultValue: 'ca-app-pub-1953373847953177/2957956230',
+  );
   static const String _interstitialAndroid =
-      String.fromEnvironment('ADMOB_INTERSTITIAL_ANDROID');
+      String.fromEnvironment(
+        'ADMOB_INTERSTITIAL_ANDROID',
+        defaultValue: 'ca-app-pub-1953373847953177/7760048743',
+      );
   static const String _interstitialIos =
-      String.fromEnvironment('ADMOB_INTERSTITIAL_IOS');
+      String.fromEnvironment(
+        'ADMOB_INTERSTITIAL_IOS',
+        defaultValue: 'ca-app-pub-1953373847953177/1194640391',
+      );
   static const String _rewardedAndroid =
-      String.fromEnvironment('ADMOB_REWARDED_ANDROID');
+      String.fromEnvironment(
+        'ADMOB_REWARDED_ANDROID',
+        defaultValue: 'ca-app-pub-1953373847953177/5133885408',
+      );
   static const String _rewardedIos =
-      String.fromEnvironment('ADMOB_REWARDED_IOS');
+      String.fromEnvironment(
+        'ADMOB_REWARDED_IOS',
+        defaultValue: 'ca-app-pub-1953373847953177/6483460248',
+      );
   static const String _appOpenAndroid =
-      String.fromEnvironment('ADMOB_APPOPEN_ANDROID');
+      String.fromEnvironment(
+        'ADMOB_APPOPEN_ANDROID',
+        defaultValue: 'ca-app-pub-1953373847953177/6229831887',
+      );
   static const String _appOpenIos =
-      String.fromEnvironment('ADMOB_APPOPEN_IOS');
+      String.fromEnvironment(
+        'ADMOB_APPOPEN_IOS',
+        defaultValue: 'ca-app-pub-1953373847953177/5233957758',
+      );
   static const String _nativeAndroid =
-      String.fromEnvironment('ADMOB_NATIVE_ANDROID');
-  static const String _nativeIos = String.fromEnvironment('ADMOB_NATIVE_IOS');
+      String.fromEnvironment(
+        'ADMOB_NATIVE_ANDROID',
+        defaultValue: 'ca-app-pub-1953373847953177/2133151690',
+      );
+  static const String _nativeIos = String.fromEnvironment(
+    'ADMOB_NATIVE_IOS',
+    defaultValue: 'ca-app-pub-1953373847953177/8018711221',
+  );
 
   /// True on iOS when tracking permission was not granted: request
   /// non-personalized ads only.
@@ -50,9 +81,11 @@ class AdConfig {
 
   static String _pick(String android, String ios, String testAndroid,
       String testIos) {
+    // Proof builds opt in with ADMOB_TEST_ADS=true; the test flag wins
+    // over the pinned real IDs so release_proof stays test-only.
+    if (_testAds) return _test(isIos ? testIos : testAndroid);
     final defined = isIos ? ios : android;
     if (defined.isNotEmpty) return defined;
-    if (_testAds) return _test(isIos ? testIos : testAndroid);
     return '';
   }
 
