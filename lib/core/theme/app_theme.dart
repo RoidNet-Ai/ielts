@@ -73,6 +73,8 @@ class AppTheme {
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
+      fontFamily: 'Almarai',
+      fontFamilyFallback: const ['BalooBhaijaan2'],
       cardTheme: CardThemeData(
         elevation: 0,
         margin: EdgeInsets.zero,
