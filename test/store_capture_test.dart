@@ -25,6 +25,7 @@ import 'package:ielts/core/data/question_repository.dart';
 import 'package:ielts/core/state/app_state.dart';
 import 'package:ielts/core/theme/app_theme.dart';
 import 'package:ielts/l10n/app_localizations.dart';
+import 'package:ielts/core/l10n/explanation_text.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -267,11 +268,25 @@ void main() {
         categoryId: 'vocabulary',
       );
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
-      await shot('02_quiz');
+      final scope = ProviderScope.containerOf(
+        tester.element(find.byType(QuizPage)),
+      );
+      final localized = (await tester.runAsync(
+        () => scope.read(explanationsProvider(lang).future),
+      ))!;
+      await tester.pumpAndSettle();
+      if (Platform.environment['STORE_ONLY_EXPLANATION'] != '1')
+        await shot('02_quiz');
       await answered(qs, 'vocabulary', false);
       await tester.drag(find.byType(ListView).last, const Offset(0, -380));
       await tester.pumpAndSettle();
+      if (lang != 'en') {
+        final translated = localized[qs.first.id];
+        expect(translated, isNotNull);
+        expect(find.text(translated!), findsOneWidget);
+      }
       await shot('12_explanation');
+      if (Platform.environment['STORE_ONLY_EXPLANATION'] == '1') continue;
       await _pumpScreen(tester, const BandPage(), prefs);
       await shot('03_band');
       await _pumpScreen(tester, const ExamPage(), prefs);
