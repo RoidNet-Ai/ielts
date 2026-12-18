@@ -8,10 +8,11 @@ name: Release proof + Telegram APK
 # after app launch in runs 50031148929/50031152966; sibling apps prove
 # on google_apis). Native test creative may not fill without Play
 # Store; the proof logs that honestly instead of hanging.
-# Ads: Google test units (ADMOB_TEST_ADS) until the real ielts AdMob
-# app/units exist - creation via API returns 403 PERMISSION_DENIED on
-# this account (verified 2026-12-17). Rebuild with real IDs before
-# any store submission.
+# Ads: PROOF ONLY - this workflow deliberately builds with Google
+# test units (ADMOB_TEST_ADS=true + test app ID env) so formats can
+# be proven on an emulator. The real ielts AdMob IDs are pinned in
+# code since 2026-12-18; store/CI builds use them with no defines.
+# Never submit this workflow's APK to a store.
 on:
   workflow_dispatch:
     inputs:
