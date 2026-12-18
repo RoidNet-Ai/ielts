@@ -44,10 +44,8 @@ jobs:
             test/screenshots/
             store/fastlane/metadata/android/en-US/images/phoneScreenshots/
             store/fastlane/metadata/android/ar/images/phoneScreenshots/
-      - name: Build release APK (test ads define, proof only)
-        env:
-          ADMOB_APP_ID_ANDROID: ca-app-pub-3940256099942544~3347511713
-        run: flutter build apk --release --target-platform android-arm64,android-x64 --dart-define=ADMOB_TEST_ADS=true
+      - name: Build release APK (real AdMob IDs pinned in code)
+        run: flutter build apk --release --target-platform android-arm64,android-x64
       - uses: actions/upload-artifact@v4
         with:
           name: ielts-ci-apk

@@ -39,10 +39,11 @@ android {
         // flag during build.
         versionCode = flutter.versionCode
         versionName = flutter.versionName
-        // AdMob app ID: Google test ID unless ADMOB_APP_ID_ANDROID is set in the build environment.
+        // AdMob app ID: pinned real ielts ID unless ADMOB_APP_ID_ANDROID
+        // overrides it (release_proof passes Google's test ID for proof).
         manifestPlaceholders["admobAppId"] =
             System.getenv("ADMOB_APP_ID_ANDROID")?.takeIf { it.isNotEmpty() }
-                ?: "ca-app-pub-3940256099942544~3347511713"
+                ?: "ca-app-pub-1953373847953177~5361950264"
     }
 
     signingConfigs {
@@ -58,7 +59,7 @@ android {
 
     buildTypes {
         debug {
-            manifestPlaceholders["admobAppId"] = "ca-app-pub-3940256099942544~3347511713"
+            manifestPlaceholders["admobAppId"] = "ca-app-pub-1953373847953177~5361950264"
         }
         release {
             isMinifyEnabled = true

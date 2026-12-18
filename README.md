@@ -18,10 +18,8 @@ Identity: رحلة الباند بالعربي (band journey in Arabic).
 - Ads: banner above slim bottom bar (collapses on no-fill),
   interstitial at natural breaks, app-open on resume, native in lists
   labelled "Ad" with a real MediaView factory, rewarded. Real AdMob
-  app/units do not exist yet: creation via API returns 403
-  PERMISSION_DENIED on this account (verified 2026-12-17), so proof
-  builds use Google test units via ADMOB_TEST_ADS=true and must be
-  rebuilt with real IDs before store submission.
+  app/unit IDs are pinned in code (2026-12-18); only the emulator
+  proof workflow opts into Google test units via ADMOB_TEST_ADS=true.
 - Locales: en, ar, tr via ARB (lib/l10n/app_*.arb). Questions stay in
   English; Arabic explanations cover all 720; Turkish explanations cover 536
   of 720 (all new items plus part of the original bank). Writing and
