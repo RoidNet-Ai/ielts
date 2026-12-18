@@ -1,0 +1,67 @@
+{
+  "ielts": {
+    "shots": [
+      "01_home",
+      "06_practice",
+      "02_quiz",
+      "12_explanation",
+      "03_band",
+      "04_exam",
+      "05_stats",
+      "09_search",
+      "07_dark_quiz",
+      "11_onboarding"
+    ],
+    "en": [
+      "IELTS Band Journey: Arabic",
+      "720 original practice questions",
+      "Independent IELTS practice. | No exam affiliation.",
+      [
+        "Plan your IELTS practice",
+        "Explore 6 skill areas",
+        "Build your vocabulary",
+        "Read the explanation",
+        "Estimate your band",
+        "Try a timed quiz",
+        "Track your progress",
+        "Find a practice topic",
+        "Review English grammar",
+        "Start your study journey"
+      ]
+    ],
+    "ar": [
+      "رحلة الآيلتس: شرح بالعربية",
+      "720 سؤالًا تدريبيًا",
+      "تدريب مستقل | غير تابع للجهات المنظمة للاختبار.",
+      [
+        "خطّط للتدرّب على الآيلتس",
+        "تدرّب في 6 مجالات",
+        "وسّع مفرداتك الإنجليزية",
+        "افهم الإجابة بالعربية",
+        "قدّر درجتك التقريبية",
+        "جرّب تدريبًا مؤقتًا",
+        "تابع تقدّمك في التدريب",
+        "ابحث عن أسئلة",
+        "راجع قواعد الإنجليزية",
+        "ابدأ رحلة التعلّم"
+      ]
+    ],
+    "tr": [
+      "IELTS Band Yolculuğu: Türkçe",
+      "720 özgün alıştırma sorusu",
+      "Bağımsız hazırlık. | IELTS kurumlarıyla bağlantısı yoktur.",
+      [
+        "IELTS çalışmanı planla",
+        "6 beceri alanını keşfet",
+        "Kelime bilgini geliştir",
+        "Cevabın açıklamasını oku",
+        "Band puanını tahmin et",
+        "Süreli test çöz",
+        "İlerlemeni takip et",
+        "Alıştırma sorusu bul",
+        "Dil bilgisini pekiştir",
+        "IELTS yolculuğuna başla"
+      ]
+    ]
+  }
+}
