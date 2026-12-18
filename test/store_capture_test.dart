@@ -268,6 +268,25 @@ void main() {
         categoryId: 'vocabulary',
       );
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
+      if (Platform.environment['STORE_ONLY_EXPLANATION'] != '1')
+        await shot('02_quiz');
+      final example = lang == 'en'
+          ? qs
+          : [hazmat.firstWhere((q) => q.id == 'gr071'), ...hazmat.take(4)];
+      if (lang != 'en') {
+        await _pumpScreen(
+          tester,
+          QuizPage(
+            config: QuizConfig(
+              title: lookupAppLocalizations(Locale(lang)).cat_grammar,
+              questions: example,
+              mode: QuizMode.practice,
+              categoryId: 'grammar',
+            ),
+          ),
+          prefs,
+        );
+      }
       final scope = ProviderScope.containerOf(
         tester.element(find.byType(QuizPage)),
       );
@@ -275,15 +294,15 @@ void main() {
         () => scope.read(explanationsProvider(lang).future),
       ))!;
       await tester.pumpAndSettle();
-      if (Platform.environment['STORE_ONLY_EXPLANATION'] != '1')
-        await shot('02_quiz');
-      await answered(qs, 'vocabulary', false);
+      await answered(example, lang == 'en' ? 'vocabulary' : 'grammar', true);
       await tester.drag(find.byType(ListView).last, const Offset(0, -380));
       await tester.pumpAndSettle();
       if (lang != 'en') {
-        final translated = localized[qs.first.id];
+        final translated = localized[example.first.id];
         expect(translated, isNotNull);
         expect(find.text(translated!), findsOneWidget);
+        if (lang == 'ar')
+          expect(RegExp(r'[A-Za-z]').hasMatch(translated), isFalse);
       }
       await shot('12_explanation');
       if (Platform.environment['STORE_ONLY_EXPLANATION'] == '1') continue;
