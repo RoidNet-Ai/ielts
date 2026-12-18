@@ -268,8 +268,9 @@ void main() {
         categoryId: 'vocabulary',
       );
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
-      if (Platform.environment['STORE_ONLY_EXPLANATION'] != '1')
+      if (Platform.environment['STORE_ONLY_EXPLANATION'] != '1') {
         await shot('02_quiz');
+      }
       final example = lang == 'en'
           ? qs
           : [hazmat.firstWhere((q) => q.id == 'gr071'), ...hazmat.take(4)];
@@ -301,8 +302,9 @@ void main() {
         final translated = localized[example.first.id];
         expect(translated, isNotNull);
         expect(find.text(translated!), findsOneWidget);
-        if (lang == 'ar')
+        if (lang == 'ar') {
           expect(RegExp(r'[A-Za-z]').hasMatch(translated), isFalse);
+        }
       }
       await shot('12_explanation');
       if (Platform.environment['STORE_ONLY_EXPLANATION'] == '1') continue;
