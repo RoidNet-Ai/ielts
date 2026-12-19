@@ -7,6 +7,12 @@ jobs:
   shots:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        # Both surfaces the App Store wants for an app that runs on iPhone
+        # and iPad: 6.7-inch phone and 12.9-inch iPad.
+        surface: [phone, ipad]
     steps:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
@@ -17,19 +23,26 @@ jobs:
       - name: Generate screenshots
         env:
           STORE_SHOTS: '1'
+          SHOT_SIZE: ${{ matrix.surface == 'ipad' && 'ipad' || '' }}
         run: flutter test test/screenshot_test.dart --update-goldens
       - name: Copy into store layout
         run: |
           for lang in en ar; do
-            dest="store/fastlane/metadata/android/$([ $lang = en ] && echo en-US || echo ar)/images/phoneScreenshots"
-            mkdir -p "$dest"
-            cp test/screenshots/$lang/*.png "$dest"/
+            meta="en-US"; [ "$lang" = "ar" ] && meta="ar"
+            if [ "${{ matrix.surface }}" = "ipad" ]; then
+              dest="store/fastlane/metadata/ios/$meta/screenshots/ipad"
+              mkdir -p "$dest"
+              cp test/screenshots/$lang/ipad/*.png "$dest"/
+            else
+              dest="store/fastlane/metadata/android/$meta/images/phoneScreenshots"
+              mkdir -p "$dest"
+              cp test/screenshots/$lang/*.png "$dest"/
+            fi
           done
-          ls -la test/screenshots/en store/fastlane/metadata/android/en-US/images/phoneScreenshots
+          ls -R test/screenshots | head -40
       - uses: actions/upload-artifact@v4
         with:
-          name: store-screenshots
+          name: store-screenshots-${{ matrix.surface }}
           path: |
             test/screenshots/
-            store/fastlane/metadata/android/en-US/images/phoneScreenshots/
-            store/fastlane/metadata/android/ar/images/phoneScreenshots/
+            store/fastlane/metadata/
