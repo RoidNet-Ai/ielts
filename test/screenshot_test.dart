@@ -131,6 +131,10 @@ void main() {
       'ab-001': 1, 'ab-002': 1,
     };
     SharedPreferences.setMockInitialValues({
+      // Store frames show the app unlocked: a locked screen puts the free-tier
+      // line ("Free: 42 of 120 questions") on the store art, which the store
+      // image rules forbid.
+      'pro_cached': true,
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
