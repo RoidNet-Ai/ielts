@@ -100,7 +100,10 @@ Future<void> _pumpScreen(
       ),
     ),
   );
-  await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 900)));
+  // The bank is parsed off the main isolate; with 720 questions it needs
+  // longer than the old 900ms before the home counts resolve, otherwise the
+  // frames show "0 of 0 questions".
+  await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 3000)));
   await tester.pumpAndSettle();
   await tester.pump(const Duration(milliseconds: 100));
 }
