@@ -100,11 +100,15 @@ Future<void> _pumpScreen(
       ),
     ),
   );
-  // The bank is parsed off the main isolate; with 720 questions it needs
-  // longer than the old 900ms before the home counts resolve, otherwise the
-  // frames show "0 of 0 questions".
-  await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 3000)));
-  await tester.pumpAndSettle();
+  // The bank is parsed off the main isolate and the home counts come from
+  // FutureProviders, so a single wait is not enough: pump a few async cycles
+  // until those futures have completed, otherwise the frames show
+  // "0 of 0 questions".
+  for (var i = 0; i < 12; i++) {
+    await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 300)));
+    await tester.pumpAndSettle();
+  }
   await tester.pump(const Duration(milliseconds: 100));
 }
 
