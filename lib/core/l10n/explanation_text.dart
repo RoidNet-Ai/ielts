@@ -21,6 +21,23 @@ final explanationsProvider =
   }
 });
 
+
+/// Wraps every maximal run of Latin text in a first-strong isolate (U+2068) …
+/// (U+2069). In an Arabic paragraph the English answer is a left-to-right run
+/// inside a right-to-left one, and the full stop at its end is a neutral: it
+/// takes the paragraph's direction and lands at the left end of the run, so the
+/// frame reads ".present everywhere". An isolate holds the order for a run of
+/// any length, which a single LRM does not.
+String isolateLatinRuns(String text) {
+  final latin = RegExp(r'[A-Za-z][\x20-\x7E]*');
+  return text.replaceAllMapped(latin, (m) {
+    final run = m[0]!;
+    final body = run.replaceFirst(RegExp(r'\s+$'), '');
+    // trailing spaces stay outside the isolate, so the words keep their spacing
+    return '\u2068$body\u2069${run.substring(body.length)}';
+  });
+}
+
 /// The explanation in the app language when a translation exists, else English.
 class ExplanationText extends ConsumerWidget {
   const ExplanationText(this.question, {super.key, this.style});
@@ -31,6 +48,7 @@ class ExplanationText extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final lang = Localizations.localeOf(context).languageCode;
     final map = ref.watch(explanationsProvider(lang)).value ?? const {};
-    return Text(map[question.id] ?? question.explanation, style: style);
+    final raw = map[question.id] ?? question.explanation;
+    return Text(lang == 'ar' ? isolateLatinRuns(raw) : raw, style: style);
   }
 }
