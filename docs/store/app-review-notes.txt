@@ -48,9 +48,11 @@ In-app purchases (all unlock the same "pro" entitlement):
 - pro_weekly (auto-renewable, 1 week)
 - pro_monthly (auto-renewable, 1 month)
 - pro_yearly (auto-renewable, 1 year)
-- pro_yearly_discount (auto-renewable, 1 year, discount offer)
+- pro_yearly_offer (iOS) / pro_yearly_discount (Android)
+  (auto-renewable, 1 year, discount offer)
 - pro_lifetime (non-consumable)
-- pro_lifetime_discount (non-consumable, discount offer)
+- pro_lifetime_offer (iOS) / pro_lifetime_discount (Android)
+  (non-consumable, discount offer)
 Prices are shown from the store before purchase; restore purchases
 is available on the paywall and in Settings.
 
