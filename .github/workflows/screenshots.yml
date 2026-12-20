@@ -17,7 +17,7 @@ jobs:
       - name: Generate screenshots
         env:
           STORE_SHOTS: '1'
-        run: flutter test test/screenshot_test.dart --update-goldens
+        run: flutter test test/screenshot_test.dart --update-goldens --dart-define=CAPTURE_MODE=true
       - name: Copy into store layout
         run: |
           for lang in en ar; do

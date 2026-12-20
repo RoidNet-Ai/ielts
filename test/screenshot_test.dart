@@ -156,6 +156,15 @@ void main() {
     });
     final prefs = (await tester.runAsync(SharedPreferences.getInstance))!;
 
+    // The proof that the set is a function of the seed rather than of the taps.
+    // A two-run diff does not catch this: a deterministic tap sequence produces
+    // the same wrong picture twice.
+    final seededStore = <String, String>{};
+    for (final k in prefs.getKeys()) {
+      final v = prefs.get(k);
+      if (v != null) seededStore[k] = v.toString();
+    }
+
     final general = (await tester.runAsync(() => repo.questionsFor('vocabulary')))!;
     final hazmat = (await tester.runAsync(() => repo.questionsFor('grammar')))!;
 
@@ -231,5 +240,11 @@ void main() {
       await _pumpScreen(tester, const OnboardingPage(), prefs);
       await shot('11_onboarding');
     }
-  }, skip: Platform.environment['STORE_SHOTS'] != '1');
+      for (final k in seededStore.keys) {
+      expect(prefs.get(k).toString(), seededStore[k],
+          reason: 'the capture changed $k: seeded ${seededStore[k]}, stored '
+              '${prefs.get(k)}. The frame shows the taps rather than the seed; '
+              'run with --dart-define=CAPTURE_MODE=true.');
+    }
+}, skip: Platform.environment['STORE_SHOTS'] != '1');
 }
