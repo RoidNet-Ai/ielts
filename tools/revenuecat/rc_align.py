@@ -12,7 +12,11 @@ PROJECT=os.environ.get("RC_PROJECT_ID","")
 BUNDLE=os.environ.get("BUNDLE_ID","com.roidnet.ielts")
 PACKAGE=os.environ.get("PACKAGE_NAME","com.roidnet.ielts")
 MODE=sys.argv[1] if len(sys.argv)>1 else "inspect"
-# Discount offer (discount offering): pro_yearly_discount + pro_lifetime_discount.
+# Discount offer (discount offering): Apple pro_yearly_offer +
+# pro_lifetime_offer (original Apple pro_yearly_discount /
+# pro_lifetime_discount records are burned V1-only CREATED records,
+# never recreate them); Play keeps pro_yearly_discount +
+# pro_lifetime_discount.
 SUFFIXES=["pro_weekly","pro_monthly","pro_yearly","pro_lifetime","pro_yearly_discount","pro_lifetime_discount"]
 TYPES={"pro_weekly":"subscription","pro_monthly":"subscription","pro_yearly":"subscription","pro_lifetime":"non_consumable","pro_yearly_discount":"subscription","pro_lifetime_discount":"non_consumable"}
 PACKAGES={"pro_weekly":"$rc_weekly","pro_monthly":"$rc_monthly","pro_yearly":"$rc_yearly","pro_lifetime":"$rc_lifetime"}
@@ -141,7 +145,9 @@ def apply(apps,products,entitlements,offering_packages):
         play_id=(f"{PACKAGE}.{suf}" if "lifetime" in suf else
                  "pro_yearly_discount:yearly-discount" if suf=="pro_yearly_discount" else
                  f"{PACKAGE}.{suf}:{suf[4:]}")
-        for app,store_id in ((ios,f"{BUNDLE}.{suf}"),(play,play_id)):
+        ios_suf={"pro_yearly_discount":"pro_yearly_offer",
+                 "pro_lifetime_discount":"pro_lifetime_offer"}.get(suf,suf)
+        for app,store_id in ((ios,f"{BUNDLE}.{ios_suf}"),(play,play_id)):
             if not app: continue
             existing=by_key.get((app["id"],store_id))
             if existing:
@@ -153,8 +159,10 @@ def apply(apps,products,entitlements,offering_packages):
     # Detach legacy sec_* and bare-suffix Play products (wrong ids that do
     # not exist in Play; superseded by the qualified pro_* products).
     bare={suf if "lifetime" in suf else f"{suf}:{suf[4:]}" for suf in SUFFIXES}
+    burned={f"{BUNDLE}.pro_yearly_discount",f"{BUNDLE}.pro_lifetime_discount"}
     legacy=[p for p in products if (p.get("store_identifier") or "").startswith("sec_")
-            or p.get("store_identifier") in bare]
+            or p.get("store_identifier") in bare
+            or (p.get("store_identifier") in burned and ios and p.get("app_id")==ios["id"])]
     pro=next((e for e in entitlements if e.get("lookup_key")=="pro"),None)
     if pro and legacy:
         write("detach legacy sec_* from entitlement pro","POST",f"/projects/{PROJECT}/entitlements/{pro['id']}/actions/detach_products",{"product_ids":[p["id"] for p in legacy]})
@@ -167,6 +175,18 @@ def apply(apps,products,entitlements,offering_packages):
             hit=[x for x in attached0 if (x.get("product_id") or x.get("id") or (x.get("product") or {}).get("id")) in legacy_ids]
             if hit:
                 write(f"detach legacy from pkg {pkg0.get('lookup_key')}","POST",f"/projects/{PROJECT}/packages/{pkg0['id']}/actions/detach_products",{"product_ids":[(x.get("product") or {}).get("id") or x.get("product_id") or x.get("id") for x in hit]})
+    if discount_legacy:=offering_packages.get("discount"):
+        _,pkgs1=discount_legacy
+        for pkg1 in pkgs1:
+            attached1=list_all(f"/projects/{PROJECT}/packages/{pkg1['id']}/products")
+            legacy_ids=[p["id"] for p in legacy]
+            hit=[x for x in attached1 if (x.get("product_id") or x.get("id") or (x.get("product") or {}).get("id")) in legacy_ids]
+            if hit:
+                write(f"detach legacy from discount pkg {pkg1.get('lookup_key')}","POST",f"/projects/{PROJECT}/packages/{pkg1['id']}/actions/detach_products",{"product_ids":[(x.get("product") or {}).get("id") or x.get("product_id") or x.get("id") for x in hit]})
+    for p in legacy:
+        if p.get("store_identifier") in burned:
+            status,data=call("DELETE",f"/projects/{PROJECT}/products/{p['id']}")
+            print("delete burned RC product",p.get("store_identifier"),"->",status)
     if not pro:
         status,data=write("create entitlement pro","POST",f"/projects/{PROJECT}/entitlements",{"lookup_key":"pro","display_name":"Pro"})
         pro=data if status<300 else None
