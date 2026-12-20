@@ -57,7 +57,11 @@
     "ar": {
       "path": "store/fastlane/metadata/android/ar/images/phoneScreenshots/02_quiz.png",
       "raw": true
+    },
+    "tr": {
+      "path": "store/ios/captures/tr.png",
+      "raw": true
     }
   },
-  "capture_note": "No Turkish device capture exists; the tr header and search are blocked until one is taken."
+  "capture_note": "Captures: the app's own quiz screen with one answer revealed, written by test/screenshot_test.dart at 1170x2532 in each of en, ar and tr. No free share and no price in any of them."
 }
