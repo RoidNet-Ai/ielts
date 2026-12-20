@@ -222,19 +222,26 @@ class _JourneyHero extends ConsumerWidget {
                           ?.copyWith(color: Colors.white),
                     ),
                     Text(
-                      context.tr('homeOfBank', {
-                        'done': '${progress.answeredCount}',
-                        'total': '$total',
-                      }),
+                      progress.answeredCount == 0
+                          ? context.tr('homeOfBankNone')
+                          : context.tr('homeOfBank', {
+                              'done': '${progress.answeredCount}',
+                              'total': '$total',
+                            }),
                       style: theme.textTheme.bodyMedium
                           ?.copyWith(color: Colors.white),
                     ),
                     Text(
-                      context.tr('journeyDoneToday', {
-                        'done': '${progress.todayCount}',
-                        'goal': '${progress.dailyGoal}',
-                        'streak': '${progress.streak}',
-                      }),
+                      progress.streak == 0
+                          ? context.tr('journeyDoneTodayNone', {
+                              'done': '${progress.todayCount}',
+                              'goal': '${progress.dailyGoal}',
+                            })
+                          : context.tr('journeyDoneToday', {
+                              'done': '${progress.todayCount}',
+                              'goal': '${progress.dailyGoal}',
+                              'streak': '${progress.streak}',
+                            }),
                       style: theme.textTheme.bodyMedium
                           ?.copyWith(color: Colors.white),
                     ),

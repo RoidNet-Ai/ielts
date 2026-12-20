@@ -406,6 +406,12 @@ abstract class AppLocalizations {
   /// **'{done} of {total} questions answered'**
   String homeOfBank(String done, String total);
 
+  /// No description provided for @homeOfBankNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No questions answered yet'**
+  String get homeOfBankNone;
+
   /// No description provided for @homePassChance.
   ///
   /// In en, this message translates to:
@@ -1641,6 +1647,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{done} / {goal} today · {streak}-day streak'**
   String journeyDoneToday(String done, String goal, String streak);
+
+  /// No description provided for @journeyDoneTodayNone.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} / {goal} today'**
+  String journeyDoneTodayNone(Object done, Object goal);
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

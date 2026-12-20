@@ -52,6 +52,7 @@
   "homeDailyProgress": "{done} / {goal} اليوم",
   "homeGreeting": "رحلتك في اللغة",
   "homeOfBank": "أجبت عن {done} من {total} سؤالاً",
+  "homeOfBankNone": "لم تحل أي سؤال بعد",
   "homePassChance": "تقدير الجاهزية للدرجة",
   "homePassChanceNeed": "أجب عن 20 سؤالًا لترى تقدير جاهزيتك",
   "homePassChanceNote": "يعتمد على دقتك ومقدار ما غطيته من بنك الأسئلة. تقدير وليس توقعاً.",
@@ -275,6 +276,7 @@
   "catSub_grammar": "قواعد بسيطة وأمثلة واضحة",
   "stationOpen": "افتح المحطة",
   "journeyDoneToday": "اليوم: {done} من {goal} · سلسلة {streak} يوم",
+  "journeyDoneTodayNone": "اليوم: {done} من {goal}",
   "@journeyDoneToday": {
     "placeholders": {
       "done": {

@@ -70,6 +70,7 @@ extension Tr on BuildContext {
       'homeDailyProgress' => l.homeDailyProgress(a('done'), a('goal')),
       'homeGreeting' => l.homeGreeting,
       'homeOfBank' => l.homeOfBank(a('done'), a('total')),
+      'homeOfBankNone' => l.homeOfBankNone,
       'homePassChance' => l.homePassChance,
       'homePassChanceNeed' => l.homePassChanceNeed,
       'homePassChanceNote' => l.homePassChanceNote,
@@ -277,6 +278,8 @@ extension Tr on BuildContext {
       'stationOpen' => l.stationOpen,
       'journeyDoneToday' =>
           l.journeyDoneToday(a('done'), a('goal'), a('streak')),
+      'journeyDoneTodayNone' =>
+          l.journeyDoneTodayNone(a('done'), a('goal')),
       _ => key,
     };
   }

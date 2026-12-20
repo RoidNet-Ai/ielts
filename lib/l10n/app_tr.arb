@@ -52,6 +52,7 @@
   "homeDailyProgress": "Bugün {done} / {goal}",
   "homeGreeting": "Dil yolculuğunuz",
   "homeOfBank": "{total} sorudan {done} tanesi yanıtlandı",
+  "homeOfBankNone": "Henüz soru çözülmedi",
   "homePassChance": "Band hazırlık tahmini",
   "homePassChanceNeed": "Hazırlığınızı görmek için 20 soru yanıtlayın",
   "homePassChanceNote": "Doğruluk oranınıza ve soru bankasının ne kadarını bitirdiğinize göre hesaplanır. Bir tahmindir, kesin öngörü değildir.",
@@ -275,6 +276,7 @@
   "catSub_grammar": "Basit kurallar, net örnekler",
   "stationOpen": "İstasyonu aç",
   "journeyDoneToday": "Bugün {done} / {goal} · {streak} günlük seri",
+  "journeyDoneTodayNone": "Bugün {done} / {goal}",
   "@journeyDoneToday": {
     "placeholders": {
       "done": {

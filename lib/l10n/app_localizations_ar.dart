@@ -177,6 +177,9 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get homeOfBankNone => 'لم تحل أي سؤال بعد';
+
+  @override
   String get homePassChance => 'تقدير الجاهزية للدرجة';
 
   @override
@@ -830,5 +833,10 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String journeyDoneToday(String done, String goal, String streak) {
     return 'اليوم: $done من $goal · سلسلة $streak يوم';
+  }
+
+  @override
+  String journeyDoneTodayNone(Object done, Object goal) {
+    return 'اليوم: $done من $goal';
   }
 }

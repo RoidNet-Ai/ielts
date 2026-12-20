@@ -96,6 +96,7 @@
   },
   "homeGreeting": "Your language journey",
   "homeOfBank": "{done} of {total} questions answered",
+  "homeOfBankNone": "No questions answered yet",
   "@homeOfBank": {
     "placeholders": {
       "done": {
@@ -456,6 +457,7 @@
   "catSub_grammar": "Simple rules, clear examples",
   "stationOpen": "Open station",
   "journeyDoneToday": "{done} / {goal} today · {streak}-day streak",
+  "journeyDoneTodayNone": "{done} / {goal} today",
   "@journeyDoneToday": {
     "placeholders": {
       "done": {
