@@ -104,29 +104,41 @@ void main() {
 
   testWidgets('generate store screenshots', (tester) async {
     await _loadFonts();
-    // Seed realistic progress so the home screenshot shows a live app.
+    // The exam below says 42 of 50, and the app writes an attempt for every
+    // question an exam asked before it writes the result. So the seed answers
+    // 50 real questions - spread across the bank, so the per-category accuracy
+    // is a real table - and 42 of them are right. A result with no attempts
+    // behind it is a state no user can be in, and a correct map holding ids the
+    // attempt map has never seen is an accuracy the app cannot compute.
     final today = DateTime.now().toIso8601String().substring(0, 10);
-    final demoAttempts = <String, int>{
-      for (var i = 1; i <= 22; i++)
-        'v${i.toString().padLeft(3, '0')}': 1,
-      'gr001': 1, 'gr002': 1, 'm003': 1, 'm004': 1,
-    };
-    final demoCorrect = <String, int>{
-      for (var i = 1; i <= 18; i++)
-        'v${i.toString().padLeft(3, '0')}': 1,
-      'ab-001': 1, 'ab-002': 1,
-    };
+    final repo = QuestionRepository(debugShuffleSeed: 42);
+    final bank = (await tester.runAsync(() => repo.allQuestions()))!;
+    final demoAttempts = <String, int>{};
+    final demoCorrect = <String, int>{};
+    final demoMissed = <String, int>{};
+    const answeredCount = 50;
+    const rightCount = 42;
+    for (var i = 0; i < answeredCount; i++) {
+      final q = bank[(i * bank.length) ~/ answeredCount];
+      if (demoAttempts.containsKey(q.id)) continue;
+      demoAttempts[q.id] = 1;
+      if (demoAttempts.length <= rightCount) {
+        demoCorrect[q.id] = 1;
+      } else {
+        demoMissed[q.id] = 0;
+      }
+    }
     SharedPreferences.setMockInitialValues({
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
-        'missedStreak': {'v020': 0, 'v021': 0},
+        'missedStreak': demoMissed,
         'bookmarks': <String>[],
         'exams': <dynamic>[
           {
             'categoryId': 'mixed',
-            'correct': 42,
-            'total': 50,
+            'correct': rightCount,
+            'total': answeredCount,
             'passed': true,
             'secondsUsed': 1500,
             'dateIso': today,
@@ -144,7 +156,6 @@ void main() {
     });
     final prefs = (await tester.runAsync(SharedPreferences.getInstance))!;
 
-    final repo = QuestionRepository(debugShuffleSeed: 42);
     final general = (await tester.runAsync(() => repo.questionsFor('vocabulary')))!;
     final hazmat = (await tester.runAsync(() => repo.questionsFor('grammar')))!;
 
