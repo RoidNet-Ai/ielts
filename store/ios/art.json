@@ -1,11 +1,13 @@
 {
   "name": {
     "en": "IELTS Band Journey: Arabic",
-    "ar": "رحلة IELTS: شرح بالعربية"
+    "ar": "رحلة IELTS: شرح بالعربية",
+    "tr": "IELTS Band Yolculuğu: Türkçe"
   },
   "tagline": {
     "en": "Six skills, 720 questions, and a band you can watch move",
-    "ar": "ست مهارات و720 سؤالاً وتقدير لدرجتك يتطور معك"
+    "ar": "ست مهارات و720 سؤالاً وتقدير لدرجتك يتطور معك",
+    "tr": "Altı beceri, 720 soru ve takip edebildiğin bir bant"
   },
   "claims": {
     "en": [
@@ -17,11 +19,17 @@
       "720 سؤالاً تدريبياً",
       "6 أقسام من المفردات إلى المحادثة",
       "تقدير درجتك من اختبار تجريبي"
+    ],
+    "tr": [
+      "720 pratik soru",
+      "Konuşmadan kelimeye 6 bölüm",
+      "Deneme testinden bant tahmini"
     ]
   },
   "langs": [
     "en",
-    "ar"
+    "ar",
+    "tr"
   ],
   "bg": [
     "#0C4A6E",
@@ -41,12 +49,15 @@
       "ar": "test/fonts/NotoNaskhArabic-Regular.ttf"
     }
   },
-  "shot": {
-    "en": "test/screenshots/en/02_quiz.png",
-    "ar": "test/screenshots/ar/02_quiz.png"
+  "captures": {
+    "en": {
+      "path": "store/fastlane/metadata/android/en-US/images/phoneScreenshots/02_quiz.png",
+      "raw": true
+    },
+    "ar": {
+      "path": "store/fastlane/metadata/android/ar/images/phoneScreenshots/02_quiz.png",
+      "raw": true
+    }
   },
-  "shot_start": 0.0,
-  "shot_keep": 0.82,
-  "dev_scale": 0.86,
-  "dev_top": 0.07
+  "capture_note": "No Turkish device capture exists; the tr header and search are blocked until one is taken."
 }
