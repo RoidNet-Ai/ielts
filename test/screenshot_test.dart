@@ -87,7 +87,7 @@ Future<void> _pumpScreen(
         debugShowCheckedModeBanner: false,
         theme: _withArabic(AppTheme.build(_bright)),
         locale: Locale(_lang),
-        supportedLocales: const [Locale('en'), Locale('ar'), Locale('tr')],
+        supportedLocales: AppLocalizations.supportedLocales,
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         home: child,
       ),

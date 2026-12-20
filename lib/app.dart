@@ -109,7 +109,7 @@ class IeltsPrepApp extends ConsumerWidget {
       locale: progress.localeCode == 'system'
           ? null
           : Locale(progress.localeCode),
-      supportedLocales: const [Locale('en'), Locale('ar'), Locale('tr')],
+      supportedLocales: AppLocalizations.supportedLocales,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       builder: (context, child) => _FirstRunGate(child: child!),
     );
