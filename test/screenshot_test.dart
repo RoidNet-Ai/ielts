@@ -122,10 +122,14 @@ void main() {
       final q = bank[(i * bank.length) ~/ answeredCount];
       if (demoAttempts.containsKey(q.id)) continue;
       demoAttempts[q.id] = 1;
-      if (demoAttempts.length <= rightCount) {
-        demoCorrect[q.id] = 1;
-      } else {
+      // A miss every sixth answer, not the last eight in a row: in bank order
+      // the last eight questions are all one category, so taking the misses off
+      // the end seeded a learner with five categories at 100% and one at 0%.
+      // That is a number that adds up and a person who does not exist.
+      if (demoAttempts.length % 6 == 0) {
         demoMissed[q.id] = 0;
+      } else {
+        demoCorrect[q.id] = 1;
       }
     }
     SharedPreferences.setMockInitialValues({
@@ -141,7 +145,10 @@ void main() {
             'total': answeredCount,
             'passed': true,
             'secondsUsed': 1500,
-            'dateIso': today,
+            // A fixed past day, not today: the exam in the history row is one
+            // the learner already sat, and seeding it as today made the frame
+            // move with the clock for no reason a reader could see.
+            'dateIso': '2026-12-18',
           },
         ],
         'daily': {today: 14},
