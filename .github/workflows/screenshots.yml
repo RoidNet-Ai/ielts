@@ -14,6 +14,12 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
+      # --update-goldens is not a convenience here. This job's product is the
+      # frames themselves: it re-shoots the set from the seed and uploads it.
+      # Without the flag the job compares against the frames committed in the
+      # repo instead, so a stale frame reads as a red run and a fresh one is
+      # never produced. If you see red here, the set is behind the code, not
+      # the app broken: re-shoot and commit the frames.
       - name: Generate screenshots
         env:
           STORE_SHOTS: '1'
