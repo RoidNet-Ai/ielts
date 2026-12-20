@@ -62,8 +62,11 @@ below the direct IELTS prep apps, while the free tier is larger:
 - Yearly discount $19.99 (shown once when the first paywall closes)
 - Lifetime $49.99 (rival $79.99)
 - Lifetime discount $34.99
-Product ids: pro_weekly, pro_monthly, pro_yearly, pro_yearly_discount,
-pro_lifetime, pro_lifetime_discount (qualified per store convention).
+Product ids: pro_weekly, pro_monthly, pro_yearly, pro_lifetime; discount
+pro_yearly_offer + pro_lifetime_offer on iOS (the original Apple
+pro_yearly_discount / pro_lifetime_discount records are burned V1-only
+CREATED records), pro_yearly_discount + pro_lifetime_discount on Play
+(qualified per store convention).
 
 ## Distinct identity (2026-12-17)
 Owner flagged the six new apps looking like one template. This app now

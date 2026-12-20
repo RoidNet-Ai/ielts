@@ -42,8 +42,18 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
 
   String? _kind(Package p) {
     final id = p.storeProduct.identifier;
-    // Discount ids contain the base ids, so check them first.
-    for (final k in [..._discountOrder, ..._order]) {
+    // Discount ids contain the base ids, so check them first. The
+    // discount store ids differ per platform (Apple uses the clean
+    // pro_yearly_offer / pro_lifetime_offer ids; Play keeps the
+    // pro_yearly_discount / pro_lifetime_discount ids), and both map
+    // to the canonical discount kinds used for titles and order.
+    for (final storeId in BillingConfig.yearlyDiscountIds) {
+      if (id.contains(storeId)) return BillingConfig.yearlyDiscount;
+    }
+    for (final storeId in BillingConfig.lifetimeDiscountIds) {
+      if (id.contains(storeId)) return BillingConfig.lifetimeDiscount;
+    }
+    for (final k in _order) {
       if (id.contains(k)) return k;
     }
     return null;

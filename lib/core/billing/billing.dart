@@ -20,7 +20,7 @@ class BillingConfig {
   static const String entitlement = 'pro';
 
   /// Offering identifier of the discount offer shown when the first
-  /// paywall is closed (yearly_discount + lifetime_discount).
+  /// paywall is closed (yearly + lifetime discount products).
   static const String discountOffering = 'discount';
 
   static String get apiKey {
@@ -33,18 +33,42 @@ class BillingConfig {
   static const String weekly = 'pro_weekly';
   static const String monthly = 'pro_monthly';
   static const String yearly = 'pro_yearly';
-  static const String yearlyDiscount = 'pro_yearly_discount';
   static const String lifetime = 'pro_lifetime';
+
+  /// Canonical discount kinds (UI keys). These are also the Google
+  /// Play product ids, which stay unchanged.
+  static const String yearlyDiscount = 'pro_yearly_discount';
   static const String lifetimeDiscount = 'pro_lifetime_discount';
 
-  static const List<String> allProducts = [
-    weekly,
-    monthly,
-    yearly,
-    yearlyDiscount,
-    lifetime,
-    lifetimeDiscount,
-  ];
+  /// Apple discount product ids. The original Apple records
+  /// (com.roidnet.ielts.pro_yearly_discount and
+  /// com.roidnet.ielts.pro_lifetime_discount) are burned V1-only
+  /// CREATED records that cannot be completed or deleted, so iOS
+  /// uses these clean replacement ids. Never point iOS back at the
+  /// burned ids.
+  static const String yearlyDiscountIos = 'pro_yearly_offer';
+  static const String lifetimeDiscountIos = 'pro_lifetime_offer';
+
+  /// Store ids that map to the yearly discount kind on this platform.
+  static List<String> get yearlyDiscountIds =>
+      defaultTargetPlatform == TargetPlatform.iOS
+          ? const [yearlyDiscountIos]
+          : const [yearlyDiscount];
+
+  /// Store ids that map to the lifetime discount kind on this platform.
+  static List<String> get lifetimeDiscountIds =>
+      defaultTargetPlatform == TargetPlatform.iOS
+          ? const [lifetimeDiscountIos]
+          : const [lifetimeDiscount];
+
+  static List<String> get allProducts => [
+        weekly,
+        monthly,
+        yearly,
+        ...yearlyDiscountIds,
+        lifetime,
+        ...lifetimeDiscountIds,
+      ];
 }
 
 class BillingState {
