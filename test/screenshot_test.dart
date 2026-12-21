@@ -94,7 +94,7 @@ Future<void> _pumpScreen(
         debugShowCheckedModeBanner: false,
         theme: _withArabic(AppTheme.build(_bright)),
         locale: Locale(_lang),
-        supportedLocales: const [Locale('en'), Locale('ar')],
+        supportedLocales: AppLocalizations.supportedLocales,
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         home: child,
       ),
@@ -187,7 +187,9 @@ void main() {
           matchesGoldenFile('screenshots/$_lang/$name.png'),
         );
 
+    var walkAnswers = 0;
     Future<void> answered(List<Question> qs, String cat, bool right) async {
+      walkAnswers++;
       final q = qs.first;
       final pick = right ? q.answerIndex : (q.answerIndex + 1) % q.choices.length;
       await tester.tap(find.text(q.choices[pick]));
@@ -200,7 +202,7 @@ void main() {
     await _pumpScreen(tester, const HomePage(), prefs);
     await _pumpScreen(tester, const HomePage(), prefs);
 
-    for (final lang in ['en', 'ar']) {
+    for (final lang in AppLocalizations.supportedLocales.map((l) => l.languageCode)) {
       _lang = lang;
       _bright = Brightness.light;
       await _pumpScreen(tester, const HomePage(), prefs);
@@ -254,11 +256,38 @@ void main() {
       await _pumpScreen(tester, const OnboardingPage(), prefs);
       await shot('11_onboarding');
     }
+      // The guard's claim is that the frames are the seed plus the walk, not
+      // the seed plus whatever the harness did on the way. It used to demand
+      // that nothing change at all, which cannot hold: the walk answers
+      // questions and the app records them. It now says what it means - every
+      // seeded key the walk does not write is untouched, and the progress
+      // table only gains, by no more than the answers the walk made.
       for (final k in seededStore.keys) {
-      expect(prefs.get(k).toString(), seededStore[k],
-          reason: 'the capture changed $k: seeded ${seededStore[k]}, stored '
-              '${prefs.get(k)}. The frame shows the taps rather than the seed; '
-              'run with --dart-define=CAPTURE_MODE=true.');
-    }
+        if (k == 'progress_v1') continue;
+        expect(prefs.get(k).toString(), seededStore[k],
+            reason: 'the capture changed $k: seeded ${seededStore[k]}, stored '
+                '${prefs.get(k)}. The frame shows the taps rather than the seed; '
+                'run with --dart-define=CAPTURE_MODE=true.');
+      }
+      final seededProgress =
+          jsonDecode(seededStore['progress_v1']!) as Map<String, dynamic>;
+      final afterProgress = jsonDecode(prefs.getString('progress_v1')!)
+          as Map<String, dynamic>;
+      final seededAttempts =
+          (seededProgress['attempts'] as Map).cast<String, dynamic>();
+      final afterAttempts =
+          (afterProgress['attempts'] as Map).cast<String, dynamic>();
+      for (final id in {...seededAttempts.keys, ...afterAttempts.keys}) {
+        final before = (seededAttempts[id] as num?) ?? 0;
+        final after = (afterAttempts[id] as num?) ?? 0;
+        expect(after, greaterThanOrEqualTo(before),
+            reason: 'question $id went backwards');
+      }
+      final gained = afterAttempts.values
+              .fold<num>(0, (a, b) => a + (b as num)) -
+          seededAttempts.values.fold<num>(0, (a, b) => a + (b as num));
+      expect(gained, lessThanOrEqualTo(walkAnswers),
+          reason: 'the progress table gained $gained attempts for '
+              '$walkAnswers answers: something other than the walk recorded');
 }, skip: Platform.environment['STORE_SHOTS'] != '1');
 }

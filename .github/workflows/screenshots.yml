@@ -26,7 +26,7 @@ jobs:
         run: flutter test test/screenshot_test.dart --update-goldens --dart-define=CAPTURE_MODE=true
       - name: Copy into store layout
         run: |
-          for lang in en ar; do
+          for lang in $(bash tool/app_langs.sh); do
             dest="store/fastlane/metadata/android/$([ $lang = en ] && echo en-US || echo ar)/images/phoneScreenshots"
             mkdir -p "$dest"
             cp test/screenshots/$lang/*.png "$dest"/
