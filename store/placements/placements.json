@@ -1,0 +1,59 @@
+{
+ "scale": 1,
+ "bg": [
+  247,
+  252,
+  255
+ ],
+ "ink": [
+  12,
+  74,
+  110
+ ],
+ "accent": [
+  242,
+  198,
+  109
+ ],
+ "out": "fastlane/screenshots",
+ "langs": [
+  {
+   "rtl": true,
+   "title": "رحلة IELTS: شرح بالعربية",
+   "sub": "4 مهارات، 720 سؤالًا، شرح بالعربية، دون اتصال",
+   "title_font": "assets: the app bundles no font of its own; Almarai Bold (the fleet's Arabic face)",
+   "sub_font": "Almarai Regular",
+   "shots": [
+    "store/fastlane/metadata/android/ar/images/phoneScreenshots/02_quiz.png",
+    "store/fastlane/metadata/android/ar/images/phoneScreenshots/05_stats.png",
+    "store/fastlane/metadata/android/ar/images/phoneScreenshots/03_band.png"
+   ],
+   "labels": [
+    "أسئلة المهارات",
+    "الإحصاءات",
+    "تقدير الباند"
+   ],
+   "out_header": "header-3840x1646_ar-SA.png",
+   "out_search": "search-3840x2560_ar-SA.png"
+  },
+  {
+   "rtl": false,
+   "title": "IELTS Band Journey: Arabic",
+   "sub": "4 skills, 720 questions, Arabic help, mock exams, offline",
+   "title_font": "assets: the app bundles no font of its own; Almarai Bold (the fleet's Arabic face)",
+   "sub_font": "Almarai Regular",
+   "shots": [
+    "store/fastlane/metadata/android/en-US/images/phoneScreenshots/02_quiz.png",
+    "store/fastlane/metadata/android/en-US/images/phoneScreenshots/05_stats.png",
+    "store/fastlane/metadata/android/en-US/images/phoneScreenshots/03_band.png"
+   ],
+   "labels": [
+    "Skill practice",
+    "Stats",
+    "Band estimate"
+   ],
+   "out_header": "header-3840x1646_en-US.png",
+   "out_search": "search-3840x2560_en-US.png"
+  }
+ ]
+}
