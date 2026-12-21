@@ -33,7 +33,7 @@ void main() {
         valueListenable: locale,
         builder: (context, loc, child) => MaterialApp(
           locale: loc,
-          supportedLocales: const [Locale('en'), Locale('ar')],
+          supportedLocales: AppLocalizations.supportedLocales,
           localizationsDelegates: AppLocalizations.localizationsDelegates,
           home: child,
         ),
