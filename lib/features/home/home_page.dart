@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
+import '../../core/ui/category_icons.dart';
 
 import '../../core/access/free_tier.dart';
 import '../../core/ads/native_ad_tile.dart';
@@ -275,42 +276,47 @@ class _JourneyHero extends ConsumerWidget {
 }
 
 ({SkillMotif motif, IconData icon, Color fill, Color ink}) _skillStyle(
-    BuildContext context, String id, int index) {
+    BuildContext context, String id, String iconName, int index) {
   final dark = Theme.of(context).brightness == Brightness.dark;
+  // The glyph comes from the content's own icon name. The id still chooses the
+  // card's motif and palette; it no longer chooses the picture, because the two
+  // had drifted apart (grammar fell to the default while the content named
+  // edit_note for it).
+  final icon = categoryIcon(iconName);
   return switch (id) {
     'listening' => (
         motif: SkillMotif.waves,
-        icon: Icons.hearing,
+        icon: icon,
         fill: dark ? AppColors.deepOcean : AppColors.paleSky,
         ink: dark ? AppColors.sky : AppColors.ocean,
       ),
     'reading' => (
         motif: SkillMotif.passage,
-        icon: Icons.menu_book,
+        icon: icon,
         fill: dark ? const Color(0xFF134E4A) : Colors.white,
         ink: dark ? const Color(0xFF5EEAD4) : const Color(0xFF0F766E),
       ),
     'writing' => (
         motif: SkillMotif.writing,
-        icon: Icons.edit_note,
+        icon: icon,
         fill: dark ? const Color(0xFF7C2D12) : AppColors.paleBrick,
         ink: dark ? const Color(0xFFFDBA74) : AppColors.brick,
       ),
     'speaking' => (
         motif: SkillMotif.speech,
-        icon: Icons.record_voice_over,
+        icon: icon,
         fill: AppColors.deepOcean,
         ink: Colors.white,
       ),
     'vocabulary' => (
         motif: SkillMotif.words,
-        icon: Icons.translate,
+        icon: icon,
         fill: dark ? AppColors.deepOcean : AppColors.paleSky,
         ink: dark ? AppColors.sky : AppColors.ocean,
       ),
     _ => (
         motif: SkillMotif.grammar,
-        icon: Icons.route_outlined,
+        icon: icon,
         fill: dark ? const Color(0xFF7C2D12) : AppColors.paleBrick,
         ink: dark ? const Color(0xFFFDBA74) : AppColors.brick,
       ),
@@ -374,7 +380,7 @@ class _SkillStation extends ConsumerWidget {
     );
     final answered =
         questions.where((q) => progress.attempts.containsKey(q.id)).length;
-    final style = _skillStyle(context, category.id, index);
+    final style = _skillStyle(context, category.id, category.icon, index);
     final onDark = category.id == 'speaking';
     final textColor = onDark ? Colors.white : null;
     final radius = index.isEven
@@ -486,7 +492,7 @@ class _BaseCard extends ConsumerWidget {
     );
     final answered =
         questions.where((q) => progress.attempts.containsKey(q.id)).length;
-    final style = _skillStyle(context, category.id, index);
+    final style = _skillStyle(context, category.id, category.icon, index);
     return Material(
       color: style.fill,
       shape: RoundedRectangleBorder(
