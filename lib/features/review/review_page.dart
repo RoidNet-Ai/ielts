@@ -89,9 +89,9 @@ class _QuestionList extends ConsumerWidget {
         for (final q in questions)
           Card(
             child: ListTile(
-              title: Text(q.question, maxLines: 2, overflow: TextOverflow.ellipsis),
-              subtitle: Text(q.source,
-                  style: Theme.of(context).textTheme.labelSmall),
+              title: Directionality(textDirection: TextDirection.ltr, child: Text(q.question, maxLines: 2, overflow: TextOverflow.ellipsis)),
+              subtitle: Directionality(textDirection: TextDirection.ltr, child: Text(q.source,
+                  style: Theme.of(context).textTheme.labelSmall)),
               trailing: IconButton(
                 icon: const Icon(Icons.bookmark_remove_outlined),
                 onPressed: () =>

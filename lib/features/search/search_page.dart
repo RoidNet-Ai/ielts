@@ -98,8 +98,8 @@ class _SearchPageState extends ConsumerState<SearchPage> {
                           leading: Icon(_isOpen(q)
                               ? Icons.lock_open_outlined
                               : Icons.lock_outline),
-                          title: Text(q.question,
-                              maxLines: 2, overflow: TextOverflow.ellipsis),
+                          title: Directionality(textDirection: TextDirection.ltr, child: Text(q.question,
+                              maxLines: 2, overflow: TextOverflow.ellipsis)),
                           subtitle: Text(
                               _isOpen(q)
                                   ? q.source

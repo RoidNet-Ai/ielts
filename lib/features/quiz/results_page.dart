@@ -81,17 +81,17 @@ class ResultsPage extends ConsumerWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(outcome.config.questions[i].question,
-                          style: Theme.of(context).textTheme.titleSmall),
+                      Directionality(textDirection: TextDirection.ltr, child: Text(outcome.config.questions[i].question,
+                          style: Theme.of(context).textTheme.titleSmall)),
                       const SizedBox(height: 8),
-                      Text(
+                      Directionality(textDirection: TextDirection.ltr, child: Text(
                         '✗ ${outcome.config.questions[i].choices[outcome.answers[i] ?? 0]}',
                         style: TextStyle(color: AppColors.wrong(context)),
-                      ),
-                      Text(
+                      )),
+                      Directionality(textDirection: TextDirection.ltr, child: Text(
                         '✓ ${outcome.config.questions[i].choices[outcome.config.questions[i].answerIndex]}',
                         style: TextStyle(color: AppColors.correct(context)),
-                      ),
+                      )),
                       const SizedBox(height: 6),
                       ExplanationText(outcome.config.questions[i],
                           style: Theme.of(context).textTheme.bodySmall),
