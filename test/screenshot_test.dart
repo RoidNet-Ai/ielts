@@ -6,6 +6,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:ielts/core/layout/tablet_column.dart';
 import 'package:ielts/features/exam/exam_page.dart';
 import 'package:ielts/features/home/home_page.dart';
 import 'package:ielts/features/band/band_page.dart';
@@ -76,6 +77,9 @@ ThemeData _withArabic(ThemeData t) => t.copyWith(
 
 String _lang = 'en';
 Brightness _bright = Brightness.light;
+// SHOT_SIZE=ipad renders the 12.9-inch surface into test/screenshots/<lang>/ipad.
+final bool _ipad = Platform.environment['SHOT_SIZE'] == 'ipad';
+final String _surfaceDir = _ipad ? '/ipad' : '';
 
 Future<void> _pumpScreen(
   WidgetTester tester,
@@ -84,8 +88,11 @@ Future<void> _pumpScreen(
 ) async {
   // Phone logical size (390x844 dp) at 3x so store-frame text reads
   // like a real phone, not a tablet.
-  tester.view.physicalSize = const Size(1170, 2532);
-  tester.view.devicePixelRatio = 3.0;
+  // Phone: 390x844 dp at 3x (1170x2532). iPad: 1024x1366 dp at 2x (2048x2732),
+  // the surface an app that declares TARGETED_DEVICE_FAMILY 1,2 is reviewed on.
+  tester.view.physicalSize =
+      _ipad ? const Size(2048, 2732) : const Size(1170, 2532);
+  tester.view.devicePixelRatio = _ipad ? 2.0 : 3.0;
   addTearDown(tester.view.reset);
   await tester.pumpWidget(
     ProviderScope(
@@ -96,6 +103,9 @@ Future<void> _pumpScreen(
         locale: Locale(_lang),
         supportedLocales: AppLocalizations.supportedLocales,
         localizationsDelegates: AppLocalizations.localizationsDelegates,
+        // The same column the app draws on a tablet, so the capture is the
+        // layout a user gets rather than the unbounded one.
+        builder: (context, inner) => TabletColumn(child: inner!),
         home: child,
       ),
     ),
@@ -140,6 +150,9 @@ void main() {
       }
     }
     SharedPreferences.setMockInitialValues({
+      // Store frames show the app unlocked: a locked screen puts the free-tier
+      // line on the store art, which the store image rules forbid.
+      'pro_cached': true,
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
@@ -184,7 +197,7 @@ void main() {
 
     Future<void> shot(String name) => expectLater(
           find.byType(MaterialApp),
-          matchesGoldenFile('screenshots/$_lang/$name.png'),
+          matchesGoldenFile('screenshots/$_lang$_surfaceDir/$name.png'),
         );
 
     var walkAnswers = 0;
@@ -216,7 +229,7 @@ void main() {
         categoryId: 'vocabulary',
       );
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
-      await answered(qs, 'vocabulary', false);
+      await answered(qs, 'vocabulary', true);
       await shot('02_quiz');
       await _pumpScreen(tester, const BandPage(), prefs);
       await shot('03_band');

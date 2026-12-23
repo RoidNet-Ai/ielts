@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import 'core/ads/banner_ad_bar.dart';
 import 'core/ads/fullscreen_ads.dart';
 import 'core/l10n/strings.dart';
+import 'core/layout/tablet_column.dart';
 import 'l10n/app_localizations.dart';
 import 'core/state/app_state.dart';
 import 'core/theme/app_theme.dart';
@@ -111,7 +112,9 @@ class IeltsPrepApp extends ConsumerWidget {
           : Locale(progress.localeCode),
       supportedLocales: const [Locale('en'), Locale('ar'), Locale('tr')],
       localizationsDelegates: AppLocalizations.localizationsDelegates,
-      builder: (context, child) => _FirstRunGate(child: child!),
+      builder: (context, child) => _FirstRunGate(
+        child: TabletColumn(child: child!),
+      ),
     );
   }
 }
