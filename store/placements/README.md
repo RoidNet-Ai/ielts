@@ -1,10 +1,12 @@
 # store/placements — how the designed frames are drawn
 
 `compose.py` draws a store frame from an app capture, in the template the shipped
-Turkish set uses. `frames.json` is its config: the template numbers plus one entry
+Turkish set uses. Each locale has one config: the template numbers plus one entry
 per frame (capture, headline, subline).
 
-    python3 store/placements/compose.py store/placements/frames.json
+    python3 store/placements/compose.py store/placements/frames.json          # tr
+    python3 store/placements/compose.py store/placements/frames-en-US.json    # en-US
+    python3 store/placements/compose.py store/placements/frames-ar-SA.json    # ar-SA
 
 ## What is proven
 
@@ -13,6 +15,27 @@ and the nine PNGs come out **byte for byte identical** to the committed ones
 (`cmp` on all nine, 0 differing bytes). So the Turkish set is reproducible from
 this repo alone: the captures in `test/screenshots/tr/`, the composer, and this
 config. Nothing about it depends on the machine that runs it.
+
+## Recomposed on 26 December
+
+en-US (10 frames) and ar-SA (8) were drawn in an older template: white copy only,
+no accent bar, copy block at y152..423, a heavier non-Quicksand face. No script in
+this repo drew them, and the one that did is not in the repo at all, so the template
+they were made in is gone. All eighteen frames have been recomposed into the Turkish
+template, which is the only one this repo can reproduce.
+
+Two rules were followed in doing it:
+
+- **The copy is transcribed, not re-authored.** The English was read off the shipped
+  en-US frames, and the Arabic off the shipped ar-SA frames - including the tashkeel
+  the copy carries (تدرّب, تقدّم, يومًا, سؤالاً). A fresh translation would have quietly
+  changed what the app says in Arabic, which is not something a re-layout is allowed
+  to do. The capture each frame is drawn from was chosen by looking at the screen the
+  shipped frame showed, not by matching copy to screen names.
+- **Arabic is shaped, not spelled out.** `compose.py` now requires libraqm for an RTL
+  frame and stops if it is missing, because without it the renderer draws isolated
+  letter forms in visual order - Arabic that looks like a font problem but is a
+  layout one, and that passes every size and byte check.
 
 ## Two templates, not one
 

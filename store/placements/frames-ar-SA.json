@@ -1,0 +1,100 @@
+{
+ "size": [
+  1290,
+  2796
+ ],
+ "bg": [
+  6,
+  60,
+  92
+ ],
+ "grid": [
+  20,
+  71,
+  101
+ ],
+ "grid_step": 96,
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "device": [
+  129,
+  453,
+  1160,
+  2715
+ ],
+ "border": 3,
+ "radius": 54,
+ "headline_size": 74,
+ "sub_size": 38,
+ "copy_top": 70,
+ "sub_gap": 18,
+ "margin": 90,
+ "bar": [
+  150,
+  8
+ ],
+ "bar_gap": 18,
+ "_comment": "Recomposed into the current template on 26 December: the copy is transcribed from the shipped ar frames, not re-translated. The older template these sets were drawn in (white copy only, no accent bar, copy block at y152-423, a heavier face) is gone; see README.md.",
+ "out": "store/fastlane/screenshots/ar-SA/designed-1290x2796",
+ "frames": [
+  {
+   "out": "01.png",
+   "capture": "test/screenshots/ar/01_home.png",
+   "headline": "طريقك إلى درجة 7",
+   "subline": "720 سؤالاً في ست مهارات",
+   "rtl": true
+  },
+  {
+   "out": "02.png",
+   "capture": "test/screenshots/ar/03_band.png",
+   "headline": "اعرف درجتك قبل الاختبار",
+   "subline": "أربعة أقسام وتقدير واحد",
+   "rtl": true
+  },
+  {
+   "out": "03.png",
+   "capture": "test/screenshots/ar/02_quiz.png",
+   "headline": "كل إجابة مع شرحها",
+   "subline": "ومعها المصدر",
+   "rtl": true
+  },
+  {
+   "out": "04.png",
+   "capture": "test/screenshots/ar/05_stats.png",
+   "headline": "اعرف أين تقف",
+   "subline": "دقة كل مهارة وسجل الاختبارات",
+   "rtl": true
+  },
+  {
+   "out": "05.png",
+   "capture": "test/screenshots/ar/06_practice.png",
+   "headline": "تدرّب على نقاط ضعفك",
+   "subline": "مجموعات عشوائية وصعبة وموقوتة",
+   "rtl": true
+  },
+  {
+   "out": "06.png",
+   "capture": "test/screenshots/ar/11_onboarding.png",
+   "headline": "أربع مهارات ومسار واحد",
+   "subline": "استماع وقراءة وكتابة ومحادثة",
+   "rtl": true
+  },
+  {
+   "out": "07.png",
+   "capture": "test/screenshots/ar/08_dark_home.png",
+   "headline": "تقدّم تراه يومًا بيوم",
+   "subline": "هدف يومي وسلسلة أيام",
+   "rtl": true
+  },
+  {
+   "out": "08.png",
+   "capture": "test/screenshots/ar/10_settings.png",
+   "headline": "اضبط إيقاعك",
+   "subline": "هدف يومي وتذكير ومظهر ولغة",
+   "rtl": true
+  }
+ ]
+}

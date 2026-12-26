@@ -40,7 +40,7 @@ import json
 import os
 import sys
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, features
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT_DIR = os.path.join(HERE, 'fonts')
@@ -58,25 +58,44 @@ EXPECTED = {
 }
 
 
-def font(path, size):
+def font(path, size, rtl=False):
     # Two checks, because a missing font does not fail loudly on its own:
     # FreeType's fontconfig fallback happily opens a path that does not exist and
     # hands back some other face. A substituted face renders, passes every byte
     # and size check, and is the wrong picture - so the run stops here instead.
     if not os.path.exists(path):
         raise SystemExit('font missing: %s (fonts are vendored; nothing is substituted)' % path)
-    face = ImageFont.truetype(path, size)
+    # Arabic must be shaped, not spelled out letter by letter: without libraqm the
+    # renderer draws isolated forms in visual order, which is not Arabic and looks
+    # like a font problem rather than a layout one. Fail instead of drawing it.
+    if rtl:
+        if not features.check('raqm'):
+            raise SystemExit('libraqm is required to shape Arabic; it is not available here')
+        face = ImageFont.truetype(path, size, layout_engine=ImageFont.Layout.RAQM)
+    else:
+        face = ImageFont.truetype(path, size)
     want = EXPECTED.get(os.path.basename(path))
     if want and face.getname()[0] != want:
         raise SystemExit('font %s is %r, expected %r' % (path, face.getname()[0], want))
     return face
 
 
-def wrap(d, text, f, maxw):
+def tlen(d, text, f, dirn):
+    return d.textlength(text, font=f, direction=dirn) if dirn else d.textlength(text, font=f)
+
+
+def put(d, xy, text, f, fill, dirn):
+    if dirn:
+        d.text(xy, text, font=f, fill=fill, direction=dirn)
+    else:
+        d.text(xy, text, font=f, fill=fill)
+
+
+def wrap(d, text, f, maxw, dirn=None):
     lines, cur = [], ''
     for word in text.split():
         trial = (cur + ' ' + word).strip()
-        if d.textlength(trial, font=f) <= maxw or not cur:
+        if tlen(d, trial, f, dirn) <= maxw or not cur:
             cur = trial
         else:
             lines.append(cur)
@@ -99,18 +118,19 @@ def compose(capture, headline, subline, out, cfg, rtl=False):
 
     bold = AR_BOLD if rtl else BOLD
     reg = AR_REG if rtl else REG
-    fh = font(bold, cfg['headline_size'])
-    fs = font(reg, cfg['sub_size'])
+    fh = font(bold, cfg['headline_size'], rtl)
+    fs = font(reg, cfg['sub_size'], rtl)
+    dirn = 'rtl' if rtl else None
     margin = cfg['margin']
     y = cfg['copy_top']
-    for line in wrap(d, headline, fh, W - 2 * margin):
-        w = d.textlength(line, font=fh)
-        d.text(((W - w) / 2, y), line, font=fh, fill=(255, 255, 255))
+    for line in wrap(d, headline, fh, W - 2 * margin, dirn):
+        w = tlen(d, line, fh, dirn)
+        put(d, ((W - w) / 2, y), line, fh, (255, 255, 255), dirn)
         y += int(cfg['headline_size'] * 1.16)
     y += cfg['sub_gap']
-    for line in wrap(d, subline, fs, W - 2 * margin):
-        w = d.textlength(line, font=fs)
-        d.text(((W - w) / 2, y), line, font=fs, fill=(224, 242, 254))
+    for line in wrap(d, subline, fs, W - 2 * margin, dirn):
+        w = tlen(d, line, fs, dirn)
+        put(d, ((W - w) / 2, y), line, fs, (224, 242, 254), dirn)
         y += int(cfg['sub_size'] * 1.25)
     bar_w, bar_h = cfg['bar']
     bx = (W - bar_w) // 2
