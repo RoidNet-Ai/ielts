@@ -32,13 +32,19 @@ jobs:
           ASC_SUBSCRIPTION_KEY_ID: ${{ secrets.ASC_SUBSCRIPTION_KEY_ID }}
           ASC_SUBSCRIPTION_ISSUER_ID: ${{ secrets.ASC_SUBSCRIPTION_ISSUER_ID }}
           GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SA_JSON }}
-        run: python3 tools/revenuecat/rc_align.py "${{ inputs.mode }}" || true
+        # No `|| true`: rc_align.py exits 1 when any RC/ASC/Play call failed, and
+        # in apply mode a swallowed failure is a store left half-aligned behind a
+        # green run. In inspect mode it means the state could not be read, which is
+        # the same silence one layer up.
+        run: python3 tools/revenuecat/rc_align.py "${{ inputs.mode }}"
       - name: Google Play products
         env:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
         run: |
           printf '%s' "$PLAY_SA_JSON" > play-sa.json
-          python3 .github/play_products.py com.roidnet.ielts "${{ inputs.mode }}" || true
+          # Same reason as the RevenueCat step: play_products.py exits 1 when a
+          # product did not land, and that is the whole point of apply mode.
+          python3 .github/play_products.py com.roidnet.ielts "${{ inputs.mode }}"
           rm -f play-sa.json
       - name: App Store Connect (read-only)
         env:
