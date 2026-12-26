@@ -27,6 +27,9 @@ LOCALES = {
 # render_panels.py; "shipped" rows are already committed and are listed so the
 # table reads as the whole set.
 PANELS = {
+    "en-US": [
+        ("07", "09_search", ["Search every", "question"], "Each result cites its source", "new"),
+    ],
     "tr-TR": [
         ("01", "01_home", ["Banda giden", "yol burada"], "Altı beceride 720 soru", "new"),
         ("02", "02_quiz", ["Her cevabın", "açıklaması"], "Kaynağıyla birlikte", "new"),
@@ -49,7 +52,7 @@ PANELS = {
 # eleven captures and left 04_exam unused; ar-SA shipped 8.
 SHIPPED = {
     "en-US": ["01_home", "02_quiz", "03_band", "05_stats", "06_practice", "07_dark_quiz",
-              "08_dark_home", "09_search", "10_settings", "11_onboarding"],
+              "08_dark_home", "10_settings", "11_onboarding"],
     "ar-SA": ["01_home", "02_quiz", "03_band", "05_stats", "06_practice", "08_dark_home",
               "10_settings", "11_onboarding"],
     "tr-TR": [],

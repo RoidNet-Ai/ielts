@@ -250,7 +250,10 @@ void main() {
 
       _bright = Brightness.light;
       await _pumpScreen(tester, const SearchPage(), prefs);
-      await tester.enterText(find.byType(TextField), 'ubiquitous');
+      // A store frame of the search screen has to show a search that found
+      // something. One result left the card almost empty and read as a screen
+      // that failed to load; 'sentence' matches 31 questions in the bank.
+      await tester.enterText(find.byType(TextField), 'sentence');
       await tester.runAsync(
           () => Future<void>.delayed(const Duration(milliseconds: 400)));
       await tester.pumpAndSettle();
