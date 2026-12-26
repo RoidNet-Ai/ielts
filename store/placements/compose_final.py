@@ -87,6 +87,8 @@ def panel(locale, idx, capture_path, W, H, head_size, sub_size, top_pad, device_
     d.rounded_rectangle([W//2-bar_w//2, y, W//2+bar_w//2, y+max(6,H//300)], radius=4, fill=ACCENT)
     y += int(H*0.025)
     cap = Image.open(capture_path).convert('RGB')
+    if '06_exam' in capture_path:
+        cap = cap.crop((0, int(cap.height*0.182), cap.width, cap.height))
     dev_h = int(device_w * cap.height / cap.width)
     if y + dev_h > H - 30:  # shrink to fit whole screen, never crop rows
         dev_h = H - 30 - y; device_w = int(dev_h * cap.width / cap.height)
