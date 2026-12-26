@@ -41,3 +41,33 @@ It belongs to the app lane.
 
 Until it is fixed, the tenth Arabic panel cannot be search. That is why ar-SA
 ships nine panels and not ten.
+
+## 3. The Pro-state home panel has no source in this repo
+
+`store/fastlane/screenshots/en-US/designed-1290x2796/01.png` shows the home in the
+Pro state: `Pro: everything is open`, 26 of 720 answered, 4%, and no rewarded
+button. Nothing in the repo produces that screen today.
+
+What was checked, so this is not a guess:
+
+- every branch (49 of them) and every commit that has ever touched
+  `test/screenshots/en/01_home.png` (7 versions). None shows the Pro state. The
+  closest are the free state at 51 of 720 (main) and an older build at 26 of 360.
+- every version of `test/screenshot_test.dart` (11 commits). The captures in
+  `test/screenshots/` are goldens written by that widget test, and no version of
+  it seeds a Pro state.
+
+The switch itself is in the app, not the harness: `lib/features/home/home_page.dart`
+reads `ref.watch(billingProvider).pro`, and `lib/core/billing/billing.dart` reads
+it from `prefs.getBool('pro_cached') ?? false`. So the panel was drawn somewhere
+the cached flag was true - a device or emulator run, not the golden test, because
+the test never sets that key.
+
+That makes the fix small and it is not a capture run on a device: seed
+`'pro_cached': true` alongside `progress_v1` in `test/screenshot_test.dart`, run
+`flutter test test/screenshot_test.dart --update-goldens`, and the same test
+writes the Pro-state home for every locale it walks - en, ar and tr - which is
+also what removes the four free-plan lines from the Turkish set.
+
+Until that happens, the English set leads with a panel that cannot be rebuilt
+from the repo, and the Turkish set has no home panel at all.
