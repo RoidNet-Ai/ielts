@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Compose store frames from app captures, in the template the shipped sets use.
+"""Compose store frames from app captures, in the template the shipped Turkish set uses.
 
-Measured from store/fastlane/screenshots/en-US/designed-1290x2796/01.png rather
-than guessed, because the script that produced those frames is not in the repo:
+Measured from store/fastlane/screenshots/tr/designed-1290x2796/01.png rather than
+guessed, because the script that produced the older sets is not in the repo. This
+docstring used to name en-US/01.png; it was wrong, and the difference is visible -
+en-US/01 has no accent bar, its copy is white only and starts at y152, and it is
+set in a heavier face. Those two sets are a different template. This one is the
+Turkish set's, and frames.json reproduces all nine of its frames byte for byte:
 
     canvas      1290 x 2796
     ground      (6, 60, 92) with a 96 px grid in (20, 71, 101)
