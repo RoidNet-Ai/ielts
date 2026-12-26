@@ -91,21 +91,19 @@ void main() {
       print('CAPTURED $name ${bytes.length}');
     }
 
+    IconData variantOf(IconData icon) {
+      if (icon == Icons.public_outlined) return Icons.public;
+      if (icon == Icons.alt_route_outlined) return Icons.alt_route;
+      if (icon == Icons.flight_takeoff_outlined) return Icons.flight_takeoff;
+      if (icon == Icons.bookmark_outline) return Icons.bookmark;
+      return icon;
+    }
+
     Future<void> tapIcon(IconData icon) async {
-      for (var i = 0;
-          i < 4 &&
-              find.byIcon(icon).evaluate().isEmpty &&
-              find
-                  .byIcon(const {
-                    Icons.public_outlined: Icons.public,
-                    Icons.alt_route_outlined: Icons.alt_route,
-                    Icons.flight_takeoff_outlined: Icons.flight_takeoff,
-                    Icons.bookmark_outline: Icons.bookmark,
-                  }[icon] ??
-                      icon)
-                  .evaluate()
-                  .isEmpty;
-          i++) {
+      bool present() =>
+          find.byIcon(icon).evaluate().isNotEmpty ||
+          find.byIcon(variantOf(icon)).evaluate().isNotEmpty;
+      for (var i = 0; i < 4 && !present(); i++) {
         final b = find.byIcon(Icons.arrow_back);
         if (b.evaluate().isNotEmpty) {
           await tester.tap(b.first);
@@ -118,15 +116,9 @@ void main() {
           await tester.pumpAndSettle(const Duration(seconds: 1));
         }
       }
-      final variants = {
-        Icons.public_outlined: Icons.public,
-        Icons.alt_route_outlined: Icons.alt_route,
-        Icons.flight_takeoff_outlined: Icons.flight_takeoff,
-        Icons.bookmark_outline: Icons.bookmark,
-      };
       final target = find.byIcon(icon).evaluate().isNotEmpty
           ? find.byIcon(icon).first
-          : find.byIcon(variants[icon] ?? icon).first;
+          : find.byIcon(variantOf(icon)).first;
       await tester.tap(target);
       await tester.pumpAndSettle(const Duration(seconds: 1));
     }
