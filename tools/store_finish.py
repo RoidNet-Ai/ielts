@@ -100,7 +100,7 @@ def apple():
                  'promotionalText': read_meta(loc,'promotional_text.txt'),
                  'supportUrl':'https://roidnet.com',
                  'marketingUrl':'https://roidnet.com',
-                 'whatsNew': read_meta(loc,'release_notes.txt') or None}
+                 }
         attrs = {k:v for k,v in attrs.items() if v}
         if loc in have:
             lid = have[loc]['id']
@@ -115,7 +115,7 @@ def apple():
         for disp, folder in [('APP_IPHONE_67','apple-iphone'), ('APP_IPAD_PRO_3GEN_129','apple-ipad')]:
             upload_screenshots(lid, disp, os.path.join(FINAL, short, folder), loc)
     # review detail notes + contact
-    notes = open(os.path.join(ROOT,'docs/store/app-review-notes.txt')).read().strip()
+    notes = open(os.path.join(ROOT,'docs/store/app-review-notes.txt')).read().strip()[:3900]
     s,d = asc('GET', f'/v1/appStoreVersions/{vid}/appStoreReviewDetail')
     rd = d.get('data')
     attrs = {'notes': notes, 'contactPhone': '+905510185488',
@@ -133,7 +133,7 @@ def apple():
             'attributes':attrs,'relationships':{'appStoreVersion':{'data':{'type':'appStoreVersions','id':vid}}}}})
         log('ASC_REVIEW_DETAIL created', s)
     # availability all territories
-    s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities&limit=200')
+    s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities')
     terr = [i for i in d.get('included',[]) if i['type']=='territoryAvailabilities']
     avail = [t for t in terr if t['attributes'].get('available')]
     log('ASC_AVAILABILITY', s, 'territories', len(terr), 'available', len(avail))
@@ -150,7 +150,7 @@ def apple():
                     for i,t in enumerate(all_terr)]}
         s,d = asc('POST','/v2/appAvailabilities', body)
         log('ASC_AVAILABILITY_POST', s)
-        s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities&limit=200')
+        s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities')
         terr = [i for i in d.get('included',[]) if i['type']=='territoryAvailabilities']
         avail = [t for t in terr if t['attributes'].get('available')]
         log('ASC_AVAILABILITY_READBACK', len(terr), len(avail))
@@ -163,9 +163,21 @@ def apple():
     for p in iaps+subs:
         a=p['attributes']; log('ASC_PRODUCT', p['id'], a.get('productId'), a.get('state'))
     # submission: version + group + subs + iaps in one
-    s,d = asc('POST','/v1/reviewSubmissions',{'data':{'type':'reviewSubmissions',
-        'attributes':{'platform':'IOS'},
-        'relationships':{'app':{'data':{'type':'apps','id':app_id}}}}})
+    existing = [x for x in asc_all(f'/v1/apps/{app_id}/reviewSubmissions?limit=20')
+                if x['attributes'].get('state') in ('READY_FOR_REVIEW','WAITING_FOR_REVIEW')]
+    for x in existing:
+        log('ASC_SUBMISSION_EXISTING', x['id'], x['attributes'].get('state'))
+        its = asc_all(f"/v1/reviewSubmissions/{x['id']}/items?limit=50")
+        for it in its:
+            log('ASC_EXISTING_ITEM', it['id'], it['attributes'].get('state'),
+                json.dumps(it.get('relationships',{}))[:300])
+    if existing:
+        sub_id = existing[0]['id']
+        s, d = 200, {'data': existing[0]}
+    else:
+        s,d = asc('POST','/v1/reviewSubmissions',{'data':{'type':'reviewSubmissions',
+            'attributes':{'platform':'IOS'},
+            'relationships':{'app':{'data':{'type':'apps','id':app_id}}}}})
     if s not in (200,201):
         # reuse open submission
         open_subs = [x for x in asc_all(f'/v1/apps/{app_id}/reviewSubmissions?limit=20')
@@ -184,7 +196,7 @@ def apple():
                   'subscriptions':'subscription','inAppPurchases':'inAppPurchaseV2'}
         rel = {'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub_id}},
                keymap[typ]:{'data':{'type':typ,'id':iid}}}
-        s,d = asc('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':rel}}, ok=(200,201,409))
+        s,d = asc('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':rel}}, ok=(200,201))
         log('ASC_SUB_ITEM', typ, iid, s)
     s,d = asc('PATCH', f'/v1/reviewSubmissions/{sub_id}',
               {'data':{'type':'reviewSubmissions','id':sub_id,'attributes':{'submitted':True}}})
@@ -301,7 +313,7 @@ def play():
         notes.append({'language':loc,'text':txt})
     req('PUT', f'{BASE}/edits/{edit}/tracks/production',
         {'track':'production','releases':[{'name':'1.3.0','versionCodes':[str(code)],
-          'status':'completed','releaseNotes':notes}]})
+          'status':'draft','releaseNotes':notes}]})
     s,d=req('POST', f'{BASE}/edits/{edit}:validate', {})
     log('PLAY_VALIDATE', s)
     s,d=req('POST', f'{BASE}/edits/{edit}:commit?changesNotSentForReview=false', {})
