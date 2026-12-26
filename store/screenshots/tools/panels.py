@@ -69,6 +69,24 @@ BLOCKED = {
     },
 }
 
+# The Play slot: store/fastlane/metadata/android/<locale>/images/phoneScreenshots.
+# Play takes eight phone screenshots per locale, so the slot is declared here
+# rather than inferred from a directory listing, and the panels that do not fit
+# are named. Apple's set is the one in LOCALES[..]["dir"] and is not capped.
+PLAY = {
+    "en-US": {"dir": "store/fastlane/metadata/android/en-US/images/phoneScreenshots",
+              "panels": ["01", "02", "03", "04", "05", "06", "07", "08"],
+              "apple_only": {"09": "same screen as 01, drawn in the Pro state",
+                             "10": "settings, the least informative of the ten"}},
+    "ar-SA": {"dir": "store/fastlane/metadata/android/ar/images/phoneScreenshots",
+              "panels": ["01", "02", "03", "04", "05", "06", "07", "09"],
+              "apple_only": {"08": "settings, dropped to make room for the dark panel"}},
+    "tr-TR": {"dir": "store/fastlane/metadata/android/tr-TR/images/phoneScreenshots",
+              "panels": ["01", "02", "03", "04", "05", "06", "07"],
+              "apple_only": {}},
+}
+PLAY_CAP = 8
+
 # Words that may never appear in a caption. The rule covers the whole image, so
 # each capture is also read at full size before its panel is accepted.
 BANNED = ["free", "ücretsiz", "fiyat", "indirim", "price", "discount", "مجاني", "سعر", "خصم"]
