@@ -140,6 +140,11 @@ void main() {
       }
     }
     SharedPreferences.setMockInitialValues({
+      // The store set may not carry a free claim, so the frames are drawn with
+      // everything open. The app reads this from billingProvider.pro, which is
+      // prefs 'pro_cached' - the same flag a device has once the learner has
+      // bought. It is a seed, not a purchase: nothing here touches billing.
+      'pro_cached': true,
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
