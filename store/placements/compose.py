@@ -9,8 +9,26 @@ than guessed, because the script that produced those frames is not in the repo:
     device      x 129..1160, y 453..2715, 3 px border in (56, 189, 248)
     copy        headline, subline and a cyan accent bar, centred above the device
 
-The capture is fitted inside the device whole: it is scaled to the frame, never
-cropped and never stretched, so what the frame shows is what the app drew.
+The capture is scaled to the device width, never stretched, and the screen is
+anchored at the device's top edge and continues past its bottom edge: a capture
+fitted whole into the frame shrinks the app and leaves the device's own bezel
+around a smaller screen, which is not what a phone or tablet frame looks like.
+A frame may set crop_bottom to end a screen at a row boundary, for a capture
+whose lower rows are purchase and legal rows the store image rules keep out of
+a frame.
+
+SEED: the captures are not neutral. They must be taken with pro_cached seeded so
+every screen shows the unlocked app. A capture from an unseeded run advertises a
+video-gated free tier and asks the reader to watch an ad, which the store image
+rules forbid - so the seed is a correctness input of the art, as much as the
+capture itself. Regenerating these frames from a fresh, unseeded capture run
+produces frames that must not be submitted.
+
+FONTS: the four faces are vendored in store/placements/fonts/ and resolved
+relative to this file, so the output does not depend on what fonts the machine
+running it happens to have. A missing font is an error; it is never substituted,
+because a substituted face still renders, still passes every byte and size check,
+and is the wrong picture.
 
     python3 store/placements/compose.py <frames.json>
 """
@@ -20,17 +38,34 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
-BOLD = '/usr/share/fonts/truetype/quicksand/Quicksand-Bold.ttf'
-REG = '/usr/share/fonts/truetype/quicksand/Quicksand-Medium.ttf'
-AR_BOLD = '/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf'
-AR_REG = '/usr/share/fonts/truetype/noto/NotoKufiArabic-Regular.ttf'
+HERE = os.path.dirname(os.path.abspath(__file__))
+FONT_DIR = os.path.join(HERE, 'fonts')
+BOLD = os.path.join(FONT_DIR, 'Quicksand-Bold.ttf')
+REG = os.path.join(FONT_DIR, 'Quicksand-Medium.ttf')
+AR_BOLD = os.path.join(FONT_DIR, 'NotoKufiArabic-Bold.ttf')
+AR_REG = os.path.join(FONT_DIR, 'NotoKufiArabic-Regular.ttf')
+
+
+EXPECTED = {
+    'Quicksand-Bold.ttf': 'Quicksand',
+    'Quicksand-Medium.ttf': 'Quicksand Medium',
+    'NotoKufiArabic-Bold.ttf': 'Noto Kufi Arabic',
+    'NotoKufiArabic-Regular.ttf': 'Noto Kufi Arabic',
+}
 
 
 def font(path, size):
-    try:
-        return ImageFont.truetype(path, size)
-    except OSError:
-        return ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', size)
+    # Two checks, because a missing font does not fail loudly on its own:
+    # FreeType's fontconfig fallback happily opens a path that does not exist and
+    # hands back some other face. A substituted face renders, passes every byte
+    # and size check, and is the wrong picture - so the run stops here instead.
+    if not os.path.exists(path):
+        raise SystemExit('font missing: %s (fonts are vendored; nothing is substituted)' % path)
+    face = ImageFont.truetype(path, size)
+    want = EXPECTED.get(os.path.basename(path))
+    if want and face.getname()[0] != want:
+        raise SystemExit('font %s is %r, expected %r' % (path, face.getname()[0], want))
+    return face
 
 
 def wrap(d, text, f, maxw):

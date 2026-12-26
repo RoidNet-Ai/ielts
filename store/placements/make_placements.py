@@ -1,3 +1,10 @@
+"""DEAD - this script has never run successfully and is not part of the store art pipeline.
+
+It composes Play feature graphics (header-3840x1646, search-3840x2560) from phone screenshots,
+but placements.json holds a sentence ("assets: the app bundles no font of its own; Almarai Bold")
+where this script passes a font path to ImageFont.truetype, so it fails with "cannot open resource".
+Almarai is not installed here either. The store art is drawn by compose.py; see README.md.
+"""
 import json, sys, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
