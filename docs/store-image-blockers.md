@@ -4,25 +4,40 @@ Two kinds of thing stop a screen from going into a store set. Neither is fixed b
 redrawing it, so both are written down here rather than worked around in the
 panel table.
 
-## 1. The capture carries a claim the store-image rule forbids
+## 1. A capture that carries a claim the store-image rule forbids
 
 The rule: no free claim, no price, no discount anywhere in the image, including
-inside the app screen the panel shows. The Turkish captures are all in the free
-state, and four of them print the free-plan line on screen:
+inside the app screen the panel shows.
+
+**Fixed for home, practice, dark home and settings.** Those four screens drew the
+free-plan line because the app reads Pro from prefs `pro_cached`, and the golden
+test never seeded it. Seeding `'pro_cached': true` in `test/screenshot_test.dart`
+and re-running the test with `--update-goldens` redraws them with
+`Pro: her şey açık` and no rewarded button. See section 3.
+
+**Still blocked: the exam gate.** `04_exam` prints a free-plan line that is not a
+state at all:
 
 | capture | the line on screen |
 | --- | --- |
-| `test/screenshots/tr/01_home.png` | `Ücretsiz açık: 720 sorudan 252 tanesi` |
-| `test/screenshots/tr/06_practice.png` | `Ücretsiz: 120 sorudan · 42 · 78 kilitli` |
-| `test/screenshots/tr/08_dark_home.png` | `Ücretsiz açık: 720 sorudan 252 tanesi` |
 | `test/screenshots/tr/04_exam.png` | `Ücretsiz plan açık sorularınızı kullanır` |
+
+That string is `examSubtitle` in `lib/l10n/app_localizations_tr.dart:132`, drawn
+by `lib/features/exam/exam_page.dart:42`. It is copy, not a flag: no seed clears
+it, and changing it is app copy, which is the app lane's. Until it changes, the
+Turkish set has no exam panel.
 
 The shipped English and Arabic home panels show `Pro: everything is open`
 instead, so they were drawn from Pro-state captures that were never committed.
 Re-shooting those four screens in the Pro state is the fix. Until then the
 Turkish set has no home screen, and the panel table declares the gap.
 
-## 2. The app renders a mixed-direction string wrongly
+## 2. The app rendered a mixed-direction string wrongly (fixed in the current build)
+
+The capture below was from an older build. The regenerated
+`test/screenshots/ar/09_search.png` prints the prompt correctly, colon at the end
+of the second line, so the Arabic search panel is composed. The note stays
+because the old capture is still in git history and someone will find it.
 
 `test/screenshots/ar/09_search.png` shows the search screen with an English
 prompt inside an Arabic layout. The app prints it as two lines with the colon at
@@ -39,8 +54,7 @@ isolated as an English run, so the trailing colon is reordered to the front. It
 is an app defect, not a capture defect: any Arabic user who searches sees it.
 It belongs to the app lane.
 
-Until it is fixed, the tenth Arabic panel cannot be search. That is why ar-SA
-ships nine panels and not ten.
+ar-SA ships ten panels, search included.
 
 ## 3. The Pro-state home panel has no source in this repo
 

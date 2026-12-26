@@ -28,16 +28,20 @@ LOCALES = {
 # table reads as the whole set.
 PANELS = {
     "tr-TR": [
-        ("01", "03_band", ["Sınava girmeden", "bandını öğren"], "Dört bölüm, tek tahmin", "new"),
+        ("01", "01_home", ["Banda giden", "yol burada"], "Altı beceride 720 soru", "new"),
         ("02", "02_quiz", ["Her cevabın", "açıklaması"], "Kaynağıyla birlikte", "new"),
-        ("03", "05_stats", ["Nerede", "durduğunu gör"], "Beceriye göre doğruluk ve geçmiş", "new"),
-        ("04", "07_dark_quiz", ["Geç saatler için", "koyu tema"], "Aynı açıklamalar, gözler rahat", "new"),
-        ("05", "09_search", ["Her soruyu", "tek yerden ara"], "Sonuç, kaynak ve pratik", "new"),
+        ("03", "03_band", ["Sınava girmeden", "bandını öğren"], "Dört bölüm, tek tahmin", "new"),
+        ("04", "05_stats", ["Nerede", "durduğunu gör"], "Beceriye göre doğruluk ve geçmiş", "new"),
+        ("05", "06_practice", ["Zayıf noktalarını", "çalış"], "Rastgele, zor ve süreli setler", "new"),
         ("06", "11_onboarding", ["Dört beceri,", "tek yol"], "Dinleme, okuma, yazma, konuşma", "new"),
-        ("07", "10_settings", ["Kendi hızını", "belirle"], "Günlük hedef, hatırlatıcı, tema ve dil", "new"),
+        ("07", "09_search", ["Her soruyu", "tek yerden ara"], "Sonuç, kaynak ve pratik", "new"),
+        ("08", "07_dark_quiz", ["Geç saatler için", "koyu tema"], "Aynı açıklamalar, gözler rahat", "new"),
+        ("09", "08_dark_home", ["Koyu ana ekran", "aynı yol"], "Göz yormayan renkler", "new"),
+        ("10", "10_settings", ["Kendi hızını", "belirle"], "Günlük hedef, hatırlatıcı, tema ve dil", "new"),
     ],
     "ar-SA": [
         ("09", "07_dark_quiz", ["الوضع الداكن", "للمراجعة ليلًا"], "الشروح نفسها، أريح للعين", "new"),
+        ("10", "09_search", ["ابحث في كل", "سؤال"], "النتيجة ومصدرها والتدريب", "new"),
     ],
 }
 
@@ -55,16 +59,12 @@ SHIPPED = {
 # screen the app has; none of them is a screen this lane can fix by drawing.
 BLOCKED = {
     "tr-TR": {
-        "01_home": "free state: the screen carries the Turkish word for free plus '720 sorudan 252 tanesi'",
-        "04_exam": "the screen carries a line saying the free plan uses your open questions",
-        "06_practice": "the screen carries a free-plan line on the practice list",
-        "08_dark_home": "free state: the dark home carries the same free-plan line",
-    },
-    "ar-SA": {
-        "04_exam": "not used by the shipped set",
-        "09_search": "the capture renders the English prompt with broken bidi - the colon lands at the start of the second line - and the screen is otherwise empty",
+        "04_exam": "the screen prints a static subtitle that names the free plan: examSubtitle in lib/l10n/app_localizations_tr.dart:132, drawn by lib/features/exam/exam_page.dart:42. It is copy, not a state flag, so no seed clears it.",
     },
     "en-US": {
+        "04_exam": "not used by the shipped set",
+    },
+    "ar-SA": {
         "04_exam": "not used by the shipped set",
     },
 }
@@ -79,11 +79,13 @@ PLAY = {
               "apple_only": {"09": "same screen as 01, drawn in the Pro state",
                              "10": "settings, the least informative of the ten"}},
     "ar-SA": {"dir": "store/fastlane/metadata/android/ar/images/phoneScreenshots",
-              "panels": ["01", "02", "03", "04", "05", "06", "07", "09"],
-              "apple_only": {"08": "settings, dropped to make room for the dark panel"}},
+              "panels": ["01", "02", "03", "04", "05", "06", "07", "10"],
+              "apple_only": {"08": "settings, dropped to make room for the dark panel",
+                             "09": "dark quiz, Apple only"}},
     "tr-TR": {"dir": "store/fastlane/metadata/android/tr-TR/images/phoneScreenshots",
-              "panels": ["01", "02", "03", "04", "05", "06", "07"],
-              "apple_only": {}},
+              "panels": ["01", "02", "03", "04", "05", "06", "07", "10"],
+              "apple_only": {"08": "dark quiz, Apple only",
+                             "09": "dark home, Apple only"}},
 }
 PLAY_CAP = 8
 
