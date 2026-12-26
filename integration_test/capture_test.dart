@@ -71,12 +71,12 @@ void main() {
         overrides: [prefsProvider.overrideWithValue(prefs)]);
     await tester.pumpWidget(UncontrolledProviderScope(
         container: container, child: const IeltsPrepApp()));
-    await tester.pumpAndSettle(const Duration(seconds: 2));
+    await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
 
     final shots = <String, String>{};
     var surfaceConverted = false;
     Future<void> shot(String name) async {
-      await tester.pumpAndSettle(const Duration(milliseconds: 600));
+      await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       await Future<void>.delayed(const Duration(milliseconds: 700));
       await tester.pump();
       if (!surfaceConverted) {
@@ -123,17 +123,17 @@ void main() {
         } else {
           await binding.handlePopRoute();
         }
-        await tester.pumpAndSettle(const Duration(seconds: 1));
+        await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
         if (find.byType(AlertDialog).evaluate().isNotEmpty) {
           await tester.tap(find.byType(FilledButton).last);
-          await tester.pumpAndSettle(const Duration(seconds: 1));
+          await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
         }
       }
       final target = find.byIcon(icon).evaluate().isNotEmpty
           ? find.byIcon(icon).first
           : find.byIcon(variantOf(icon)).first;
       await tester.tap(target);
-      await tester.pumpAndSettle(const Duration(seconds: 1));
+      await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
     }
 
     Future<void> back() async {
@@ -143,10 +143,10 @@ void main() {
       } else {
         await binding.handlePopRoute();
       }
-      await tester.pumpAndSettle(const Duration(seconds: 1));
+      await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       if (find.byType(AlertDialog).evaluate().isNotEmpty) {
         await tester.tap(find.byType(FilledButton).last);
-        await tester.pumpAndSettle(const Duration(seconds: 1));
+        await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       }
     }
 
@@ -155,27 +155,27 @@ void main() {
     // 05 practice, 06 exam, 10 review via bottom nav (icons, locale-free)
     await tapIcon(Icons.alt_route_outlined);
     await tester.drag(find.byType(ListView).first, const Offset(0, -90));
-    await tester.pumpAndSettle();
+    await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
     await shot('05_practice');
     await tapIcon(Icons.flight_takeoff_outlined);
     await shot('06_exam');
     await tapIcon(Icons.bookmark_outline);
     await tester.drag(find.byType(ListView).first, const Offset(0, -140));
-    await tester.pumpAndSettle();
+    await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
     await shot('10_review');
     await tapIcon(Icons.public_outlined);
     // 04 stats via home app-bar icon
     final statsIcon = find.byIcon(Icons.bar_chart);
     if (statsIcon.evaluate().isNotEmpty) {
       await tester.tap(statsIcon.first);
-      await tester.pumpAndSettle(const Duration(seconds: 1));
+      await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       await shot('04_stats');
       await back();
     }
     // 07 search
     await tapIcon(Icons.search);
     await tester.enterText(find.byType(TextField).first, 'ubiquitous');
-    await tester.pumpAndSettle(const Duration(seconds: 1));
+    await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
     await Future<void>.delayed(const Duration(milliseconds: 800));
     await tester.pump();
     await shot('07_search');
@@ -191,14 +191,14 @@ void main() {
     for (var i = 0; i < 10; i++) {
       if (find.text(bandTitles[_locale]!).evaluate().isNotEmpty) break;
       await tester.drag(find.byType(ListView).first, const Offset(0, -500));
-      await tester.pumpAndSettle();
+      await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
     }
     final bandText = find.text(bandTitles[_locale]!);
     if (bandText.evaluate().isNotEmpty) {
       await tester.ensureVisible(bandText.last);
-      await tester.pumpAndSettle();
+      await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       await tester.tap(bandText.last);
-      await tester.pumpAndSettle(const Duration(seconds: 1));
+      await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       await shot('03_band');
       await back();
     }
@@ -208,23 +208,23 @@ void main() {
     final expansions = find.byType(ExpansionTile);
     if (expansions.evaluate().isNotEmpty) {
       await tester.tap(expansions.first);
-      await tester.pumpAndSettle(const Duration(seconds: 1));
+      await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
     }
     final startBtns = find.byType(FilledButton);
     if (startBtns.evaluate().isNotEmpty) {
       await tester.ensureVisible(startBtns.first);
       await tester.tap(startBtns.first);
-      await tester.pumpAndSettle(const Duration(seconds: 2));
+      await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       // Answer first choice, then check.
       final choiceB = find.text('B');
       if (choiceB.evaluate().isNotEmpty) {
         await tester.tap(choiceB.first);
-        await tester.pumpAndSettle();
+        await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       }
       final check = find.byType(FilledButton);
       if (check.evaluate().isNotEmpty) {
         await tester.tap(check.last);
-        await tester.pumpAndSettle(const Duration(seconds: 1));
+        await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       }
       await shot('02_quiz');
       await back();
@@ -232,29 +232,29 @@ void main() {
     // Dark: 09 dark home, 08 dark quiz (same entry)
     await prefs.setString('progress_v1', jsonEncode(progress('dark')));
     container.invalidate(progressProvider);
-    await tester.pumpAndSettle(const Duration(seconds: 1));
+    await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
     await tapIcon(Icons.public_outlined);
     await shot('09_dark_home');
     await tapIcon(Icons.alt_route_outlined);
     final exp2 = find.byType(ExpansionTile);
     if (exp2.evaluate().isNotEmpty) {
       await tester.tap(exp2.first);
-      await tester.pumpAndSettle(const Duration(seconds: 1));
+      await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
     }
     final start2 = find.byType(FilledButton);
     if (start2.evaluate().isNotEmpty) {
       await tester.ensureVisible(start2.first);
       await tester.tap(start2.first);
-      await tester.pumpAndSettle(const Duration(seconds: 2));
+      await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       final choiceB = find.text('B');
       if (choiceB.evaluate().isNotEmpty) {
         await tester.tap(choiceB.first);
-        await tester.pumpAndSettle();
+        await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       }
       final check = find.byType(FilledButton);
       if (check.evaluate().isNotEmpty) {
         await tester.tap(check.last);
-        await tester.pumpAndSettle(const Duration(seconds: 1));
+        await tester.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 20));
       }
       await shot('08_dark_quiz');
     }
