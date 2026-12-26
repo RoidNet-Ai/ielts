@@ -1,3 +1,7 @@
+// STATUS 26 Dec 2026: ar/09_search was RE-CUT, not failing. The golden read
+// ":meaning to UBIQUITOUS" - the colon wrapped to the start of the line - and
+// head reads "meaning to UBIQUITOUS:" with the colon where the bidi fix put it.
+// One line of one prompt.
 // Screenshot generator. Run with:
 //   flutter test test/screenshot_test.dart --update-goldens
 // Goldens land in test/screenshots/*.png and are uploaded by CI.
