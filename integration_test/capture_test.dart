@@ -1,6 +1,7 @@
 // Store capture on a real emulator: full app, Pro seed, 10 distinct screens.
 // Locale via --dart-define=CAPTURE_LOCALE=en|ar|tr ; size label via CAPTURE_SIZE.
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -73,6 +74,9 @@ void main() {
         container: container, child: const IeltsPrepApp()));
     await tester.pumpAndSettle(const Duration(seconds: 2));
 
+    final dir = Directory(
+        '/data/user/0/com.roidnet.ielts/files/captures/$_locale-$_size');
+    await dir.create(recursive: true);
     var surfaceConverted = false;
     Future<void> shot(String name) async {
       await tester.pumpAndSettle(const Duration(milliseconds: 600));
@@ -83,7 +87,8 @@ void main() {
         surfaceConverted = true;
         await tester.pump();
       }
-      final bytes = await binding.takeScreenshot('$_locale-$_size-$name');
+      final bytes = await binding.takeScreenshot(name);
+      await File('${dir.path}/$name.png').writeAsBytes(bytes);
       // ignore: avoid_print
       print('CAPTURED $name ${bytes.length}');
     }
