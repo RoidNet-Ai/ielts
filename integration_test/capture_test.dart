@@ -92,7 +92,20 @@ void main() {
     }
 
     Future<void> tapIcon(IconData icon) async {
-      for (var i = 0; i < 4 && find.byIcon(icon).evaluate().isEmpty; i++) {
+      for (var i = 0;
+          i < 4 &&
+              find.byIcon(icon).evaluate().isEmpty &&
+              find
+                  .byIcon(const {
+                    Icons.public_outlined: Icons.public,
+                    Icons.alt_route_outlined: Icons.alt_route,
+                    Icons.flight_takeoff_outlined: Icons.flight_takeoff,
+                    Icons.bookmark_outline: Icons.bookmark,
+                  }[icon] ??
+                      icon)
+                  .evaluate()
+                  .isEmpty;
+          i++) {
         final b = find.byIcon(Icons.arrow_back);
         if (b.evaluate().isNotEmpty) {
           await tester.tap(b.first);
@@ -100,8 +113,21 @@ void main() {
           await binding.handlePopRoute();
         }
         await tester.pumpAndSettle(const Duration(seconds: 1));
+        if (find.byType(AlertDialog).evaluate().isNotEmpty) {
+          await tester.tap(find.byType(FilledButton).last);
+          await tester.pumpAndSettle(const Duration(seconds: 1));
+        }
       }
-      await tester.tap(find.byIcon(icon).first);
+      final variants = {
+        Icons.public_outlined: Icons.public,
+        Icons.alt_route_outlined: Icons.alt_route,
+        Icons.flight_takeoff_outlined: Icons.flight_takeoff,
+        Icons.bookmark_outline: Icons.bookmark,
+      };
+      final target = find.byIcon(icon).evaluate().isNotEmpty
+          ? find.byIcon(icon).first
+          : find.byIcon(variants[icon] ?? icon).first;
+      await tester.tap(target);
       await tester.pumpAndSettle(const Duration(seconds: 1));
     }
 
@@ -113,6 +139,10 @@ void main() {
         await binding.handlePopRoute();
       }
       await tester.pumpAndSettle(const Duration(seconds: 1));
+      if (find.byType(AlertDialog).evaluate().isNotEmpty) {
+        await tester.tap(find.byType(FilledButton).last);
+        await tester.pumpAndSettle(const Duration(seconds: 1));
+      }
     }
 
     // 01 home
