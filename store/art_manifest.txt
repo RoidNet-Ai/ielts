@@ -1,5 +1,6 @@
 # Shipping graphics the store uploads, and the sha256 of each.
-# Written by scripts/art_manifest.py --write; checked by --check.
+# Written by RoidNet-Ai/roidnet-workflows .github/scripts/art_manifest.py --write; checked by --check.
+# The script lives in the kit, not in this repo: an app has no scripts/art_manifest.py.
 # A line that no longer matches is a graphic that changed without the manifest,
 # which is how a stale count or a stale screenshot reaches a store page.
 fastlane/screenshots/ar-SA/designed/header-3840x1646.png	52ba4e4a5913b76309083795a98d4499a045d71f35ae5f75edb9a8698acb8489
