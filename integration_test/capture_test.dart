@@ -91,8 +91,14 @@ void main() {
     ob['disclaimerAccepted'] = false;
     await prefs.setString('progress_v1', jsonEncode(ob));
     container.invalidate(progressProvider);
-    await tester.pumpAndSettle(const Duration(seconds: 1));
-    await shot('06_onboarding');
+    for (var i = 0; i < 10; i++) {
+      await tester.pump(const Duration(milliseconds: 400));
+    }
+    // Onboarding animates forever; shot() pumpAndSettle would hang.
+    final obBytes = await binding.takeScreenshot('06_onboarding');
+    shots['$_locale-$_size-06_onboarding'] = base64Encode(obBytes);
+    binding.reportData = {'shots': shots};
+    print('CAPTURED 06_onboarding ${obBytes.length}');
     binding.reportData = {'shots': shots};
       // ignore: avoid_print
       print('CAPTURED $name ${bytes.length}');
@@ -258,8 +264,14 @@ void main() {
     ob['disclaimerAccepted'] = false;
     await prefs.setString('progress_v1', jsonEncode(ob));
     container.invalidate(progressProvider);
-    await tester.pumpAndSettle(const Duration(seconds: 1));
-    await shot('06_onboarding');
+    for (var i = 0; i < 10; i++) {
+      await tester.pump(const Duration(milliseconds: 400));
+    }
+    // Onboarding animates forever; shot() pumpAndSettle would hang.
+    final obBytes = await binding.takeScreenshot('06_onboarding');
+    shots['$_locale-$_size-06_onboarding'] = base64Encode(obBytes);
+    binding.reportData = {'shots': shots};
+    print('CAPTURED 06_onboarding ${obBytes.length}');
     binding.reportData = {'shots': shots};
     print('CAPTURE_DONE $_locale $_size ${shots.length}');
   });
