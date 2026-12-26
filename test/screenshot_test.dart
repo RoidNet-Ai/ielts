@@ -140,6 +140,11 @@ void main() {
       }
     }
     SharedPreferences.setMockInitialValues({
+      // The store set may not carry a free claim, so the frames are drawn with
+      // everything open. The app reads this from billingProvider.pro, which is
+      // prefs 'pro_cached' - the same flag a device has once the learner has
+      // bought. It is a seed, not a purchase: nothing here touches billing.
+      'pro_cached': true,
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
@@ -245,7 +250,10 @@ void main() {
 
       _bright = Brightness.light;
       await _pumpScreen(tester, const SearchPage(), prefs);
-      await tester.enterText(find.byType(TextField), 'ubiquitous');
+      // A store frame of the search screen has to show a search that found
+      // something. One result left the card almost empty and read as a screen
+      // that failed to load; 'sentence' matches 31 questions in the bank.
+      await tester.enterText(find.byType(TextField), 'sentence');
       await tester.runAsync(
           () => Future<void>.delayed(const Duration(milliseconds: 400)));
       await tester.pumpAndSettle();
