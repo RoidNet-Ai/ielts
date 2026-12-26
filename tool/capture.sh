@@ -5,7 +5,7 @@ run_capture() {
   adb shell wm size ${w}x${h}
   adb shell wm density $dens
   sleep 2
-  flutter drive --driver=test_driver/integration_test.dart --target=integration_test/capture_test.dart -d emulator-5554 --dart-define=CAPTURE_LOCALE=$loc --dart-define=CAPTURE_SIZE=$size --dart-define=CAPTURE_MODE=true || echo "CAPTURE_FAIL $loc $size"
+  timeout 600 flutter drive --driver=test_driver/integration_test.dart --target=integration_test/capture_test.dart -d emulator-5554 --dart-define=CAPTURE_LOCALE=$loc --dart-define=CAPTURE_SIZE=$size --dart-define=CAPTURE_MODE=true || echo "CAPTURE_FAIL $loc $size"
   ls -la captures/$loc-$size || true
 }
 run_capture en phone 1170 2532 480
