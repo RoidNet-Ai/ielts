@@ -1,7 +1,6 @@
 // Store capture on a real emulator: full app, Pro seed, 10 distinct screens.
 // Locale via --dart-define=CAPTURE_LOCALE=en|ar|tr ; size label via CAPTURE_SIZE.
 import 'dart:convert';
-import 'dart:io';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -74,9 +73,6 @@ void main() {
         container: container, child: const IeltsPrepApp()));
     await tester.pumpAndSettle(const Duration(seconds: 2));
 
-    final dir = Directory(
-        '/data/user/0/com.roidnet.ielts/files/captures/$_locale-$_size');
-    await dir.create(recursive: true);
     var surfaceConverted = false;
     Future<void> shot(String name) async {
       await tester.pumpAndSettle(const Duration(milliseconds: 600));
@@ -87,13 +83,21 @@ void main() {
         surfaceConverted = true;
         await tester.pump();
       }
-      final bytes = await binding.takeScreenshot(name);
-      await File('${dir.path}/$name.png').writeAsBytes(bytes);
+      final bytes = await binding.takeScreenshot('$_locale-$_size-$name');
       // ignore: avoid_print
       print('CAPTURED $name ${bytes.length}');
     }
 
     Future<void> tapIcon(IconData icon) async {
+      for (var i = 0; i < 4 && find.byIcon(icon).evaluate().isEmpty; i++) {
+        final b = find.byIcon(Icons.arrow_back);
+        if (b.evaluate().isNotEmpty) {
+          await tester.tap(b.first);
+        } else {
+          await binding.handlePopRoute();
+        }
+        await tester.pumpAndSettle(const Duration(seconds: 1));
+      }
       await tester.tap(find.byIcon(icon).first);
       await tester.pumpAndSettle(const Duration(seconds: 1));
     }
@@ -142,8 +146,8 @@ void main() {
     };
     // Band entry title may differ; scroll to bottom area then tap chevron card
     // containing 'Band' text.
-    for (var i = 0; i < 6; i++) {
-      if (find.textContaining('Band').evaluate().length > 1) break;
+    for (var i = 0; i < 10; i++) {
+      if (find.text(bandTitles[_locale]!).evaluate().isNotEmpty) break;
       await tester.drag(find.byType(ListView).first, const Offset(0, -500));
       await tester.pumpAndSettle();
     }
