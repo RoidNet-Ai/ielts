@@ -86,7 +86,14 @@ void main() {
       }
       final bytes = await binding.takeScreenshot(name);
       shots['$_locale-$_size-$name'] = base64Encode(bytes);
-      binding.reportData = {'shots': shots};
+      final ob = progress('light');
+    ob['onboarded'] = false;
+    ob['disclaimerAccepted'] = false;
+    await prefs.setString('progress_v1', jsonEncode(ob));
+    container.invalidate(progressProvider);
+    await tester.pumpAndSettle(const Duration(seconds: 1));
+    await shot('06_onboarding');
+    binding.reportData = {'shots': shots};
       // ignore: avoid_print
       print('CAPTURED $name ${bytes.length}');
     }
@@ -141,10 +148,14 @@ void main() {
     await shot('01_home');
     // 05 practice, 06 exam, 10 review via bottom nav (icons, locale-free)
     await tapIcon(Icons.alt_route_outlined);
+    await tester.drag(find.byType(ListView).first, const Offset(0, -90));
+    await tester.pumpAndSettle();
     await shot('05_practice');
     await tapIcon(Icons.flight_takeoff_outlined);
     await shot('06_exam');
     await tapIcon(Icons.bookmark_outline);
+    await tester.drag(find.byType(ListView).first, const Offset(0, -140));
+    await tester.pumpAndSettle();
     await shot('10_review');
     await tapIcon(Icons.public_outlined);
     // 04 stats via home app-bar icon
@@ -242,6 +253,13 @@ void main() {
       await shot('08_dark_quiz');
     }
     // ignore: avoid_print
+    final ob = progress('light');
+    ob['onboarded'] = false;
+    ob['disclaimerAccepted'] = false;
+    await prefs.setString('progress_v1', jsonEncode(ob));
+    container.invalidate(progressProvider);
+    await tester.pumpAndSettle(const Duration(seconds: 1));
+    await shot('06_onboarding');
     binding.reportData = {'shots': shots};
     print('CAPTURE_DONE $_locale $_size ${shots.length}');
   });
