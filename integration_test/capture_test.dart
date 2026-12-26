@@ -75,7 +75,7 @@ void main() {
     await tester.pumpAndSettle(const Duration(seconds: 2));
 
     final dir = Directory(
-        '/storage/emulated/0/Android/data/com.roidnet.ielts/files/captures/$_locale-$_size');
+        '/data/user/0/com.roidnet.ielts/files/captures/$_locale-$_size');
     await dir.create(recursive: true);
     var surfaceConverted = false;
     Future<void> shot(String name) async {
