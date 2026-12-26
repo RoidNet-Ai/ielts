@@ -53,14 +53,17 @@ In-app purchases (all unlock the same "pro" entitlement):
 - pro_lifetime (non-consumable)
 - pro_lifetime_offer (iOS) / pro_lifetime_discount (Android)
   (non-consumable, discount offer)
-Prices are shown from the store before purchase; restore purchases
-is available on the paywall and in Settings.
+US prices: pro_weekly $2.99/week, pro_monthly $6.99/month,
+pro_yearly $29.99/year, pro_yearly_offer $19.99/year,
+pro_lifetime $49.99, pro_lifetime_offer $34.99. Prices are shown
+from the store before purchase; restore purchases is available on
+the paywall and in Settings.
 
 External services:
 RevenueCat (subscriptions), Google AdMob (banner, interstitial,
 app-open, native labelled "Ad", rewarded; Pro removes all), UMP
-consent where required, App Tracking Transparency on iOS
-(non-personalized ads when tracking is not authorized), on-device
+consent where required, non-personalized ads on iOS with no App
+Tracking Transparency prompt and no tracking, on-device
 text-to-speech for read-aloud, local notifications for an opt-in
 study reminder. No analytics account, no sign-in, no data upload.
 
