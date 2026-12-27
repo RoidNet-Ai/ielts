@@ -194,15 +194,14 @@ def apple():
     # submission: version + group + subs + iaps in one
     existing = [x for x in asc_all(f'/v1/apps/{app_id}/reviewSubmissions?limit=20')
                 if x['attributes'].get('state') in ('READY_FOR_REVIEW','WAITING_FOR_REVIEW')]
-    for x in existing:
-        for x in subs:
-        pr = asc_all(f"/v1/subscriptions/{x['id']}/prices?limit=200&include=subscriptionPricePoint,territory")
-        usa = [p for p in pr]
+    for x in subs:
+        pr = asc_all(f"/v1/subscriptions/{x['id']}/prices?limit=200")
         log('ASC_SUB_PRICES', x['attributes'].get('productId'), len(pr))
     for x in iaps:
         s2,d2 = asc('GET', f"/v2/inAppPurchases/{x['id']}/iapPriceSchedule", ok=(200,404))
         log('ASC_IAP_PRICE_SCHEDULE', x['attributes'].get('productId'), s2)
-    log('ASC_SUBMISSION_EXISTING', x['id'], x['attributes'].get('state'))
+    for x in existing:
+        log('ASC_SUBMISSION_EXISTING', x['id'], x['attributes'].get('state'))
         its = asc_all(f"/v1/reviewSubmissions/{x['id']}/items?limit=50")
         for it in its:
             log('ASC_EXISTING_ITEM', it['id'], it['attributes'].get('state'),
