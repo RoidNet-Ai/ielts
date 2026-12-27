@@ -75,7 +75,9 @@ try:
             r = edits.images().upload(packageName=PKG, editId=eid, language=loc, imageType="icon",
                 media_body=MediaIoBaseUpload(io.BytesIO(icon_bytes), mimetype="image/png")).execute()
             print("UPLOADED icon", loc, r.get("image", {}).get("sha256", "")[:16])
-            if feat_bytes:
+            cur_feat = edits.images().list(packageName=PKG, editId=eid, language=loc,
+                                           imageType="featureGraphic").execute().get("images", [])
+            if feat_bytes and not cur_feat:
                 edits.images().deleteall(packageName=PKG, editId=eid, language=loc, imageType="featureGraphic").execute()
                 r = edits.images().upload(packageName=PKG, editId=eid, language=loc, imageType="featureGraphic",
                     media_body=MediaIoBaseUpload(io.BytesIO(feat_bytes), mimetype="image/png")).execute()
