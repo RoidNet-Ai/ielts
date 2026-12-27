@@ -162,6 +162,14 @@ def apple():
         subs += asc_all(f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
     for p in iaps+subs:
         a=p['attributes']; log('ASC_PRODUCT', p['id'], a.get('productId'), a.get('state'))
+    s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities', ok=(200,404,400))
+    log('ASC_AVAIL2', s, (d.get('data') or {}).get('id'), len(d.get('included',[])),
+        len([x for x in d.get('included',[]) if x['attributes'].get('available')]),
+        json.dumps((d.get('links') or {}))[:200])
+    av_id = (d.get('data') or {}).get('id')
+    if av_id:
+        terr = asc_all(f'/v1/appAvailabilities/{av_id}/territoryAvailabilities?limit=200')
+        log('ASC_AVAIL_TERR', len(terr), len([x for x in terr if x['attributes'].get('available')]))
     # app price schedule (free) if missing
     s,d = asc('GET', f'/v1/apps/{app_id}/appPriceSchedule')
     log('ASC_PRICE_SCHEDULE', s, json.dumps(d)[:200])
@@ -206,7 +214,7 @@ def apple():
         sub_id = d['data']['id']; log('ASC_SUBMISSION', sub_id)
     items = [('appStoreVersions', vid, 'appStoreVersion')]
     for g in groups:
-        gvs = asc_all(f"/v1/subscriptionGroups/{g['id']}/subscriptionGroupVersions?limit=10")
+        gvs = asc_all(f"/v1/subscriptionGroups/{g['id']}/versions?limit=10")
         log('ASC_GROUP_VERSIONS', g['id'], [(x['id'], x['attributes'].get('state')) for x in gvs])
         for gv in gvs:
             if gv['attributes'].get('state') in ('READY_TO_SUBMIT','PREPARE_FOR_SUBMISSION'):
@@ -218,7 +226,11 @@ def apple():
             if sv['attributes'].get('state') in ('READY_TO_SUBMIT','PREPARE_FOR_SUBMISSION'):
                 items.append(('subscriptionVersions', sv['id'], 'subscriptionVersion'))
     for x in iaps:
-        items.append(('inAppPurchases', x['id'], 'inAppPurchase'))
+        ivs = asc_all(f"/v2/inAppPurchases/{x['id']}/versions?limit=10")
+        log('ASC_IAP_VERSIONS', x['attributes'].get('productId'), [(y['id'], y['attributes'].get('state')) for y in ivs])
+        for iv in ivs:
+            if iv['attributes'].get('state') not in ('APPROVED','REJECTED'):
+                items.append(('inAppPurchaseVersions', iv['id'], 'inAppPurchaseVersion'))
     for typ, iid, key in items:
         rel = {'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub_id}},
                key:{'data':{'type':typ,'id':iid}}}
