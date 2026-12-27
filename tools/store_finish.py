@@ -165,7 +165,7 @@ def apple():
         subs += asc_all(f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
     for p in iaps+subs:
         a=p['attributes']; log('ASC_PRODUCT', p['id'], a.get('productId'), a.get('state'))
-    s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities', ok=(200,404,400))
+    s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities&limit%5BterritoryAvailabilities%5D=200', ok=(200,404,400))
     log('ASC_AVAIL2', s, (d.get('data') or {}).get('id'), len(d.get('included',[])),
         len([x for x in d.get('included',[]) if x['attributes'].get('available')]),
         json.dumps((d.get('links') or {}))[:200])
@@ -195,7 +195,14 @@ def apple():
     existing = [x for x in asc_all(f'/v1/apps/{app_id}/reviewSubmissions?limit=20')
                 if x['attributes'].get('state') in ('READY_FOR_REVIEW','WAITING_FOR_REVIEW')]
     for x in existing:
-        log('ASC_SUBMISSION_EXISTING', x['id'], x['attributes'].get('state'))
+        for x in subs:
+        pr = asc_all(f"/v1/subscriptions/{x['id']}/prices?limit=200&include=subscriptionPricePoint,territory")
+        usa = [p for p in pr]
+        log('ASC_SUB_PRICES', x['attributes'].get('productId'), len(pr))
+    for x in iaps:
+        s2,d2 = asc('GET', f"/v2/inAppPurchases/{x['id']}/iapPriceSchedule", ok=(200,404))
+        log('ASC_IAP_PRICE_SCHEDULE', x['attributes'].get('productId'), s2)
+    log('ASC_SUBMISSION_EXISTING', x['id'], x['attributes'].get('state'))
         its = asc_all(f"/v1/reviewSubmissions/{x['id']}/items?limit=50")
         for it in its:
             log('ASC_EXISTING_ITEM', it['id'], it['attributes'].get('state'),
