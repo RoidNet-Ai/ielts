@@ -165,7 +165,7 @@ def apple():
         subs += asc_all(f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
     for p in iaps+subs:
         a=p['attributes']; log('ASC_PRODUCT', p['id'], a.get('productId'), a.get('state'))
-    s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities&limit%5BterritoryAvailabilities%5D=200', ok=(200,404,400))
+    s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities', ok=(200,404,400))
     log('ASC_AVAIL2', s, (d.get('data') or {}).get('id'), len(d.get('included',[])),
         len([x for x in d.get('included',[]) if x['attributes'].get('available')]),
         json.dumps((d.get('links') or {}))[:200])
@@ -173,6 +173,14 @@ def apple():
     if av_id:
         terr = asc_all(f'/v1/appAvailabilities/{av_id}/territoryAvailabilities?limit=200')
         log('ASC_AVAIL_TERR', len(terr), len([x for x in terr if x['attributes'].get('available')]))
+    for pth in [f'/v2/appAvailabilities/{app_id}?include=territoryAvailabilities&limit%5BterritoryAvailabilities%5D=200',
+                f'/v1/appAvailabilities/{app_id}/territoryAvailabilities?limit=200',
+                f'/v2/appAvailabilities/{app_id}/territoryAvailabilities?limit=200']:
+        s2,d2 = asc('GET', pth, ok=(200,400,404))
+        inc = d2.get('included',[]) or d2.get('data',[])
+        if isinstance(inc, dict): inc=[inc]
+        log('ASC_AVAIL_TRY', pth.split('?')[0], s2, len(inc),
+            len([x for x in inc if (x.get('attributes') or {}).get('available')]))
     # app price schedule (free) if missing
     s,d = asc('GET', f'/v1/apps/{app_id}/appPriceSchedule')
     log('ASC_PRICE_SCHEDULE', s, json.dumps(d)[:200])
