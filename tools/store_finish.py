@@ -133,7 +133,7 @@ def apple():
             'attributes':attrs,'relationships':{'appStoreVersion':{'data':{'type':'appStoreVersions','id':vid}}}}})
         log('ASC_REVIEW_DETAIL created', s)
     # availability all territories
-    s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities')
+    s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities&limit[territoryAvailabilities]=200')
     terr = [i for i in d.get('included',[]) if i['type']=='territoryAvailabilities']
     avail = [t for t in terr if t['attributes'].get('available')]
     log('ASC_AVAILABILITY', s, 'territories', len(terr), 'available', len(avail))
@@ -150,7 +150,7 @@ def apple():
                     for i,t in enumerate(all_terr)]}
         s,d = asc('POST','/v2/appAvailabilities', body)
         log('ASC_AVAILABILITY_POST', s)
-        s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities')
+        s,d = asc('GET', f'/v1/apps/{app_id}/appAvailabilityV2?include=territoryAvailabilities&limit[territoryAvailabilities]=200')
         terr = [i for i in d.get('included',[]) if i['type']=='territoryAvailabilities']
         avail = [t for t in terr if t['attributes'].get('available')]
         log('ASC_AVAILABILITY_READBACK', len(terr), len(avail))
@@ -162,6 +162,22 @@ def apple():
         subs += asc_all(f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
     for p in iaps+subs:
         a=p['attributes']; log('ASC_PRODUCT', p['id'], a.get('productId'), a.get('state'))
+    # app price schedule (free) if missing
+    s,d = asc('GET', f'/v1/apps/{app_id}/appPriceSchedule')
+    log('ASC_PRICE_SCHEDULE', s, json.dumps(d)[:200])
+    if s != 200 or not d.get('data'):
+        pts = asc_all(f'/v1/apps/{app_id}/appPricePoints?filter[territory]=USA&limit=200')
+        free = next((p for p in pts if str(p['attributes'].get('customerPrice')) in ('0','0.0','0.00')), None)
+        log('ASC_FREE_PRICE_POINT', free['id'] if free else None, len(pts))
+        if free:
+            body={'data':{'type':'appPriceSchedules','relationships':{
+                'app':{'data':{'type':'apps','id':app_id}},
+                'baseTerritory':{'data':{'type':'territories','id':'USA'}},
+                'manualPrices':{'data':[{'type':'appPrices','id':'${price1}'}]}}},
+                'included':[{'type':'appPrices','id':'${price1}','attributes':{'startDate':None},
+                    'relationships':{'appPricePoint':{'data':{'type':'appPricePoints','id':free['id']}}}}]}
+            s,d = asc('POST','/v1/appPriceSchedules',body)
+            log('ASC_PRICE_SCHEDULE_POST', s, json.dumps(d)[:300])
     # submission: version + group + subs + iaps in one
     existing = [x for x in asc_all(f'/v1/apps/{app_id}/reviewSubmissions?limit=20')
                 if x['attributes'].get('state') in ('READY_FOR_REVIEW','WAITING_FOR_REVIEW')]
@@ -186,16 +202,24 @@ def apple():
         sub_id = open_subs[0]['id']; log('ASC_SUBMISSION_REUSE', sub_id, open_subs[0]['attributes'].get('state'))
     else:
         sub_id = d['data']['id']; log('ASC_SUBMISSION', sub_id)
-    items = [('appStoreVersions', vid)] + [('subscriptionGroups', g['id']) for g in groups] + \
-            [('subscriptions', x['id']) for x in subs] + [('inAppPurchases', x['id']) for x in iaps]
-    for typ, iid in items:
+    items = [('appStoreVersions', vid, 'appStoreVersion')]
+    for g in groups:
+        gvs = asc_all(f"/v1/subscriptionGroups/{g['id']}/subscriptionGroupVersions?limit=10")
+        log('ASC_GROUP_VERSIONS', g['id'], [(x['id'], x['attributes'].get('state')) for x in gvs])
+        for gv in gvs:
+            if gv['attributes'].get('state') in ('READY_TO_SUBMIT','PREPARE_FOR_SUBMISSION'):
+                items.append(('subscriptionGroupVersions', gv['id'], 'subscriptionGroupVersion'))
+    for x in subs:
+        svs = asc_all(f"/v1/subscriptions/{x['id']}/versions?limit=10")
+        log('ASC_SUB_VERSIONS', x['attributes'].get('productId'), [(y['id'], y['attributes'].get('state')) for y in svs])
+        for sv in svs:
+            if sv['attributes'].get('state') in ('READY_TO_SUBMIT','PREPARE_FOR_SUBMISSION'):
+                items.append(('subscriptionVersions', sv['id'], 'subscriptionVersion'))
+    for x in iaps:
+        items.append(('inAppPurchases', x['id'], 'inAppPurchaseV2'))
+    for typ, iid, key in items:
         rel = {'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub_id}},
-               typ[:-1] if typ!='inAppPurchases' else 'inAppPurchaseV2': {'data':{'type':typ,'id':iid}}}
-        # relationship key names per ASC API
-        keymap = {'appStoreVersions':'appStoreVersion','subscriptionGroups':'subscriptionGroup',
-                  'subscriptions':'subscription','inAppPurchases':'inAppPurchaseV2'}
-        rel = {'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub_id}},
-               keymap[typ]:{'data':{'type':typ,'id':iid}}}
+               key:{'data':{'type':typ,'id':iid}}}
         s,d = asc('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':rel}}, ok=(200,201))
         log('ASC_SUB_ITEM', typ, iid, s)
     s,d = asc('PATCH', f'/v1/reviewSubmissions/{sub_id}',
