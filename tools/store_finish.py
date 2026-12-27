@@ -113,7 +113,10 @@ def apple():
             lid = d['data']['id']
         log('ASC_VER_LOC', loc, lid)
         for disp, folder in [('APP_IPHONE_67','apple-iphone'), ('APP_IPAD_PRO_3GEN_129','apple-ipad')]:
-            upload_screenshots(lid, disp, os.path.join(FINAL, short, folder), loc)
+            if MODE=='submit':
+                log('ASC_SHOTS_SKIP', loc, disp)
+            else:
+                upload_screenshots(lid, disp, os.path.join(FINAL, short, folder), loc)
     # review detail notes + contact
     notes = open(os.path.join(ROOT,'docs/store/app-review-notes.txt')).read().strip()[:3900]
     s,d = asc('GET', f'/v1/appStoreVersions/{vid}/appStoreReviewDetail')
@@ -374,6 +377,7 @@ def play():
     req('DELETE', f'{BASE}/edits/{edit2}')
 
 if __name__ == '__main__':
-    apple(); play()
+    apple()
+    if MODE!='submit': play()
     log('RESULT', 'FAIL '+str(fails) if fails else 'OK')
     sys.exit(1 if fails else 0)
