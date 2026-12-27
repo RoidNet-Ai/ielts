@@ -64,7 +64,7 @@ def apple():
         a=b['attributes']; log('ASC_BUILD', b['id'], a.get('version'), a.get('processingState'), a.get('uploadedDate'))
     build = next((b for b in builds if b['attributes'].get('version')=='4' and b['attributes'].get('processingState')=='VALID'), None)
     if not build: fail('build 4 VALID not found')
-    if MODE != 'apply':
+    if MODE not in ('apply','submit'):
         locs = asc_all(f'/v1/appStoreVersions/{vid}/appStoreVersionLocalizations?limit=20')
         for l in locs: log('ASC_LOC', l['id'], l['attributes'].get('locale'))
         return
@@ -313,7 +313,7 @@ def play():
             log('PLAY_TRACK', name, rel.get('status'), rel.get('versionCodes'), rel.get('name'))
     s,d = req('GET', f'{BASE}/edits/{edit}/listings')
     log('PLAY_LISTINGS', [l['language'] for l in d.get('listings',[])])
-    if MODE != 'apply':
+    if MODE not in ('apply','submit'):
         req('DELETE', f'{BASE}/edits/{edit}'); return
     # details contact
     req('PUT', f'{BASE}/edits/{edit}/details', {'contactEmail':'info@roidnet.com',
